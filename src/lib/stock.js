@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import SNAPSHOT from '../data/stock.json';
 
-// Stock per colourway and gender: { kv: [EU sizes], online: [...], last: {...} }.
+// Stock per colourway and gender: { kv: [EU sizes], pp: [...], ..., online: [...], last: {...} }.
 // The page starts from the snapshot built in with it, then swaps in the live
 // answer from /api/stock (which reads the stock board) when that arrives.
 let live = null;
@@ -31,30 +31,33 @@ export function useStock() {
 
 const EMPTY = [];
 
+/** Stores first, in the order the page lists them, then online orders. */
+export const STORE_CH = ['kv', 'pp', 'cl', 'lp', 'sd'];
+export const CH = [...STORE_CH, 'online'];
+
 /**
  * Where one colourway can be had in one gender.
  * Only sizes that are on hand right now are listed.
- * @returns {{ kv: number[], online: number[], sizes: number[], last: Set<number> }}
+ * @returns {{ sizes: number[], last: Set<number> } & Record<string, number[]>} one size list per channel
  */
 export function availability(stock, cw, g) {
   const e = stock.items[`${cw.id}|${g}`] || {};
-  const kv = e.kv || EMPTY;
-  const online = e.online || EMPTY;
-  const sizes = [...new Set([...kv, ...online])].sort((a, b) => a - b);
-  // "Last pair" only when no channel has more than one.
-  const lastKv = new Set(e.last?.kv || EMPTY);
-  const lastOn = new Set(e.last?.online || EMPTY);
-  const last = new Set(
-    sizes.filter((s) => {
-      const inKv = kv.includes(s);
-      const inOn = online.includes(s);
-      return (inKv || inOn) && !(inKv && inOn) && (inKv ? lastKv.has(s) : lastOn.has(s));
+  const av = {};
+  for (const c of CH) av[c] = e[c] || EMPTY;
+  av.sizes = [...new Set(CH.flatMap((c) => av[c]))].sort((a, b) => a - b);
+  // "Last pair" only when a single channel has the size, and has one pair of it.
+  av.last = new Set(
+    av.sizes.filter((s) => {
+      const where = CH.filter((c) => av[c].includes(s));
+      return where.length === 1 && (e.last?.[where[0]] || EMPTY).includes(s);
     }),
   );
-  return { kv, online, sizes, last };
+  return av;
 }
 
-/** Channels one size is available through: 'kv' | 'online'. */
+/** Channels one size is available through. */
 export function channelsOf(av, size) {
-  return [av.kv.includes(size) && 'kv', av.online.includes(size) && 'online'].filter(Boolean);
+  return CH.filter((c) => av[c].includes(size));
 }
+
+export const inStore = (av) => STORE_CH.some((c) => av[c].length > 0);

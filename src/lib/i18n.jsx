@@ -9,7 +9,7 @@ export const LANGS = [
 
 const STR = {
   en: {
-    announce: 'Order on LINE — delivery in Thailand or pick up at K Village, Bangkok',
+    announce: 'Order on LINE — delivery in Thailand or pick up at our Bangkok stores',
     navLineup: 'Lineup',
     navHow: 'How to order',
     navSize: 'Size guide',
@@ -57,10 +57,16 @@ const STR = {
     },
     madeFor: 'Made for',
     badgeNew: 'New',
-    chStore: 'K Village store',
-    chOnline: 'Online order',
-    chStoreShort: 'Store',
-    chOnlineShort: 'Online',
+    ch: {
+      kv: 'K Village',
+      pp: 'Barefoot Park (Paradise Park)',
+      cl: 'Central Chidlom',
+      lp: 'Central Ladprao',
+      sd: 'Siam Discovery',
+      online: 'Online order',
+    },
+    legStore: 'In stock at a store',
+    sizeHint: 'Point at or tap a size to see which stores have it',
     availability: 'Available',
     size: 'Size (EU)',
     pickSize: 'Choose your size',
@@ -94,7 +100,7 @@ const STR = {
     oLead: 'Check your pairs, then tap the green button. LINE opens with the order already written — just press send.',
     oReceive: 'How would you like to receive it?',
     oDelivery: 'Delivery',
-    oPickup: 'Pick up at K Village',
+    oPickup: 'Pick up at a store',
     oUndecided: 'Decide in chat',
     oTotal: 'Total',
     oPairs: (n) => `${n} pair${n === 1 ? '' : 's'}`,
@@ -132,7 +138,10 @@ const STR = {
       'FiveFingers sizes follow the length of your foot, so they often differ from your usual shoe size. Measure from heel to longest toe and check the chart, or send us your foot length on LINE and we will suggest a size.',
     sizeOpen: 'Open the size chart',
     // store
-    storeTitle: 'Try them on at K Village',
+    storeTitle: 'Try them on at our stores',
+    storeAlso: 'Also at these department stores',
+    storeAlsoNote: 'Each store carries a different selection. Tap a size in the lineup to see which stores have it.',
+    storeMap: 'Google Maps',
     storeAddress: 'Address',
     storeHours: 'Opening hours',
     storePhone: 'Phone',
@@ -149,7 +158,7 @@ const STR = {
       ],
       [
         'What do the stock icons mean?',
-        'The shop icon means the size is at our K Village store, so you can try it on or pick it up. The box icon means it can be sent to you from our warehouse.',
+        'Point at or tap a size to see where it is. A store name with the shop icon means that size is on the shelf there, so you can try it on or pick it up. The box icon means it can be sent to you from our warehouse.',
       ],
       [
         'Which size should I choose?',
@@ -157,7 +166,7 @@ const STR = {
       ],
       [
         'Can I try them on first?',
-        'Yes. Every size marked with the shop icon is on the shelf at our K Village store on Sukhumvit 26. Our staff will help you with the fit.',
+        'Yes. Tap a size to see which of our Bangkok stores has it on the shelf: K Village, Barefoot Park (Paradise Park), Central Chidlom, Central Ladprao or Siam Discovery. Our staff will help you with the fit.',
       ],
       [
         'I have never worn FiveFingers. Where should I start?',
@@ -168,7 +177,7 @@ const STR = {
     footAdd: 'Add us on LINE',
   },
   th: {
-    announce: 'สั่งซื้อผ่าน LINE — จัดส่งในประเทศไทย หรือรับที่ K Village กรุงเทพฯ',
+    announce: 'สั่งซื้อผ่าน LINE — จัดส่งในประเทศไทย หรือรับที่ร้านของเราในกรุงเทพฯ',
     navLineup: 'สินค้า',
     navHow: 'วิธีสั่งซื้อ',
     navSize: 'ตารางไซซ์',
@@ -215,10 +224,16 @@ const STR = {
     },
     madeFor: 'เหมาะกับ',
     badgeNew: 'ใหม่',
-    chStore: 'ร้าน K Village',
-    chOnline: 'สั่งออนไลน์',
-    chStoreShort: 'ร้าน',
-    chOnlineShort: 'ออนไลน์',
+    ch: {
+      kv: 'K Village',
+      pp: 'Barefoot Park (Paradise Park)',
+      cl: 'Central Chidlom',
+      lp: 'Central Ladprao',
+      sd: 'Siam Discovery',
+      online: 'สั่งออนไลน์',
+    },
+    legStore: 'มีสินค้าที่ร้าน',
+    sizeHint: 'ชี้หรือแตะที่ไซซ์เพื่อดูว่ามีที่สาขาไหน',
     availability: 'มีสินค้า',
     size: 'ไซซ์ (EU)',
     pickSize: 'เลือกไซซ์',
@@ -251,7 +266,7 @@ const STR = {
     oLead: 'ตรวจสอบรายการ แล้วกดปุ่มสีเขียว LINE จะเปิดพร้อมข้อความสั่งซื้อที่พิมพ์ไว้ให้แล้ว กดส่งได้เลย',
     oReceive: 'ต้องการรับสินค้าแบบไหน?',
     oDelivery: 'จัดส่ง',
-    oPickup: 'รับที่ K Village',
+    oPickup: 'รับที่ร้าน',
     oUndecided: 'ตัดสินใจในแชต',
     oTotal: 'รวม',
     oPairs: (n) => `${n} คู่`,
@@ -286,7 +301,10 @@ const STR = {
     sizeLead:
       'ไซซ์ของ FiveFingers อ้างอิงจากความยาวเท้า จึงมักไม่ตรงกับไซซ์รองเท้าปกติ วัดจากส้นเท้าถึงปลายนิ้วที่ยาวที่สุดแล้วเทียบกับตาราง หรือส่งความยาวเท้ามาทาง LINE เราจะแนะนำไซซ์ให้',
     sizeOpen: 'เปิดตารางไซซ์',
-    storeTitle: 'ลองสวมได้ที่ K Village',
+    storeTitle: 'ลองสวมได้ที่ร้านของเรา',
+    storeAlso: 'มีจำหน่ายที่ห้างสรรพสินค้าเหล่านี้ด้วย',
+    storeAlsoNote: 'สินค้าแต่ละสาขาไม่เหมือนกัน แตะที่ไซซ์ในรายการสินค้าเพื่อดูว่ามีที่สาขาไหน',
+    storeMap: 'Google Maps',
     storeAddress: 'ที่อยู่',
     storeHours: 'เวลาทำการ',
     storePhone: 'โทรศัพท์',
@@ -302,7 +320,7 @@ const STR = {
       ],
       [
         'ไอคอนสต็อกหมายถึงอะไร?',
-        'ไอคอนร้านค้า หมายถึงไซซ์นั้นมีที่ร้าน K Village สามารถมาลองหรือรับที่ร้านได้ ไอคอนกล่อง หมายถึงจัดส่งจากคลังสินค้าได้',
+        'ชี้หรือแตะที่ไซซ์เพื่อดูว่ามีที่ไหน ชื่อสาขาที่มีไอคอนร้านค้า หมายถึงไซซ์นั้นมีอยู่ที่สาขานั้น สามารถมาลองหรือรับที่ร้านได้ ไอคอนกล่อง หมายถึงจัดส่งจากคลังสินค้าได้',
       ],
       [
         'ควรเลือกไซซ์ไหน?',
@@ -310,7 +328,7 @@ const STR = {
       ],
       [
         'ลองสวมก่อนได้ไหม?',
-        'ได้ ไซซ์ที่มีไอคอนร้านค้ามีอยู่ที่ร้าน K Village สุขุมวิท 26 พนักงานจะช่วยดูเรื่องความพอดีให้',
+        'ได้ แตะที่ไซซ์เพื่อดูว่ามีที่สาขาไหนในกรุงเทพฯ: K Village, Barefoot Park (Paradise Park), Central Chidlom, Central Ladprao หรือ Siam Discovery พนักงานจะช่วยดูเรื่องความพอดีให้',
       ],
       [
         'ไม่เคยใส่ FiveFingers ควรเริ่มอย่างไร?',

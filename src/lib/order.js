@@ -17,8 +17,15 @@ const ASK = {
   th: 'สวัสดีค่ะ/ครับ ขอสอบถามเกี่ยวกับ',
 };
 const G = { M: "Men's", W: "Women's", U: 'Unisex' };
-const CHANNEL = { kv: 'K Village store', online: 'Online' };
-export const RECEIVE = { delivery: 'Delivery', pickup: 'Pick up at K Village', undecided: 'To decide in chat' };
+const CHANNEL = {
+  kv: 'K Village',
+  pp: 'Barefoot Park (Paradise Park)',
+  cl: 'Central Chidlom',
+  lp: 'Central Ladprao',
+  sd: 'Siam Discovery',
+  online: 'Online',
+};
+export const RECEIVE = { delivery: 'Delivery', pickup: 'Pick up at a store', undecided: 'To decide in chat' };
 
 export function orderMessage(items, { receive = 'undecided', lang = 'en' } = {}) {
   const lines = ['[ORDER] Vibram FiveFingers', HELLO[lang] || HELLO.en, ''];

@@ -76,6 +76,76 @@ export const STORES = [
       },
     ],
   },
+  {
+    id: 'pp',
+    name: 'Barefoot Park (Paradise Park)',
+    label: 'Barefoot Park',
+    short: 'Barefoot Park',
+    full: 'Behind the Paradise Park mall, Srinagarindra Road',
+    area: 'Srinagarindra',
+    address:
+      'Barefoot Park, Paradise Side Walk, behind the Paradise Park mall, Srinagarindra Road, Nong Bon, Prawet, Bangkok 10250',
+    access:
+      'We are behind the mall, not inside it. By train, take the MRT Yellow Line to Suan Luang Rama 9 (Exit 2) and follow the walkway in front of Paradise Place to Paradise Side Walk.',
+    phone: '088-984-2485',
+    phoneHref: 'tel:+66889842485',
+    maps: 'https://maps.app.goo.gl/6R91KmEHJQj4gvQ96',
+    mapEmbed:
+      'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15508.834415842839!2d100.6485811!3d13.689194!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x311d61f862538141%3A0xfdd063321a965f9!2sBarefoot%20Park%20(Paradise%20Park)!5e0!3m2!1sen!2sth!4v1713340000000!5m2!1sen!2sth',
+    hours: [
+      { day: 'Sunday', time: '10:00 – 19:00' },
+      { day: 'Monday', time: '10:00 – 19:00' },
+      { day: 'Tuesday', time: '10:00 – 19:00' },
+      { day: 'Wednesday', time: '10:00 – 19:00' },
+      { day: 'Thursday', time: '10:00 – 19:00' },
+      { day: 'Friday', time: '10:00 – 19:00' },
+      { day: 'Saturday', time: '10:00 – 19:00' },
+    ],
+    photos: [
+      {
+        key: 'front',
+        src: '/img/pp/store-front.jpg',
+        label: 'Store front',
+        ratio: 1108 / 1477,
+        alt: 'The Barefoot Park store front on Paradise Side Walk, Bangkok',
+      },
+      {
+        key: 'map',
+        src: '/img/pp/location-map.jpg',
+        label: 'Location map',
+        ratio: 1920 / 1080,
+        alt: 'Map from MRT Suan Luang Rama 9 past Paradise Place to Barefoot Park behind Paradise Park',
+      },
+    ],
+  },
+];
+
+// Counters inside department stores: listed small under the two stores above.
+export const COUNTERS = [
+  {
+    id: 'cl',
+    name: 'Central Chidlom',
+    where: 'Central Chidlom department store, Phloen Chit Road, Pathum Wan',
+    access: 'BTS Chit Lom',
+    hours: 'Every day 10:00 – 22:00',
+    maps: 'https://maps.app.goo.gl/mMzfDovCCQjzD6h19',
+  },
+  {
+    id: 'lp',
+    name: 'Central Ladprao',
+    where: '3rd floor, Central Ladprao, Phahonyothin Road, Chatuchak',
+    access: 'MRT Phahon Yothin / BTS Ha Yaek Lat Phrao',
+    hours: 'Every day 10:00 – 21:30',
+    maps: 'https://maps.app.goo.gl/WGSpFUVMjzHQmjv57',
+  },
+  {
+    id: 'sd',
+    name: 'Siam Discovery',
+    where: '1st floor, Siam Discovery, Phaya Thai Road, Pathum Wan',
+    access: 'BTS Siam / National Stadium',
+    hours: 'Every day 10:00 – 22:00',
+    maps: 'https://maps.app.goo.gl/zbc2yHStg9e9kLfT7',
+  },
 ];
 
 export const DEFAULT_STORE = STORES[0].id;

@@ -46,7 +46,7 @@ html:lang(ja) body { line-height: 1.6; }
 .vf-ch { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 12px; }
 .vf-ch__i { display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; font-weight: 600; white-space: nowrap; }
 .vf-ch__i svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: none; }
-.vf-ch__i--kv { color: var(--vf-kv); }
+.vf-ch__i--kv, .vf-ch__i--pp, .vf-ch__i--cl, .vf-ch__i--lp, .vf-ch__i--sd { color: var(--vf-kv); }
 .vf-ch__i--online { color: var(--vf-online); }
 .vf-ch__i--soon { color: var(--vf-soon); }
 .vf-ch--compact { gap: 2px 10px; margin-top: 3px; }
@@ -89,7 +89,10 @@ html:lang(ja) body { line-height: 1.6; }
 .vf-chip[aria-pressed='true'] { background: var(--lu-ink); border-color: var(--lu-ink); color: #fff; font-weight: 600; }
 .vf-chip--soon { border-style: dashed; border-color: #c9a36a; color: var(--vf-soon); }
 .vf-chip--soon[aria-pressed='true'] { background: var(--vf-soon); border-color: var(--vf-soon); border-style: solid; color: #fff; }
-.vf-sizes__where { min-height: 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
+.vf-sizes__where { min-height: 38px; display: flex; flex-wrap: wrap; align-items: center; align-content: flex-start; gap: 3px 10px; }
+.vf-sizes__where .vf-ch--compact { margin-top: 0; }
+.vf-sizes__eu { font-family: var(--lu-mono); font-size: 11.5px; font-weight: 700; padding: 1px 6px; border-radius: 5px; background: var(--lu-ink); color: #fff; white-space: nowrap; }
+.vf-sizes__hint { font-size: 11.5px; color: var(--lu-muted); }
 .vf-last { font-size: 11px; font-weight: 600; color: var(--lu-sale); background: var(--lu-sale-soft); padding: 1px 7px; border-radius: 999px; white-space: nowrap; }
 .is-nudge .vf-chips { animation: vf-shake .4s; }
 .is-nudge .vf-chip:not([aria-pressed='true']) { border-color: var(--lu-sale); }
@@ -128,10 +131,11 @@ html:lang(ja) body { line-height: 1.6; }
 .vf-buy { display: flex; flex-direction: column; gap: 10px; padding: 14px; border: 1px solid var(--lu-line, #d3d8d1); border-radius: 10px; background: #fafbf9; }
 .vf-buy .lu-sec { margin: 0; }
 .vf-table { width: 100%; border-collapse: collapse; font-size: 13px; }
-.vf-table th { text-align: center; font-weight: 600; font-size: 11.5px; padding: 4px 6px; border-bottom: 1px solid #d3d8d1; white-space: nowrap; }
+.vf-table th { text-align: left; font-weight: 600; font-size: 11.5px; padding: 4px 6px; border-bottom: 1px solid #d3d8d1; white-space: nowrap; }
 .vf-table th:first-child { text-align: left; color: #5b635d; letter-spacing: .04em; text-transform: uppercase; }
-.vf-table td { padding: 3px 6px; text-align: center; border-bottom: 1px solid #e6eae4; }
-.vf-table td:first-child { text-align: left; display: flex; align-items: center; gap: 8px; }
+.vf-table td { padding: 4px 6px; text-align: left; border-bottom: 1px solid #e6eae4; vertical-align: middle; }
+.vf-table td:first-child { width: 1%; white-space: nowrap; }
+.vf-table td .vf-ch--compact { display: inline-flex; margin: 0 8px 0 0; vertical-align: middle; }
 .vf-table tbody tr { cursor: pointer; }
 .vf-table tbody tr:hover, .vf-table tr.is-on { background: #eef0ec; }
 .vf-table .vf-chip { min-height: 30px; }
@@ -285,3 +289,14 @@ html:lang(ja) body { line-height: 1.6; }
 .vf-qrbox p { margin: 6px 0 0; font-size: 13.5px; line-height: 1.5; color: #333; }
 @media (max-width: 560px) { .vf-qrbox { grid-template-columns: 1fr; justify-items: center; text-align: center; } }
 .vf-send.vf-send--pc { min-height: 44px; font-size: 15px; background: #fff; color: #111; border: 1.5px solid #111; box-shadow: none; }
+
+/* department-store counters, listed small under the two stores */
+.vf-counters { margin-top: 44px; padding-top: 26px; border-top: 1px solid rgba(0,0,0,.14); }
+.vf-counters h3 { margin: 0 0 14px; font-size: 15px; letter-spacing: .06em; text-transform: uppercase; }
+.vf-counters ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px 28px; }
+.vf-counters li { display: flex; flex-direction: column; gap: 2px; font-size: 13px; line-height: 1.5; color: #444; }
+.vf-counters li b { font-size: 15px; color: #111; }
+.vf-counters__hours { white-space: nowrap; font-variant-numeric: tabular-nums; color: #111; }
+.vf-counters li a { align-self: flex-start; margin-top: 2px; font-size: 12.5px; text-decoration: underline; text-underline-offset: 3px; }
+.vf-counters p { margin: 16px 0 0; font-size: 12.5px; color: #666; }
+@media (max-width: 760px) { .vf-counters ul { grid-template-columns: 1fr; } }

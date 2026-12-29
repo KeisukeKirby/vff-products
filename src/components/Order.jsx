@@ -78,7 +78,7 @@ export function OrderSheet() {
                     {it.channels.map((c) => (
                       <li key={c} className={`vf-ch__i vf-ch__i--${c}`}>
                         {ICON[c]}
-                        <span>{c === 'kv' ? t.chStore : t.chOnline}</span>
+                        <span>{t.ch[c]}</span>
                       </li>
                     ))}
                   </ul>

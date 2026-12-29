@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { CONTACT, hourRuns, STORES } from '../data/stores';
+import { CONTACT, COUNTERS, hourRuns, STORES } from '../data/stores';
 import { useLang } from '../lib/i18n';
 import Modal from './Modal';
 
@@ -24,7 +24,7 @@ function StoreBlock({ store, onPhoto, t }) {
                 <p className="store__access">{store.access}</p>
                 {map && (
                   <button className="store__maplink" onClick={() => onPhoto(map)}>
-                    Floor map
+                    {map.label}
                   </button>
                 )}
               </dd>
@@ -122,6 +122,24 @@ export default function Store() {
         {STORES.map((s) => (
           <StoreBlock key={s.id} store={s} onPhoto={setShown} t={t} />
         ))}
+
+        <div className="vf-counters">
+          <h3>{t.storeAlso}</h3>
+          <ul>
+            {COUNTERS.map((c) => (
+              <li key={c.id}>
+                <b>{c.name}</b>
+                <span>{c.where}</span>
+                <span>{c.access}</span>
+                <span className="vf-counters__hours">{c.hours.replace('Every day', t.everyDay)}</span>
+                <a href={c.maps} target="_blank" rel="noopener noreferrer">
+                  {t.storeMap}
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p>{t.storeAlsoNote}</p>
+        </div>
       </div>
 
       <Modal open={!!shown} onClose={() => setShown(null)} label={shown ? shown.label : ''} wide image>

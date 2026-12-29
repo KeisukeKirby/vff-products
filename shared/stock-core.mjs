@@ -1,6 +1,6 @@
 // Turns the stock board's raw feed (bft-stock.vercel.app/api/zort) into what the
 // product page needs: for every colourway and gender, the EU sizes on hand at
-// the K Village store and for online orders. Quantities are never passed on,
+// each store and for online orders. Quantities are never passed on,
 // only which sizes exist and which of them are down to the last pair.
 //
 // Used by api/stock.js (live, on every visit) and tools/build-stock.mjs (the
@@ -9,10 +9,15 @@
 export const STOCK_FEED = 'https://bft-stock.vercel.app/api/zort';
 
 // Zort account + warehouse -> channel on the page.
-// K Village is read from the EDV account, as on the stock board. Online orders
-// ship from the head office, so Office and the small Online warehouse are one channel.
+// K Village and Central Ladprao are read from the EDV account, as on the stock
+// board; the other stores from BFT. Online orders ship from the head office, so
+// Office and the small Online warehouse are one channel.
 const CHANNELS = [
   { account: 'EDV', warehouse: /^kvillage$/, channel: 'kv' },
+  { account: 'BFT', warehouse: /^paradisepark$/, channel: 'pp' },
+  { account: 'BFT', warehouse: /^centralcl$/, channel: 'cl' },
+  { account: 'EDV', warehouse: /^coollabocenlp3f$/, channel: 'lp' },
+  { account: 'BFT', warehouse: /^siamdiscovery$/, channel: 'sd' },
   { account: 'BFT', warehouse: /^(office|online)$/, channel: 'online' },
 ];
 
@@ -66,7 +71,8 @@ function dictionaries(names) {
 }
 
 /**
- * @returns {{ asOf: string, items: Record<string, { kv?: number[], online?: number[], last?: { kv?: number[], online?: number[] } }> }}
+ * @returns {{ asOf: string, items: Record<string, { [channel: string]: number[], last?: Record<string, number[]> }> }}
+ *   channels: kv, pp, cl, lp, sd (stores) and online
  *   keyed by `${colourId}|${gender}` (gender: M, W or U for unisex)
  */
 export function reduceStock(feed) {

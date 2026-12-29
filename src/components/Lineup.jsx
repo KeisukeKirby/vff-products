@@ -4,7 +4,7 @@ import DATA from '../data/lineup.json';
 import { useLang } from '../lib/i18n';
 import { askMessage, fmt, lineCopy, lineUrl } from '../lib/order';
 import { useOrder } from '../lib/orderStore';
-import { availability, channelsOf, useStock } from '../lib/stock';
+import { STORE_CH, availability, channelsOf, inStore, useStock } from '../lib/stock';
 import Modal from './Modal';
 import './Lineup.css';
 
@@ -18,13 +18,14 @@ const GENDER_ROWS = ['M', 'W', 'U'];
 const gLabel = (t, g) => (g === 'M' ? t.men : g === 'W' ? t.women : t.unisex);
 const gMatch = (g, filter) => filter === 'all' || g === filter || g === 'U';
 
+const STORE_ICON = (
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+    <path d="M3.5 9.2 5 4.5h14l1.5 4.7a2.6 2.6 0 0 1-4.9 1.1 2.7 2.7 0 0 1-5.1 0 2.7 2.7 0 0 1-5.1 0 2.6 2.6 0 0 1-1.9-1.1z" />
+    <path d="M5 12v7.5h14V12M9.5 19.5v-4.5h5v4.5" />
+  </svg>
+);
 export const ICON = {
-  kv: (
-    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-      <path d="M3.5 9.2 5 4.5h14l1.5 4.7a2.6 2.6 0 0 1-4.9 1.1 2.7 2.7 0 0 1-5.1 0 2.7 2.7 0 0 1-5.1 0 2.6 2.6 0 0 1-1.9-1.1z" />
-      <path d="M5 12v7.5h14V12M9.5 19.5v-4.5h5v4.5" />
-    </svg>
-  ),
+  ...Object.fromEntries(STORE_CH.map((c) => [c, STORE_ICON])),
   online: (
     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
       <path d="M12 3 20 7.2v9.6L12 21l-8-4.2V7.2z" />
@@ -32,8 +33,6 @@ export const ICON = {
     </svg>
   ),
 };
-const CH_LABEL = { kv: 'chStore', online: 'chOnline' };
-const CH = ['kv', 'online'];
 
 /** Icons for the channels a colour (or one size of it) is available through. */
 export function Channels({ list, t, compact = false }) {
@@ -41,9 +40,9 @@ export function Channels({ list, t, compact = false }) {
   return (
     <ul className={`vf-ch${compact ? ' vf-ch--compact' : ''}`}>
       {list.map((c) => (
-        <li key={c} className={`vf-ch__i vf-ch__i--${c}`} title={t[CH_LABEL[c]]}>
+        <li key={c} className={`vf-ch__i vf-ch__i--${c}`}>
           {ICON[c]}
-          <span>{t[CH_LABEL[c]]}</span>
+          <span>{t.ch[c]}</span>
         </li>
       ))}
     </ul>
@@ -86,29 +85,41 @@ function SwatchRows({ rows, cur, onSelect, t }) {
 
 function Sizes({ item, size, onSize, t, nudge }) {
   const av = item.av;
+  // Pointing at a size previews where it is; a tap (the chosen size) keeps it shown.
+  const [hover, setHover] = useState(null);
+  const shown = hover ?? size;
   return (
     <div className={`vf-sizes${nudge ? ' is-nudge' : ''}`}>
       <p className="vf-sizes__label">
         {t.size}
         {nudge && !size && <b> — {t.pickSize}</b>}
       </p>
-      <div className="vf-chips" role="group" aria-label={t.size}>
+      <div className="vf-chips" role="group" aria-label={t.size} onMouseLeave={() => setHover(null)}>
         {av.sizes.map((s) => (
-          <button key={s} className="vf-chip" aria-pressed={size === s} onClick={() => onSize(size === s ? null : s)}>
+          <button
+            key={s}
+            className="vf-chip"
+            aria-pressed={size === s}
+            onMouseEnter={() => setHover(s)}
+            onFocus={() => setHover(s)}
+            onBlur={() => setHover(null)}
+            onClick={() => onSize(size === s ? null : s)}
+          >
             {s}
           </button>
         ))}
       </div>
-      {size ? (
-        <div className="vf-sizes__where">
-          <Channels list={channelsOf(av, size)} t={t} />
-          {av.last.has(size) && <span className="vf-last">{t.lastPair}</span>}
-        </div>
-      ) : (
-        <div className="vf-sizes__where">
-          <Channels list={CH.filter((c) => av[c].length)} t={t} />
-        </div>
-      )}
+      <div className="vf-sizes__where" aria-live="polite">
+        {shown && av.sizes.includes(shown) ? (
+          <>
+            <span className="vf-sizes__eu">EU {shown}</span>
+            <Channels list={channelsOf(av, shown)} t={t} compact />
+            {av.last.has(shown) && <span className="vf-last">{t.lastPair}</span>}
+          </>
+        ) : (
+          <span className="vf-sizes__hint">{t.sizeHint}</span>
+        )}
+      </div>
     </div>
   );
 }
@@ -210,16 +221,7 @@ function SizeTable({ av, size, onSize, t }) {
       <thead>
         <tr>
           <th>{t.size}</th>
-          {CH
-            .filter((c) => av[c].length)
-            .map((c) => (
-              <th key={c} title={t[CH_LABEL[c]]}>
-                <span className={`vf-ch__i vf-ch__i--${c}`}>
-                  {ICON[c]}
-                  <span>{t[`${CH_LABEL[c]}Short`]}</span>
-                </span>
-              </th>
-            ))}
+          <th>{t.availability}</th>
         </tr>
       </thead>
       <tbody>
@@ -229,15 +231,11 @@ function SizeTable({ av, size, onSize, t }) {
               <button className="vf-chip" aria-pressed={size === s}>
                 {s}
               </button>
+            </td>
+            <td>
+              <Channels list={channelsOf(av, s)} t={t} compact />
               {av.last.has(s) && <span className="vf-last">{t.lastPair}</span>}
             </td>
-            {CH
-              .filter((c) => av[c].length)
-              .map((c) => (
-                <td key={c} className={av[c].includes(s) ? `vf-yes vf-yes--${c}` : 'vf-no'}>
-                  {av[c].includes(s) ? '●' : '–'}
-                </td>
-              ))}
           </tr>
         ))}
       </tbody>
@@ -489,7 +487,7 @@ export default function Lineup() {
     const words = q.trim().toLowerCase().split(/\s+/).filter(Boolean);
     const keep = (m, it) => {
       if (!gMatch(it.g, g)) return false;
-      if (ch === 'kv' && !it.av.kv.length) return false;
+      if (ch === 'kv' && !inStore(it.av)) return false;
       if (ch === 'online' && !it.av.online.length) return false;
       if (ch === 'new' && !it.cw.isNew) return false;
       if (!words.length) return true;
@@ -613,12 +611,14 @@ export default function Lineup() {
         </div>
 
         <ul className="vf-legend" aria-label={t.availability}>
-          {CH.map((c) => (
-            <li key={c} className={`vf-ch__i vf-ch__i--${c}`}>
-              {ICON[c]}
-              <span>{t[CH_LABEL[c]]}</span>
-            </li>
-          ))}
+          <li className="vf-ch__i vf-ch__i--kv">
+            {ICON.kv}
+            <span>{t.legStore}</span>
+          </li>
+          <li className="vf-ch__i vf-ch__i--online">
+            {ICON.online}
+            <span>{t.ch.online}</span>
+          </li>
           <li className="vf-legend__time">
             {t.stUpdated}: {updated}
           </li>
