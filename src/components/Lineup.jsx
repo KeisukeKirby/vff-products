@@ -252,7 +252,10 @@ function Card({ m, rows, item, size, onSelect, onSize, onOpen, t, lang }) {
         </div>
         <div className="lu-price">
           <span className="lu-now">฿{fmt(m.price)}</span>
-            <span className="vf-vat">{t.vat}</span>
+          <span className="vf-vat">{t.vat}</span>
+          <button type="button" className="vf-seedetails" onClick={onOpen}>
+            {t.seeDetails}
+          </button>
         </div>
         <Sizes
           item={item}
