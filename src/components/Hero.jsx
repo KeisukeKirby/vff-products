@@ -5,10 +5,10 @@ import { scrollToId } from '../lib/nav';
 // [left, right] with the focal point of each photo (CSS object-position).
 // ?hero=b / c / d previews the other pairs.
 const SETS = {
-  a: [['a-l', '50% 78%'], ['a-r', '50% 45%']],
-  b: [['b-l', '55% 60%'], ['b-r', '50% 70%']],
-  c: [['c-l', '50% 60%'], ['c-r', '45% 70%']],
-  d: [['d-l', '50% 65%'], ['d-r', '50% 45%']],
+  a: [['a-l', '50% 80%'], ['a-r', '50% 78%']], // V-Run | Trailope
+  b: [['b-l', '50% 75%'], ['b-r', '50% 80%']], // V-Soul | Groundsplay LS
+  c: [['c-l', '50% 45%'], ['c-r', '50% 60%']], // Spidrwalk | Scramkey
+  d: [['d-l', '12% 85%'], ['d-r', '50% 45%']], // Graspifier | KSO EVO
 };
 
 function pick() {

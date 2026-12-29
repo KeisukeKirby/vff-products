@@ -89,7 +89,7 @@ export function OrderSheet() {
 
         <div className="vf-total">
           <span>
-            {t.oTotal} · {t.oPairs(items.length)}
+            {t.oTotal} · {t.oPairs(items.length)} · {t.vat}
           </span>
           <b>฿{fmt(total)}</b>
         </div>

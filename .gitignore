@@ -16,3 +16,5 @@ sources/*.jpg
 sources/*.txt
 
 __pycache__/
+
+.vercel

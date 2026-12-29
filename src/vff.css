@@ -243,3 +243,8 @@ html:lang(ja) body { line-height: 1.6; }
 
 /* ---------- size guide preview: both tables in full, down to men's EU 48 ---------- */
 .vf-size__thumb { max-height: none; aspect-ratio: 1500 / 1235; }
+
+/* price note */
+.vf-vat { font-size: 11.5px; color: var(--lu-muted); letter-spacing: .02em; align-self: flex-end; padding-bottom: 3px; }
+/* size guide preview stops right under the men's EU 48 row */
+.vf-size__thumb { aspect-ratio: 1500 / 1170; }

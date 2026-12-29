@@ -29,7 +29,7 @@ export function orderMessage(items, { receive = 'undecided', lang = 'en' } = {})
   });
   const total = items.reduce((a, it) => a + it.price, 0);
   lines.push('');
-  lines.push(`Total: THB ${fmt(total)} (${items.length} pair${items.length === 1 ? '' : 's'})`);
+  lines.push(`Total: THB ${fmt(total)} (${items.length} pair${items.length === 1 ? '' : 's'}, VAT included)`);
   lines.push(`Receive: ${RECEIVE[receive]}`);
   lines.push('(sent from the product page)');
   return lines.join('\n');

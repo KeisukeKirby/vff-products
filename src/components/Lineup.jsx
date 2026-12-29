@@ -180,6 +180,7 @@ function Card({ m, rows, item, size, onSelect, onSize, onOpen, t, lang }) {
         </div>
         <div className="lu-price">
           <span className="lu-now">฿{fmt(m.price)}</span>
+            <span className="vf-vat">{t.vat}</span>
         </div>
         <Sizes
           item={item}
@@ -334,6 +335,7 @@ function Detail({ m, rows, item, size, onSelect, onSize, onClose, onChart, t, la
           </div>
           <div className="lu-price">
             <span className="lu-now">฿{fmt(m.price)}</span>
+            <span className="vf-vat">{t.vat}</span>
             {cw.isNew && <span className="vf-badge vf-badge--inline">{t.badgeNew}</span>}
           </div>
 
