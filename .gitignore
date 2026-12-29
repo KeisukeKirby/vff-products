@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.vercel/
+*.local
+.DS_Store
+
+# raw stock feed, stock quantities and the supplier packing list stay local
+data/zort_snapshot.json
+data/stock_probe.json
+data/packing_CN27002C.tsv
+
+# downloaded source photos and scratch sheets
+sources/img_raw/
+sources/vivo_ref/
+sources/*.jpg
+sources/*.txt
