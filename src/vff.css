@@ -277,3 +277,11 @@ html:lang(ja) body { line-height: 1.6; }
 .vf-sentask button, .vf-sentask a { display: flex; align-items: center; justify-content: center; min-height: 40px; padding: 0 8px; border-radius: 8px; border: 1.5px solid #111; background: #fff; color: #111; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
 .vf-sentask a { background: #06c755; border-color: #06c755; color: #fff; }
 .vf-sentask--ok { font-weight: 600; }
+
+/* computer: the order as a QR code, scanned with the phone that has LINE */
+.vf-qrbox { display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: center; margin-top: 14px; padding: 14px; border: 2px solid #06c755; border-radius: 12px; background: #f1fbf5; }
+.vf-qr { display: block; border-radius: 6px; }
+.vf-qrbox b { display: block; font-size: 16px; line-height: 1.35; }
+.vf-qrbox p { margin: 6px 0 0; font-size: 13.5px; line-height: 1.5; color: #333; }
+@media (max-width: 560px) { .vf-qrbox { grid-template-columns: 1fr; justify-items: center; text-align: center; } }
+.vf-send.vf-send--pc { min-height: 44px; font-size: 15px; background: #fff; color: #111; border: 1.5px solid #111; box-shadow: none; }

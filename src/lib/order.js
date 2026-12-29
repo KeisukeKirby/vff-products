@@ -46,10 +46,15 @@ export function askMessage({ model, colour, g, lang = 'en', topic = '' } = {}) {
 const UA = typeof navigator === 'undefined' ? '' : navigator.userAgent;
 export const ON_PHONE = /Android|iPhone|iPad|iPod/i.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1);
 
+/** The phone link: opens the chat with `text` typed in. Also what the order QR code holds. */
+export function lineMessageUrl(text) {
+  return `https://line.me/R/oaMessage/${encodeURIComponent(CONTACT.line)}/?${encodeURIComponent(text)}`;
+}
+
 export function lineUrl(text) {
   // Straight to the account's own page (QR code and Chat button), not through line.me's redirect
   if (!ON_PHONE) return `https://page.line.me/${CONTACT.line.replace('@', '')}?openQrModal=true`;
-  return `https://line.me/R/oaMessage/${encodeURIComponent(CONTACT.line)}/?${encodeURIComponent(text)}`;
+  return lineMessageUrl(text);
 }
 
 const COPIED = {

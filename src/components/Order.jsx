@@ -3,7 +3,8 @@ import { track } from '@vercel/analytics';
 import Modal from './Modal';
 import { CONTACT } from '../data/stores';
 import { useLang } from '../lib/i18n';
-import { askMessage, fmt, lineCopy, lineUrl, orderMessage } from '../lib/order';
+import { ON_PHONE, askMessage, fmt, lineCopy, lineMessageUrl, lineUrl, orderMessage } from '../lib/order';
+import QrCode from './QrCode';
 import { lineKey, useOrder } from '../lib/orderStore';
 import { ICON, LineGlyph } from './Lineup';
 
@@ -138,17 +139,27 @@ export function OrderSheet() {
           </p>
         )}
 
+        {!ON_PHONE && (
+          <div className="vf-qrbox">
+            <QrCode text={lineMessageUrl(text)} label={t.oQrAlt} />
+            <div>
+              <b>{t.oQrTitle}</b>
+              <p>{t.oQrLead}</p>
+            </div>
+          </div>
+        )}
+
         <a
-          className="iq-send vf-send"
+          className={ON_PHONE ? 'iq-send vf-send' : 'iq-send vf-send vf-send--pc'}
           href={lineUrl(text)}
           target="_blank"
           rel="noopener noreferrer"
           onClick={() => toLine(false)}
         >
           <LineGlyph />
-          {t.oSend}
+          {ON_PHONE ? t.oSend : t.oSendPc}
         </a>
-        <p className="vf-sendhint">{t.oSendHint}</p>
+        {ON_PHONE && <p className="vf-sendhint">{t.oSendHint}</p>}
 
         <ol className="vf-next" aria-label={t.oNext}>
           {t.oSteps.map((s) => (
