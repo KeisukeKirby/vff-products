@@ -166,5 +166,149 @@
    "50% 75%",
    "V-Run Total Ivory"
   ]
+ ],
+ "g1": [
+  [
+   "g-l",
+   "50% 75%",
+   "V-Run Total Black"
+  ],
+  [
+   "g1-r",
+   "50% 80%",
+   "Groundsplay LS Ivory/Deep Lake"
+  ]
+ ],
+ "g2": [
+  [
+   "g-l",
+   "50% 75%",
+   "V-Run Total Black"
+  ],
+  [
+   "g2-r",
+   "50% 45%",
+   "Spidrwalk Brown/Black"
+  ]
+ ],
+ "g3": [
+  [
+   "g-l",
+   "50% 75%",
+   "V-Run Total Black"
+  ],
+  [
+   "g3-r",
+   "50% 75%",
+   "V-Soul Lime Green"
+  ]
+ ],
+ "g4": [
+  [
+   "g-l",
+   "50% 75%",
+   "V-Run Total Black"
+  ],
+  [
+   "g4-r",
+   "50% 78%",
+   "Trailope"
+  ]
+ ],
+ "g5": [
+  [
+   "g-l",
+   "50% 75%",
+   "V-Run Total Black"
+  ],
+  [
+   "g5-r",
+   "50% 75%",
+   "V-Run Total Ivory"
+  ]
+ ],
+ "g6": [
+  [
+   "g-l",
+   "50% 75%",
+   "V-Run Total Black"
+  ],
+  [
+   "g6-r",
+   "50% 80%",
+   "V-Run Fig/Ivory/A.Green"
+  ]
+ ],
+ "g7": [
+  [
+   "g-l",
+   "50% 75%",
+   "V-Run Total Black"
+  ],
+  [
+   "g7-r",
+   "50% 60%",
+   "Scramkey"
+  ]
+ ],
+ "g8": [
+  [
+   "g-l",
+   "50% 75%",
+   "V-Run Total Black"
+  ],
+  [
+   "g8-r",
+   "50% 55%",
+   "Graspifier Ivory/Fuchsia"
+  ]
+ ],
+ "g9": [
+  [
+   "g-l",
+   "50% 75%",
+   "V-Run Total Black"
+  ],
+  [
+   "g9-r",
+   "50% 45%",
+   "KSO EVO Deep Lake/Black"
+  ]
+ ],
+ "g10": [
+  [
+   "g-l",
+   "50% 75%",
+   "V-Run Total Black"
+  ],
+  [
+   "g10-r",
+   "50% 55%",
+   "Trailope WP Brown/Black"
+  ]
+ ],
+ "g11": [
+  [
+   "g-l",
+   "50% 75%",
+   "V-Run Total Black"
+  ],
+  [
+   "g11-r",
+   "50% 85%",
+   "Groundsplay"
+  ]
+ ],
+ "g12": [
+  [
+   "g-l",
+   "50% 75%",
+   "V-Run Total Black"
+  ],
+  [
+   "g12-r",
+   "50% 50%",
+   "Spidrwalk Fuchsia"
+  ]
  ]
 }

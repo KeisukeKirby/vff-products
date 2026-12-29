@@ -6,7 +6,7 @@ import { scrollToId } from '../lib/nav';
 // Two photos side by side, like the VIVOBAREFOOT page. The pairs come from
 // tools/build_hero.py: [file, focal point (CSS object-position), model shown].
 // Opening the page with ?hero=<letter> shows that pair plus a row of letters
-// to flip through all of them; visitors without the parameter get DEFAULT.
+// to flip through them (g1, g2, … keep the left photo of g and vary the right); visitors without the parameter get DEFAULT.
 const DEFAULT = 'a';
 
 export default function Hero() {
@@ -42,7 +42,7 @@ export default function Hero() {
       {asked !== null && (
         <div className="vf-heropick">
           <div className="vf-heropick__row">
-            {Object.keys(SETS).map((k) => (
+            {Object.keys(SETS).filter((k) => /\d/.test(k) === /\d/.test(key)).map((k) => (
               <button key={k} type="button" aria-pressed={k === key} onClick={() => setKey(k)}>
                 {k.toUpperCase()}
               </button>

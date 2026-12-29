@@ -53,6 +53,23 @@ SETS = {
 }
 
 
+# Right-hand candidates shown next to the left photo of set "g" (keys g1, g2, …)
+G_RIGHT = [
+    (M, 81, "Groundsplay LS Ivory/Deep Lake", 50, 80),
+    (L, 29, "Spidrwalk Brown/Black", 50, 45),
+    (S, 18, "V-Soul Lime Green", 50, 75),
+    (L, 45, "Trailope", 50, 78),
+    (S, 24, "V-Run Total Ivory", 50, 75),
+    (S, 55, "V-Run Fig/Ivory/A.Green", 50, 80),
+    (L, 19, "Scramkey", 50, 60),
+    (S, 13, "Graspifier Ivory/Fuchsia", 50, 55),
+    (M, 0, "KSO EVO Deep Lake/Black", 50, 45),
+    (M, 95, "Trailope WP Brown/Black", 50, 55),
+    (S, 5, "Groundsplay", 50, 85),
+    (M, 14, "Spidrwalk Fuchsia", 50, 50),
+]
+
+
 def main():
     out = ROOT / "public/img/hero"
     out.mkdir(parents=True, exist_ok=True)
@@ -73,6 +90,22 @@ def main():
         d.text((x0 + 4, y0 + 5), f"{k.upper()}   {pair[0][2]}  |  {pair[1][2]}", fill="black", font=font)
         meta[k] = [[f"{k}-{s}", f"{p[3]}% {p[4]}%", p[2]] for s, p in zip("lr", pair)]
     sheet.save(ROOT / "sources/hero_split_candidates.jpg", quality=86)
+    gl = SETS["g"][0]
+    left = Image.open(out / "g-l.jpg")
+    rows = -(-len(G_RIGHT) // cols)
+    sheet = Image.new("RGB", (cols * (cw + 20), rows * (ch + 40)), "white")
+    d = ImageDraw.Draw(sheet)
+    lhalf = ImageOps.fit(left, (cw // 2, ch), Image.LANCZOS, centering=(gl[3] / 100, gl[4] / 100))
+    for n, (fn, i, label, fx, fy) in enumerate(G_RIGHT, 1):
+        x0, y0 = ((n - 1) % cols) * (cw + 20), ((n - 1) // cols) * (ch + 40)
+        im = ImageOps.exif_transpose(fn(i)).convert("RGB")
+        im.thumbnail((1500, 1800), Image.LANCZOS)
+        im.save(out / f"g{n}-r.jpg", quality=80, optimize=True, progressive=True)
+        sheet.paste(lhalf, (x0, y0 + 30))
+        sheet.paste(ImageOps.fit(im, (cw // 2, ch), Image.LANCZOS, centering=(fx / 100, fy / 100)), (x0 + cw // 2, y0 + 30))
+        d.text((x0 + 4, y0 + 5), f"G{n}   {gl[2]}  |  {label}", fill="black", font=font)
+        meta[f"g{n}"] = [["g-l", f"{gl[3]}% {gl[4]}%", gl[2]], [f"g{n}-r", f"{fx}% {fy}%", label]]
+    sheet.save(ROOT / "sources/hero_g_right_candidates.jpg", quality=86)
     (ROOT / "src/data/hero.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     print(len(SETS), "sets", sum(f.stat().st_size for f in out.glob("*.jpg")) // 1024, "KB")
 
