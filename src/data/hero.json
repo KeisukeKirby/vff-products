@@ -332,7 +332,12 @@
   [
    "main-r",
    "60% 55%",
-   "Trailope WP Brown/Black"
+   "Trailope WP Brown/Black",
+   {
+    "pos": "0% 100%",
+    "zoom": 1.35,
+    "origin": "50% 100%"
+   }
   ]
  ]
 }

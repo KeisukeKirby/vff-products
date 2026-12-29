@@ -116,6 +116,7 @@ function parsePacking(tsv) {
 
 // --- build -----------------------------------------------------------------
 const needed = await json('data/colours_needed.json');
+const LEAD_COLOUR = { trailope: 'trailope_deeplake', valpha: 'valpha_limegreenblack', ksoevo: 'ksoevo_deeplakeblack' };
 const legacy = await json('data/legacy_lineup_data.json');
 const images = existsSync(new URL('data/images.json', root)) ? await json('data/images.json') : {};
 const stock = (await json('src/data/stock.json')).items;
@@ -175,6 +176,9 @@ const lineup = MODELS.map((def) => {
         isNew: !!c.new && id !== 'graspifier_totalblack',
       };
     });
+  // Owner's pick for the colour a card opens on (shown first when it is in stock).
+  const lead = LEAD_COLOUR[slug(def.name)];
+  if (lead) cw.sort((x, y) => (y.id === lead) - (x.id === lead));
   if (!cw.length) throw new Error(`no colourways for ${def.name}`);
   return {
     id: slug(def.name),

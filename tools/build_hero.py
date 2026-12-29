@@ -73,6 +73,8 @@ G_RIGHT = [
 
 
 CHOSEN = 8  # the right-hand candidate the owner picked
+# Phone widths: where to look in each half of the chosen pair, and how far to zoom in
+MAIN_MOBILE = [None, {"pos": "0% 100%", "zoom": 1.35, "origin": "50% 100%"}]
 
 
 def main():
@@ -118,6 +120,12 @@ def main():
     for side, src in (("l", "g-l"), ("r", f"g{CHOSEN}-r")):
         shutil.copyfile(out / f"{src}.jpg", out / f"main-{side}.jpg")
     meta["main"] = [["main-l", meta[f"g{CHOSEN}"][0][1], meta[f"g{CHOSEN}"][0][2]], ["main-r", meta[f"g{CHOSEN}"][1][1], meta[f"g{CHOSEN}"][1][2]]]
+    for half, mobile in zip(meta["main"], MAIN_MOBILE):
+        if mobile:
+            half.append(mobile)
+    # Link preview (og:image): the V-Run Total Black photo, 1200x630
+    og = ImageOps.fit(Image.open(out / "g-l.jpg"), (1200, 630), Image.LANCZOS, centering=(0.5, 0.95))
+    og.save(ROOT / "public/img/og.jpg", quality=84, optimize=True, progressive=True)
     (ROOT / "src/data/hero.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     print(len(SETS), "sets", sum(f.stat().st_size for f in out.glob("*.jpg")) // 1024, "KB")
 

@@ -510,23 +510,6 @@
    },
    "cw": [
     {
-     "id": "trailope_black",
-     "colour": "Black",
-     "genders": [
-      "M"
-     ],
-     "side": "img/side/trailope_black.png",
-     "sideIsFallback": false,
-     "gallery": [
-      "img/gallery/trailope_black_1.webp",
-      "img/gallery/trailope_black_2.webp",
-      "img/gallery/trailope_black_3.webp",
-      "img/gallery/trailope_black_4.webp",
-      "img/gallery/trailope_black_5.webp"
-     ],
-     "isNew": false
-    },
-    {
      "id": "trailope_deeplake",
      "colour": "Deep Lake",
      "genders": [
@@ -540,6 +523,23 @@
       "img/gallery/trailope_deeplake_3.webp",
       "img/gallery/trailope_deeplake_4.webp",
       "img/gallery/trailope_deeplake_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "trailope_black",
+     "colour": "Black",
+     "genders": [
+      "M"
+     ],
+     "side": "img/side/trailope_black.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/trailope_black_1.webp",
+      "img/gallery/trailope_black_2.webp",
+      "img/gallery/trailope_black_3.webp",
+      "img/gallery/trailope_black_4.webp",
+      "img/gallery/trailope_black_5.webp"
      ],
      "isNew": false
     }
@@ -1192,6 +1192,23 @@
    },
    "cw": [
     {
+     "id": "valpha_limegreenblack",
+     "colour": "Lime Green / Black",
+     "genders": [
+      "M"
+     ],
+     "side": "img/side/valpha_limegreenblack.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/valpha_limegreenblack_1.webp",
+      "img/gallery/valpha_limegreenblack_2.webp",
+      "img/gallery/valpha_limegreenblack_3.webp",
+      "img/gallery/valpha_limegreenblack_4.webp",
+      "img/gallery/valpha_limegreenblack_5.webp"
+     ],
+     "isNew": false
+    },
+    {
      "id": "valpha_black",
      "colour": "Black",
      "genders": [
@@ -1223,23 +1240,6 @@
       "img/gallery/valpha_deeplake_3.webp",
       "img/gallery/valpha_deeplake_4.webp",
       "img/gallery/valpha_deeplake_5.webp"
-     ],
-     "isNew": false
-    },
-    {
-     "id": "valpha_limegreenblack",
-     "colour": "Lime Green / Black",
-     "genders": [
-      "M"
-     ],
-     "side": "img/side/valpha_limegreenblack.png",
-     "sideIsFallback": false,
-     "gallery": [
-      "img/gallery/valpha_limegreenblack_1.webp",
-      "img/gallery/valpha_limegreenblack_2.webp",
-      "img/gallery/valpha_limegreenblack_3.webp",
-      "img/gallery/valpha_limegreenblack_4.webp",
-      "img/gallery/valpha_limegreenblack_5.webp"
      ],
      "isNew": false
     }
@@ -1553,23 +1553,6 @@
    },
    "cw": [
     {
-     "id": "ksoevo_black",
-     "colour": "Black",
-     "genders": [
-      "M",
-      "W"
-     ],
-     "side": "img/side/ksoevo_black.png",
-     "sideIsFallback": false,
-     "gallery": [
-      "img/gallery/ksoevo_black_1.webp",
-      "img/gallery/ksoevo_black_2.webp",
-      "img/gallery/ksoevo_black_3.webp",
-      "img/gallery/ksoevo_black_4.webp"
-     ],
-     "isNew": false
-    },
-    {
      "id": "ksoevo_deeplakeblack",
      "colour": "Deep Lake / Black",
      "genders": [
@@ -1584,6 +1567,23 @@
       "img/gallery/ksoevo_deeplakeblack_3.webp",
       "img/gallery/ksoevo_deeplakeblack_4.webp",
       "img/gallery/ksoevo_deeplakeblack_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "ksoevo_black",
+     "colour": "Black",
+     "genders": [
+      "M",
+      "W"
+     ],
+     "side": "img/side/ksoevo_black.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/ksoevo_black_1.webp",
+      "img/gallery/ksoevo_black_2.webp",
+      "img/gallery/ksoevo_black_3.webp",
+      "img/gallery/ksoevo_black_4.webp"
      ],
      "isNew": false
     },

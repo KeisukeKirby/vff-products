@@ -39,7 +39,7 @@ html:lang(ja) body { line-height: 1.6; }
 .vf-hero { min-height: min(72vh, 640px); }
 .vf-hero .hero__bg { object-position: 50% 78%; }
 .vf-hero__logo { width: min(300px, 62vw); height: auto; }
-.vf-hero .hero__title { max-width: 14ch; }
+.vf-hero .hero__title { max-width: 14ch; margin-inline: auto; }
 .vf-hero .hero__store { max-width: 46ch; }
 
 /* ---------- lineup: channel icons ---------- */
@@ -217,7 +217,11 @@ html:lang(ja) body { line-height: 1.6; }
 
 /* ---------- hero: two photos side by side ---------- */
 .vf-hero__split { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr; }
-.vf-hero__split img { width: 100%; height: 100%; object-fit: cover; display: block; min-height: 0; }
+.vf-hero__half { overflow: hidden; min-width: 0; min-height: 0; }
+.vf-hero__half img { width: 100%; height: 100%; object-fit: cover; object-position: var(--pos); display: block; }
+@media (max-width: 700px) {
+  .vf-hero__half img { object-position: var(--mpos); transform: scale(var(--mzoom)); transform-origin: var(--morigin); }
+}
 .vf-hero .hero__scrim { background: linear-gradient(180deg, rgba(0, 0, 0, .42) 0%, rgba(0, 0, 0, .3) 45%, rgba(0, 0, 0, .55) 100%); }
 
 /* ---------- detail dialog: whole shoe in view, tap to enlarge ---------- */
@@ -255,3 +259,9 @@ html:lang(ja) body { line-height: 1.6; }
 .vf-heropick button { min-width: 30px; padding: 0 4px; height: 30px; border-radius: 50%; border: 0; background: transparent; color: #fff; font: 600 13px/1 var(--font-display); cursor: pointer; }
 .vf-heropick button[aria-pressed='true'] { background: var(--vf-yellow); color: #111; }
 .vf-heropick p { margin: 0; color: #fff; font-size: 12.5px; background: rgba(0, 0, 0, .6); padding: 3px 10px; border-radius: 999px; }
+
+/* phone: the two hero buttons share one row, which leaves a clear band of photo above them */
+@media (max-width: 700px) {
+  .vf-hero .hero__cta { display: flex; flex-wrap: nowrap; width: 100%; gap: 8px; margin-top: 180px; }
+  .vf-hero .hero__cta .btn { flex: 1 1 0; min-width: 0; padding-inline: 6px; font-size: 14px; white-space: nowrap; }
+}
