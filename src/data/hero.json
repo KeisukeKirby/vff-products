@@ -167,78 +167,6 @@
    "V-Run Total Ivory"
   ]
  ],
- "g1": [
-  [
-   "g-l",
-   "50% 75%",
-   "V-Run Total Black"
-  ],
-  [
-   "g1-r",
-   "50% 80%",
-   "Groundsplay LS Ivory/Deep Lake"
-  ]
- ],
- "g2": [
-  [
-   "g-l",
-   "50% 75%",
-   "V-Run Total Black"
-  ],
-  [
-   "g2-r",
-   "60% 45%",
-   "Scramkey"
-  ]
- ],
- "g3": [
-  [
-   "g-l",
-   "50% 75%",
-   "V-Run Total Black"
-  ],
-  [
-   "g3-r",
-   "50% 60%",
-   "Scramkey"
-  ]
- ],
- "g4": [
-  [
-   "g-l",
-   "50% 75%",
-   "V-Run Total Black"
-  ],
-  [
-   "g4-r",
-   "50% 75%",
-   "Scramkey"
-  ]
- ],
- "g5": [
-  [
-   "g-l",
-   "50% 75%",
-   "V-Run Total Black"
-  ],
-  [
-   "g5-r",
-   "50% 40%",
-   "Spidrwalk Brown/Black"
-  ]
- ],
- "g6": [
-  [
-   "g-l",
-   "50% 75%",
-   "V-Run Total Black"
-  ],
-  [
-   "g6-r",
-   "50% 60%",
-   "Spidrwalk"
-  ]
- ],
  "g7": [
   [
    "g-l",
@@ -248,7 +176,7 @@
   [
    "g7-r",
    "50% 70%",
-   "Trailope"
+   "Trailope WP Brown/Black"
   ]
  ],
  "g8": [
@@ -260,67 +188,139 @@
   [
    "g8-r",
    "60% 55%",
-   "Trailope"
+   "Trailope WP Brown/Black"
   ]
  ],
- "g9": [
+ "g14": [
   [
    "g-l",
    "50% 75%",
    "V-Run Total Black"
   ],
   [
-   "g9-r",
-   "50% 55%",
-   "Trailope"
+   "g14-r",
+   "50% 60%",
+   "Trailope WP Brown/Black"
   ]
  ],
- "g10": [
+ "g15": [
   [
    "g-l",
    "50% 75%",
    "V-Run Total Black"
   ],
   [
-   "g10-r",
-   "60% 40%",
-   "Trailope"
+   "g15-r",
+   "50% 75%",
+   "Trailope WP Brown/Black"
   ]
  ],
- "g11": [
+ "g16": [
   [
    "g-l",
    "50% 75%",
    "V-Run Total Black"
   ],
   [
-   "g11-r",
+   "g16-r",
+   "60% 30%",
+   "Trailope WP Brown/Black"
+  ]
+ ],
+ "g17": [
+  [
+   "g-l",
+   "50% 75%",
+   "V-Run Total Black"
+  ],
+  [
+   "g17-r",
+   "50% 40%",
+   "Spidrwalk Brown/Black"
+  ]
+ ],
+ "g19": [
+  [
+   "g-l",
+   "50% 75%",
+   "V-Run Total Black"
+  ],
+  [
+   "g19-r",
+   "50% 65%",
+   "Spidrwalk Brown/Black"
+  ]
+ ],
+ "g20": [
+  [
+   "g-l",
+   "50% 75%",
+   "V-Run Total Black"
+  ],
+  [
+   "g20-r",
+   "50% 70%",
+   "Groundsplay LS Ivory/Deep Lake"
+  ]
+ ],
+ "g21": [
+  [
+   "g-l",
+   "50% 75%",
+   "V-Run Total Black"
+  ],
+  [
+   "g21-r",
    "50% 80%",
    "V-Soul Lime Green"
   ]
  ],
- "g12": [
+ "g22": [
   [
    "g-l",
    "50% 75%",
    "V-Run Total Black"
   ],
   [
-   "g12-r",
-   "12% 85%",
+   "g22-r",
+   "50% 80%",
+   "V-Soul Lime Green"
+  ]
+ ],
+ "g23": [
+  [
+   "g-l",
+   "50% 75%",
+   "V-Run Total Black"
+  ],
+  [
+   "g23-r",
+   "50% 40%",
+   "V-Soul Black"
+  ]
+ ],
+ "g24": [
+  [
+   "g-l",
+   "50% 75%",
+   "V-Run Total Black"
+  ],
+  [
+   "g24-r",
+   "50% 80%",
    "Graspifier Ivory/Fuchsia"
   ]
  ],
- "g13": [
+ "g25": [
   [
    "g-l",
    "50% 75%",
    "V-Run Total Black"
   ],
   [
-   "g13-r",
-   "35% 12%",
-   "Groundsplay"
+   "g25-r",
+   "50% 50%",
+   "Graspifier Ivory/Fuchsia"
   ]
  ]
 }

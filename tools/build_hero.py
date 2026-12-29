@@ -54,20 +54,21 @@ SETS = {
 
 
 # Right-hand candidates shown next to the left photo of set "g" (keys g1, g2, …)
+# Only worn-shoe photos in colours that are in stock (check src/data/stock.json).
 G_RIGHT = [
-    (M, 81, "Groundsplay LS Ivory/Deep Lake", 50, 80),
-    (L, 0, "Scramkey", 60, 45),
-    (L, 16, "Scramkey", 50, 60),
-    (L, 8, "Scramkey", 50, 75),
-    (L, 32, "Spidrwalk Brown/Black", 50, 40),
-    (M, 94, "Spidrwalk", 50, 60),
-    (L, 51, "Trailope", 50, 70),
-    (L, 50, "Trailope", 60, 55),
-    (L, 75, "Trailope", 50, 55),
-    (L, 68, "Trailope", 60, 40),
-    (S, 17, "V-Soul Lime Green", 50, 80),
-    (S, 2, "Graspifier Ivory/Fuchsia", 12, 85),
-    (S, 10, "Groundsplay", 35, 12),
+    (7, L, 51, "Trailope WP Brown/Black", 50, 70),
+    (8, L, 50, "Trailope WP Brown/Black", 60, 55),
+    (14, L, 49, "Trailope WP Brown/Black", 50, 60),
+    (15, L, 52, "Trailope WP Brown/Black", 50, 75),
+    (16, L, 57, "Trailope WP Brown/Black", 60, 30),
+    (17, L, 30, "Spidrwalk Brown/Black", 50, 40),
+    (19, L, 38, "Spidrwalk Brown/Black", 50, 65),
+    (20, M, 82, "Groundsplay LS Ivory/Deep Lake", 50, 70),
+    (21, S, 19, "V-Soul Lime Green", 50, 80),
+    (22, S, 15, "V-Soul Lime Green", 50, 80),
+    (23, M, 100, "V-Soul Black", 50, 40),
+    (24, S, 3, "Graspifier Ivory/Fuchsia", 50, 80),
+    (25, S, 0, "Graspifier Ivory/Fuchsia", 50, 50),
 ]
 
 
@@ -99,8 +100,8 @@ def main():
     sheet = Image.new("RGB", (cols * (cw + 20), rows * (ch + 40)), "white")
     d = ImageDraw.Draw(sheet)
     lhalf = ImageOps.fit(left, (cw // 2, ch), Image.LANCZOS, centering=(gl[3] / 100, gl[4] / 100))
-    for n, (fn, i, label, fx, fy) in enumerate(G_RIGHT, 1):
-        x0, y0 = ((n - 1) % cols) * (cw + 20), ((n - 1) // cols) * (ch + 40)
+    for pos, (n, fn, i, label, fx, fy) in enumerate(G_RIGHT):
+        x0, y0 = (pos % cols) * (cw + 20), (pos // cols) * (ch + 40)
         im = ImageOps.exif_transpose(fn(i)).convert("RGB")
         im.thumbnail((1500, 1800), Image.LANCZOS)
         im.save(out / f"g{n}-r.jpg", quality=80, optimize=True, progressive=True)
