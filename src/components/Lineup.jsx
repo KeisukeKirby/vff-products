@@ -546,6 +546,12 @@ export default function Lineup() {
   const [size, setSize] = useState({}); // model id -> EU size
   const [openId, setOpenId] = useState(null);
   const [chart, setChart] = useState(false);
+  const [backTo, setBackTo] = useState(null);
+  const closeChart = () => {
+    setChart(false);
+    if (backTo) setOpenId(backTo);
+    setBackTo(null);
+  };
   const listRef = useRef(null);
 
   // Every colourway with something to sell, per gender, with its stock attached.
@@ -791,6 +797,9 @@ export default function Lineup() {
               onSize={(s) => chooseSize(open.m, s)}
               onClose={() => setOpenId(null)}
               onChart={() => {
+                // The chart cannot sit above the details dialog, so the details
+                // step aside and come back when the chart is closed.
+                setBackTo(open.m.id);
                 setOpenId(null);
                 setChart(true);
               }}
@@ -800,7 +809,7 @@ export default function Lineup() {
           );
         })()}
 
-      <Modal open={chart} onClose={() => setChart(false)} label={t.sizeGuide} wide image>
+      <Modal open={chart} onClose={closeChart} label={t.sizeGuide} wide image>
         <img className="modal__image" src="/img/size-chart.jpg" alt={t.sizeGuide} />
       </Modal>
     </section>
