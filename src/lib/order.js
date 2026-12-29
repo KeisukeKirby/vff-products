@@ -19,7 +19,7 @@ const ASK = {
 const G = { M: "Men's", W: "Women's", U: 'Unisex' };
 const CHANNEL = {
   kv: 'K Village',
-  pp: 'Barefoot Park (Paradise Park)',
+  pp: 'Paradise Park',
   cl: 'Central Chidlom',
   lp: 'Central Ladprao',
   sd: 'Siam Discovery',
@@ -42,6 +42,7 @@ export function orderMessage(items, { receive = 'undecided', lang = 'en' } = {})
   const hello = ask ? HELLO_ASK : HELLO;
   const lines = [`[${ask ? 'QUESTION' : 'ORDER'}] Vibram FiveFingers`, hello[lang] || hello.en, ''];
   items.forEach((it, i) => {
+    if (i) lines.push('');
     lines.push(`${i + 1}) ${it.model} - ${it.colour}`);
     lines.push(`   ${G[it.g]} EU ${it.size} / THB ${fmt(it.price)}`);
     if (it.channels?.length) lines.push(`   Stock: ${it.channels.map((c) => CHANNEL[c]).join(', ')}`);
@@ -49,6 +50,7 @@ export function orderMessage(items, { receive = 'undecided', lang = 'en' } = {})
   const total = items.reduce((a, it) => a + it.price, 0);
   lines.push('');
   lines.push(`Total: THB ${fmt(total)} (${items.length} pair${items.length === 1 ? '' : 's'}, VAT included)`);
+  lines.push('');
   lines.push(`Receive: ${RECEIVE[receive]}`);
   lines.push('(sent from the product page)');
   return lines.join('\n');

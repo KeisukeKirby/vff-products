@@ -59,7 +59,7 @@ const STR = {
     badgeNew: 'New',
     ch: {
       kv: 'K Village',
-      pp: 'Barefoot Park (Paradise Park)',
+      pp: 'Paradise Park',
       cl: 'Central Chidlom',
       lp: 'Central Ladprao',
       sd: 'Siam Discovery',
@@ -170,7 +170,7 @@ const STR = {
       ],
       [
         'Can I try them on first?',
-        'Yes. Tap a size to see which of our Bangkok stores has it on the shelf: K Village, Barefoot Park (Paradise Park), Central Chidlom, Central Ladprao or Siam Discovery. Our staff will help you with the fit.',
+        'Yes. Tap a size to see which of our Bangkok stores has it on the shelf: K Village, Paradise Park, Central Chidlom, Central Ladprao or Siam Discovery. Our staff will help you with the fit.',
       ],
       [
         'I have never worn FiveFingers. Where should I start?',
@@ -230,7 +230,7 @@ const STR = {
     badgeNew: 'ใหม่',
     ch: {
       kv: 'K Village',
-      pp: 'Barefoot Park (Paradise Park)',
+      pp: 'Paradise Park',
       cl: 'Central Chidlom',
       lp: 'Central Ladprao',
       sd: 'Siam Discovery',
@@ -336,7 +336,7 @@ const STR = {
       ],
       [
         'ลองสวมก่อนได้ไหม?',
-        'ได้ แตะที่ไซซ์เพื่อดูว่ามีที่สาขาไหนในกรุงเทพฯ: K Village, Barefoot Park (Paradise Park), Central Chidlom, Central Ladprao หรือ Siam Discovery พนักงานจะช่วยดูเรื่องความพอดีให้',
+        'ได้ แตะที่ไซซ์เพื่อดูว่ามีที่สาขาไหนในกรุงเทพฯ: K Village, Paradise Park, Central Chidlom, Central Ladprao หรือ Siam Discovery พนักงานจะช่วยดูเรื่องความพอดีให้',
       ],
       [
         'ไม่เคยใส่ FiveFingers ควรเริ่มอย่างไร?',

@@ -125,7 +125,7 @@ export const COUNTERS = [
   {
     id: 'cl',
     name: 'Central Chidlom',
-    where: 'Central Chidlom department store, Phloen Chit Road, Pathum Wan',
+    where: '3rd floor, Central Chidlom, Phloen Chit Road, Pathum Wan',
     access: 'BTS Chit Lom',
     hours: 'Every day 10:00 – 22:00',
     maps: 'https://maps.app.goo.gl/mMzfDovCCQjzD6h19',

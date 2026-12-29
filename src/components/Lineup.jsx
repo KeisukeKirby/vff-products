@@ -4,7 +4,7 @@ import DATA from '../data/lineup.json';
 import { useLang } from '../lib/i18n';
 import { askMessage, fmt, lineCopy, lineUrl } from '../lib/order';
 import { useOrder } from '../lib/orderStore';
-import { STORE_CH, availability, channelsOf, inStore, useStock } from '../lib/stock';
+import { CH, STORE_CH, availability, channelsOf, inStore, useStock } from '../lib/stock';
 import Modal from './Modal';
 import './Lineup.css';
 
@@ -215,31 +215,50 @@ function Card({ m, rows, item, size, onSelect, onSize, onOpen, t, lang }) {
   );
 }
 
+/** [38, 39, 40, 42] -> "38–40, 42" */
+function ranges(sizes) {
+  const runs = [];
+  for (const s of sizes) {
+    const last = runs[runs.length - 1];
+    if (last && s === last[1] + 1) last[1] = s;
+    else runs.push([s, s]);
+  }
+  return runs.map(([a, b]) => (a === b ? `${a}` : b === a + 1 ? `${a}, ${b}` : `${a}–${b}`)).join(', ');
+}
+
+/**
+ * Detail view: pick a size from one row of chips, then read where it is.
+ * Below, one line per place with the sizes it has; once a size is chosen the
+ * places that have it get a tick and the others fade back.
+ */
 function SizeTable({ av, size, onSize, t }) {
+  const places = CH.filter((c) => av[c].length);
   return (
-    <table className="vf-table">
-      <thead>
-        <tr>
-          <th>{t.size}</th>
-          <th>{t.availability}</th>
-        </tr>
-      </thead>
-      <tbody>
+    <div className="vf-where">
+      <div className="vf-chips" role="group" aria-label={t.size}>
         {av.sizes.map((s) => (
-          <tr key={s} className={size === s ? 'is-on' : undefined} onClick={() => onSize(size === s ? null : s)}>
-            <td>
-              <button className="vf-chip" aria-pressed={size === s}>
-                {s}
-              </button>
-            </td>
-            <td>
-              <Channels list={channelsOf(av, s)} t={t} compact />
-              {av.last.has(s) && <span className="vf-last">{t.lastPair}</span>}
-            </td>
-          </tr>
+          <button key={s} className="vf-chip" aria-pressed={size === s} onClick={() => onSize(size === s ? null : s)}>
+            {s}
+          </button>
         ))}
-      </tbody>
-    </table>
+      </div>
+      {size && av.last.has(size) && <span className="vf-last">{t.lastPair}</span>}
+      <ul className="vf-where__list">
+        {places.map((c) => {
+          const has = size ? av[c].includes(size) : true;
+          return (
+            <li key={c} className={has ? undefined : 'is-off'}>
+              <span className={`vf-ch__i vf-ch__i--${c}`}>
+                {ICON[c]}
+                <span>{t.ch[c]}</span>
+              </span>
+              <span className="vf-where__sizes">{ranges(av[c])}</span>
+              {size && <span className="vf-where__mark">{has ? '✓' : '–'}</span>}
+            </li>
+          );
+        })}
+      </ul>
+    </div>
   );
 }
 

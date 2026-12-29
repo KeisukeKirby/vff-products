@@ -34,6 +34,11 @@ export function OrderSheet() {
   const [receive, setReceive] = useState('undecided');
   const [copied, setCopied] = useState(false);
   const [help, setHelp] = useState(false);
+  const helpRef = useRef(null);
+  // Opening the by-hand steps brings all three into view.
+  useEffect(() => {
+    if (help) helpRef.current?.scrollIntoView({ behavior: 'smooth', block: 'end' });
+  }, [help]);
   const close = () => setOpen(false);
   // LINE only fills in the message; the customer still has to tap send there.
   // When they come back to this page after opening LINE, ask whether it went out.
@@ -204,7 +209,7 @@ export function OrderSheet() {
             {t.oNoLine}
           </button>
           {help && (
-            <ol className="vf-helpsteps">
+            <ol className="vf-helpsteps" ref={helpRef}>
               <li>
                 <i>1</i>
                 <button type="button" onClick={copy}>
