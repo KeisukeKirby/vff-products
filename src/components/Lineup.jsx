@@ -103,6 +103,8 @@ function Img({ src, alt = '', t, eager = false }) {
   );
 }
 
+const hasWorn = (items) => (items.some((it) => it.cw.worn > 0) ? 1 : 0);
+
 function SwatchRows({ rows, cur, onSelect, t }) {
   return (
     <div className="lu-rows">
@@ -586,7 +588,9 @@ export default function Lineup() {
       list: models
         .filter((x) => x.m.cat === cat)
         .map((x) => ({ m: x.m, items: x.items.filter((it) => keep(x.m, it)) }))
-        .filter((x) => x.items.length),
+        .filter((x) => x.items.length)
+        // Models that have photos of the shoe being worn come first.
+        .sort((a, b) => hasWorn(b.items) - hasWorn(a.items)),
     })).filter((x) => x.list.length);
   }, [models, g, ch, type, q, t]);
 
@@ -747,7 +751,12 @@ export default function Lineup() {
                         rows={rowsOf(items)}
                         item={item}
                         size={sizeOf(m, item)}
-                        onSelect={(it) => select(m, it)}
+                        onSelect={(it) => {
+                          // A colour on the card opens the details in that colour.
+                          select(m, it);
+                          setOpenId(m.id);
+                          track('detail_open', { model: m.name, from: 'colour' });
+                        }}
                         onSize={(s) => chooseSize(m, s)}
                         onOpen={() => {
                           setOpenId(m.id);

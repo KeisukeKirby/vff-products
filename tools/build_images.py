@@ -104,7 +104,8 @@ def manifest():
         "valpha_deeplake": off(V("W71_DeepLake")),
         "valpha_limegreenblack": off(V("W71_LimeGreenBlack")),
         "vrun_blacklimeblack": off(V("M31_2_BlackLimeBlack")),
-        "vrun_blackblue": poster((625, 1762, 1055, 1935), "pair_vrun_blackblue_M.jpg", notes="Cut from the SEP 2026 category poster."),
+        "vrun_blackblue": dict(side="poster:(625, 1762, 1055, 1935)", quality="poster", gallery=["file:drive2/vrun_blackblue_7.jpg"],
+                               notes="Side cut from the SEP 2026 category poster; pair shot from Drive folder 'V-Run_Black_Blue'."),
         "vrun_blackfig": off(V("W31_2_BlackFig")),
         "vrun_brownivoryblack": off(V("M31_2_BrownIvoryBlack")),
         "vrun_dustypink": dict(side="file:drive/vrun_dustypink_5.png", quality="official",
@@ -115,9 +116,13 @@ def manifest():
         "vrun_totalivory": off(V("M31_2_TotalIvory")),
         "vsoul_babyblue": off(soul("26W7205_V-Soul_Baby Blue")),
         "vsoul_black": off(soul_wh("black")[:1] + soul_wh("black")[1:] + soul("V-Soul_Black")[1:]),
-        "vsoul_fuchsia": poster((1062, 4615, 1475, 4772), "pair_vsoul_fuchsia_W.jpg", notes="Cut from the SEP 2026 category poster."),
+        "vsoul_fuchsia": dict(side="file:drive2/vsoul_fuchsia_2.jpg", quality="official",
+                              gallery=["file:drive2/vsoul_fuchsia_%s.jpg" % n for n in "6543"],
+                              notes="Pack shots supplied by Barefoot Inc (Drive folder 'V-SOUL_26W7204_Fucsia')."),
         "vsoul_ivorybasil": nolateral(po(9), po(9), PO_NOTE),
-        "vsoul_limegreen": poster((615, 4610, 1035, 4772), "pair_vsoul_limegreen_W.jpg", notes="Cut from the SEP 2026 category poster."),
+        "vsoul_limegreen": dict(side="file:drive2/vsoul_7203_0715.jpg", quality="official",
+                                gallery=["file:drive2/vsoul_7203_%s.jpg" % n for n in ("0698", "0913", "0702", "0199")],
+                                notes="Pack shots supplied by Barefoot Inc (Drive folder 'V_Soul_26W7203')."),
         "vsoul_nude": dict(side="file:drive/vsoul_nude_LATERAL.jpg", quality="official",
                            gallery=["file:drive/vsoul_nude_%s.jpg" % n for n in ("MAIN", "TOP", "MEDIAL", "SOLE")],
                            notes="Pack shots supplied by Barefoot Inc (Drive folder 'V-Soul_W_Nude', style 18W7203)."),
@@ -134,6 +139,72 @@ def manifest():
         "vibx_ivoryhoney": nolateral(po(18), po(18), PO_NOTE + " Matches the legacy 'SS Ivory/Honey' picture."),
     }
     return m
+
+
+# --- one order for every detail gallery ------------------------------------
+# After the side view: Pair, Top, Detail close-up, Medial / other side, Back, Sole, then Worn photos last.
+# ORDER tags each gallery source of a colourway, in manifest order ("-" drops a duplicate).
+KINDS = "PTDMBSW"
+ORDER = {
+    "breezandal_black": "SBDTP", "breezandal_ivorygreen": "SBDTP", "breezandal_mustardblack": "SBDTP",
+    "graspifier_ivoryfuchsia": "SDBTP", "graspifier_totalblack": "SDTP", "groundsplay_black": "SDTP",
+    "groundsplayls_blacklime": "SBDTP", "groundsplayls_ivorydeeplake": "SDBTWP", "groundsplayls_totalblack": "SBDTP",
+    "ksoevo_black": "SDBP", "ksoevo_deeplakeblack": "PTDBS", "ksoevo_figagreen": "SDBTP",
+    "scramkey_black": "SBDTP", "scramkey_deeplakeblack": "SBDTP",
+    "spidrwalk_brownblack": "SDBTWP", "spidrwalk_fuchsia": "SBDTP", "spidrwalk_limegreen": "SBDTP", "spidrwalk_totalblack": "SBDTP",
+    "trailope_black": "SDTMP", "trailope_deeplake": "SBDDTP", "trailopewp_brownblack": "SDTWP",
+    "valpha_black": "SDBTP", "valpha_deeplake": "SDBTP", "valpha_limegreenblack": "SBDTP",
+    "vrun_blacklimeblack": "SDBTP", "vrun_blackblue": "P", "vrun_blackfig": "SDBTP", "vrun_brownivoryblack": "SDBTWP",
+    "vrun_dustypink": "PTDSB", "vrun_figivoryagreen": "SDBTP", "vrun_totalblack": "SBDWP", "vrun_totalivory": "SDBTP",
+    "vsoul_babyblue": "SDBTP", "vsoul_black": "TBSD--P", "vsoul_fuchsia": "PDBS", "vsoul_limegreen": "PTDB",
+    "vsoul_nude": "PTMS", "vsoul_purple": "SDBTP", "vsoul_silver": "TBSD",
+    "vtrain20_blackblack": "PMTS", "vtrek_blackblack": "MSTPD", "vtrek_militarydarkgray": "TPDPM",
+}
+
+# Worn photos per colourway — only colours we carry, matched by eye against the pack shots.
+# Numbers index sources/worn_local.txt (W), hero_scene.txt (S), hero_all.txt (L), hero_more.txt (G).
+AW = HOME / "Downloads/AW"
+_rows = lambda f: [l.split("\t") for l in (ROOT / "sources" / f).read_text(encoding="utf-8").splitlines() if l]
+_W = lambda i: "aw:" + {int(r[0]): r[1] for r in _rows("worn_local.txt")}[i]
+_L = lambda i: "aw:Product Lineup/New Outdoor and Running lifestyle Assets/" + {int(r[0]): r[1] for r in _rows("hero_all.txt")}[i]
+_G = lambda i: "aw:" + {int(r[0]): r[2] for r in _rows("hero_more.txt")}[i]
+_S = lambda i: "zip:OneDrive_2026-06-16 (1).zip::" + {int(r[0]): r[1] for r in _rows("hero_scene.txt")}[i]
+WORN = {
+    "vrun_blacklimeblack": [(_W, 26), (_W, 36)],
+    "vrun_blackblue": [(_W, 44)],
+    "vrun_figivoryagreen": [(_S, 55), (_S, 58), (_S, 60)],
+    "vrun_totalblack": [(_S, 43), (_S, 32)],
+    "vrun_totalivory": [(_S, 23), (_S, 24), (_S, 25)],
+    "trailope_deeplake": [(_W, 35), (_W, 34)],
+    "trailopewp_brownblack": [(_L, 51), (_L, 50), (_L, 57)],
+    "scramkey_black": [(_W, 17), (_W, 16)],
+    "vtrek_blackblack": [(_W, 13)],
+    "spidrwalk_brownblack": [(_L, 30), (_L, 38)],
+    "spidrwalk_totalblack": [(_G, 94)],
+    "breezandal_black": [(_W, 43)],
+    "breezandal_ivorygreen": [(_W, 21), (_W, 19), (_W, 24)],
+    "valpha_black": [(_W, 14)],
+    "groundsplayls_ivorydeeplake": [(_G, 81)],
+    "vtrain20_blackblack": [(_W, 4)],
+    "vsoul_babyblue": [(_W, 50), (_W, 51)],
+    "vsoul_black": [(_W, 15), (_W, 12), (_G, 100)],
+    "vsoul_limegreen": [(_S, 19), (_S, 18), (_S, 17)],
+    "vsoul_silver": [(_W, 11), (_W, 0), (_W, 1)],
+    "graspifier_ivoryfuchsia": [(_S, 2), (_S, 3), (_S, 0)],
+}
+
+
+def ordered(cid, gallery):
+    """Gallery sources in the shared order, and how many worn photos end it."""
+    tags = ORDER.get(cid)
+    if not tags:
+        return gallery[:5], 0
+    assert len(tags) <= len(gallery), cid
+    pairs = [(k, s) for k, s in zip(tags, gallery) if k != "-"]
+    pairs.sort(key=lambda p: KINDS.index(p[0]))  # stable: keeps manifest order within a kind
+    pack = [s for k, s in pairs if k != "W"]
+    worn = [s for k, s in pairs if k == "W"] + [f(i) for f, i in WORN.get(cid, [])]
+    return pack + worn, len(worn)
 
 
 def fetch(url):
@@ -157,6 +228,8 @@ def load(src):
         return Image.open(LEGACY / src[7:])
     if src.startswith("file:"):
         return Image.open(RAW / src[5:])
+    if src.startswith("aw:"):
+        return Image.open(AW / src[3:].replace("\\", "/"))
     ext = src.split("?")[0].rsplit(".", 1)[-1]
     cache = RAW / f"{hashlib.sha1(src.encode()).hexdigest()[:16]}.{ext}"
     if not cache.exists() or cache.stat().st_size < 1000:
@@ -334,16 +407,17 @@ TUNE = {
 DARK_SPECKS = {"vrun_dustypink"}
 
 
-def gallery_frame(src):
+def gallery_frame(src, size=1200):
     im = load(src).convert("RGBA")
     flat = Image.new("RGB", im.size, "white")
     flat.paste(im, (0, 0), im)
-    flat.thumbnail((1200, 1200), Image.LANCZOS)
+    flat.thumbnail((size, size), Image.LANCZOS)
     return flat
 
 
 def build(cid, spec, side_only=False):
-    entry = {"side": None, "side_source": "", "side_quality": spec["quality"], "gallery": [], "notes": spec.get("notes", "")}
+    gallery, worn = ordered(cid, spec["gallery"])
+    entry = {"side": None, "side_source": "", "side_quality": spec["quality"], "gallery": [], "worn": worn, "notes": spec.get("notes", "")}
     side = ROOT / "public/img/side" / f"{cid}.png"
     side.unlink(missing_ok=True)
     if spec["side"]:
@@ -365,15 +439,16 @@ def build(cid, spec, side_only=False):
         entry["side"] = f"img/side/{cid}.png"
         entry["side_source"] = spec["side"].split("?")[0]
     done = sorted((ROOT / "public/img/gallery").glob(f"{cid}_*.webp"))
-    if side_only and len(done) == len(spec["gallery"][:5]):
-        entry["gallery"] = [f"img/gallery/{p.name}" for p in done]
-        spec = {**spec, "gallery": []}
+    if side_only and len(done) == len(gallery):
+        entry["gallery"] = [f"img/gallery/{cid}_{n}.webp" for n in range(1, len(gallery) + 1)]
+        gallery = []
         done = []
     for old in done:
         old.unlink()
-    for n, src in enumerate(spec["gallery"][:5], 1):
+    total = len(gallery)
+    for n, src in enumerate(gallery, 1):
         name = f"{cid}_{n}.webp"
-        gallery_frame(src).save(ROOT / "public/img/gallery" / name, "WEBP", quality=80, method=6)
+        gallery_frame(src, 1000 if n > total - worn else 1200).save(ROOT / "public/img/gallery" / name, "WEBP", quality=80, method=6)
         entry["gallery"].append(f"img/gallery/{name}")
     if spec.get("fallback"):
         im = load(spec["fallback"]).convert("RGBA")

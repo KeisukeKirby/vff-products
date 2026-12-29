@@ -170,6 +170,8 @@ const lineup = MODELS.map((def) => {
         side: img.side || img.fallback || null,
         sideIsFallback: !img.side && !!img.fallback,
         gallery: img.gallery || [],
+        // The last `worn` gallery photos show the shoe on a foot.
+        worn: img.worn || 0,
         // New = a model or colour that first came with the SS27 shipment. The page only
         // lists it once the stock board shows pairs on hand.
         // Graspifier Total Black is flagged new for its women's sizes only; the colour itself is a restock.

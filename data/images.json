@@ -8,8 +8,10 @@
    "img/gallery/breezandal_black_2.webp",
    "img/gallery/breezandal_black_3.webp",
    "img/gallery/breezandal_black_4.webp",
-   "img/gallery/breezandal_black_5.webp"
+   "img/gallery/breezandal_black_5.webp",
+   "img/gallery/breezandal_black_6.webp"
   ],
+  "worn": 1,
   "notes": ""
  },
  "breezandal_brownblack": {
@@ -31,8 +33,12 @@
    "img/gallery/breezandal_ivorygreen_2.webp",
    "img/gallery/breezandal_ivorygreen_3.webp",
    "img/gallery/breezandal_ivorygreen_4.webp",
-   "img/gallery/breezandal_ivorygreen_5.webp"
+   "img/gallery/breezandal_ivorygreen_5.webp",
+   "img/gallery/breezandal_ivorygreen_6.webp",
+   "img/gallery/breezandal_ivorygreen_7.webp",
+   "img/gallery/breezandal_ivorygreen_8.webp"
   ],
+  "worn": 3,
   "notes": ""
  },
  "breezandal_mustardblack": {
@@ -46,6 +52,7 @@
    "img/gallery/breezandal_mustardblack_4.webp",
    "img/gallery/breezandal_mustardblack_5.webp"
   ],
+  "worn": 0,
   "notes": ""
  },
  "graspifier_basilivory": {
@@ -67,8 +74,12 @@
    "img/gallery/graspifier_ivoryfuchsia_2.webp",
    "img/gallery/graspifier_ivoryfuchsia_3.webp",
    "img/gallery/graspifier_ivoryfuchsia_4.webp",
-   "img/gallery/graspifier_ivoryfuchsia_5.webp"
+   "img/gallery/graspifier_ivoryfuchsia_5.webp",
+   "img/gallery/graspifier_ivoryfuchsia_6.webp",
+   "img/gallery/graspifier_ivoryfuchsia_7.webp",
+   "img/gallery/graspifier_ivoryfuchsia_8.webp"
   ],
+  "worn": 3,
   "notes": "Page SKU is M06_1 but the files are women's style 26W0604."
  },
  "graspifier_totalblack": {
@@ -81,6 +92,7 @@
    "img/gallery/graspifier_totalblack_3.webp",
    "img/gallery/graspifier_totalblack_4.webp"
   ],
+  "worn": 0,
   "notes": ""
  },
  "groundsplay_black": {
@@ -93,6 +105,7 @@
    "img/gallery/groundsplay_black_3.webp",
    "img/gallery/groundsplay_black_4.webp"
   ],
+  "worn": 0,
   "notes": ""
  },
  "groundsplayls_blacklime": {
@@ -106,6 +119,7 @@
    "img/gallery/groundsplayls_blacklime_4.webp",
    "img/gallery/groundsplayls_blacklime_5.webp"
   ],
+  "worn": 0,
   "notes": ""
  },
  "groundsplayls_ivorydeeplake": {
@@ -117,8 +131,11 @@
    "img/gallery/groundsplayls_ivorydeeplake_2.webp",
    "img/gallery/groundsplayls_ivorydeeplake_3.webp",
    "img/gallery/groundsplayls_ivorydeeplake_4.webp",
-   "img/gallery/groundsplayls_ivorydeeplake_5.webp"
+   "img/gallery/groundsplayls_ivorydeeplake_5.webp",
+   "img/gallery/groundsplayls_ivorydeeplake_6.webp",
+   "img/gallery/groundsplayls_ivorydeeplake_7.webp"
   ],
+  "worn": 2,
   "notes": ""
  },
  "groundsplayls_ivoryorange": {
@@ -152,6 +169,7 @@
    "img/gallery/groundsplayls_totalblack_4.webp",
    "img/gallery/groundsplayls_totalblack_5.webp"
   ],
+  "worn": 0,
   "notes": ""
  },
  "ksoevo_black": {
@@ -164,6 +182,7 @@
    "img/gallery/ksoevo_black_3.webp",
    "img/gallery/ksoevo_black_4.webp"
   ],
+  "worn": 0,
   "notes": ""
  },
  "ksoevo_deeplakeblack": {
@@ -177,6 +196,7 @@
    "img/gallery/ksoevo_deeplakeblack_4.webp",
    "img/gallery/ksoevo_deeplakeblack_5.webp"
   ],
+  "worn": 0,
   "notes": ""
  },
  "ksoevo_figagreen": {
@@ -190,6 +210,7 @@
    "img/gallery/ksoevo_figagreen_4.webp",
    "img/gallery/ksoevo_figagreen_5.webp"
   ],
+  "worn": 0,
   "notes": ""
  },
  "scramkey_black": {
@@ -201,8 +222,11 @@
    "img/gallery/scramkey_black_2.webp",
    "img/gallery/scramkey_black_3.webp",
    "img/gallery/scramkey_black_4.webp",
-   "img/gallery/scramkey_black_5.webp"
+   "img/gallery/scramkey_black_5.webp",
+   "img/gallery/scramkey_black_6.webp",
+   "img/gallery/scramkey_black_7.webp"
   ],
+  "worn": 2,
   "notes": ""
  },
  "scramkey_deeplakeblack": {
@@ -216,6 +240,7 @@
    "img/gallery/scramkey_deeplakeblack_4.webp",
    "img/gallery/scramkey_deeplakeblack_5.webp"
   ],
+  "worn": 0,
   "notes": ""
  },
  "spidrwalk_brownblack": {
@@ -227,8 +252,12 @@
    "img/gallery/spidrwalk_brownblack_2.webp",
    "img/gallery/spidrwalk_brownblack_3.webp",
    "img/gallery/spidrwalk_brownblack_4.webp",
-   "img/gallery/spidrwalk_brownblack_5.webp"
+   "img/gallery/spidrwalk_brownblack_5.webp",
+   "img/gallery/spidrwalk_brownblack_6.webp",
+   "img/gallery/spidrwalk_brownblack_7.webp",
+   "img/gallery/spidrwalk_brownblack_8.webp"
   ],
+  "worn": 3,
   "notes": ""
  },
  "spidrwalk_fuchsia": {
@@ -242,6 +271,7 @@
    "img/gallery/spidrwalk_fuchsia_4.webp",
    "img/gallery/spidrwalk_fuchsia_5.webp"
   ],
+  "worn": 0,
   "notes": "Files are style 26M5004, listed on vibram.com under M50_Fuchsia."
  },
  "spidrwalk_limegreen": {
@@ -255,6 +285,7 @@
    "img/gallery/spidrwalk_limegreen_4.webp",
    "img/gallery/spidrwalk_limegreen_5.webp"
   ],
+  "worn": 0,
   "notes": ""
  },
  "spidrwalk_totalblack": {
@@ -266,8 +297,10 @@
    "img/gallery/spidrwalk_totalblack_2.webp",
    "img/gallery/spidrwalk_totalblack_3.webp",
    "img/gallery/spidrwalk_totalblack_4.webp",
-   "img/gallery/spidrwalk_totalblack_5.webp"
+   "img/gallery/spidrwalk_totalblack_5.webp",
+   "img/gallery/spidrwalk_totalblack_6.webp"
   ],
+  "worn": 1,
   "notes": ""
  },
  "tieralite_ivoryblack": {
@@ -311,6 +344,7 @@
    "img/gallery/trailope_black_4.webp",
    "img/gallery/trailope_black_5.webp"
   ],
+  "worn": 0,
   "notes": ""
  },
  "trailope_deeplake": {
@@ -322,8 +356,12 @@
    "img/gallery/trailope_deeplake_2.webp",
    "img/gallery/trailope_deeplake_3.webp",
    "img/gallery/trailope_deeplake_4.webp",
-   "img/gallery/trailope_deeplake_5.webp"
+   "img/gallery/trailope_deeplake_5.webp",
+   "img/gallery/trailope_deeplake_6.webp",
+   "img/gallery/trailope_deeplake_7.webp",
+   "img/gallery/trailope_deeplake_8.webp"
   ],
+  "worn": 2,
   "notes": "Files are style 26M7506, listed on vibram.com under M75_DeepLake."
  },
  "trailopewp_brownblack": {
@@ -335,8 +373,12 @@
    "img/gallery/trailopewp_brownblack_2.webp",
    "img/gallery/trailopewp_brownblack_3.webp",
    "img/gallery/trailopewp_brownblack_4.webp",
-   "img/gallery/trailopewp_brownblack_5.webp"
+   "img/gallery/trailopewp_brownblack_5.webp",
+   "img/gallery/trailopewp_brownblack_6.webp",
+   "img/gallery/trailopewp_brownblack_7.webp",
+   "img/gallery/trailopewp_brownblack_8.webp"
   ],
+  "worn": 4,
   "notes": ""
  },
  "valpha_black": {
@@ -348,8 +390,10 @@
    "img/gallery/valpha_black_2.webp",
    "img/gallery/valpha_black_3.webp",
    "img/gallery/valpha_black_4.webp",
-   "img/gallery/valpha_black_5.webp"
+   "img/gallery/valpha_black_5.webp",
+   "img/gallery/valpha_black_6.webp"
   ],
+  "worn": 1,
   "notes": ""
  },
  "valpha_deeplake": {
@@ -363,6 +407,7 @@
    "img/gallery/valpha_deeplake_4.webp",
    "img/gallery/valpha_deeplake_5.webp"
   ],
+  "worn": 0,
   "notes": ""
  },
  "valpha_limegreenblack": {
@@ -376,6 +421,7 @@
    "img/gallery/valpha_limegreenblack_4.webp",
    "img/gallery/valpha_limegreenblack_5.webp"
   ],
+  "worn": 0,
   "notes": ""
  },
  "vrun_blacklimeblack": {
@@ -387,8 +433,11 @@
    "img/gallery/vrun_blacklimeblack_2.webp",
    "img/gallery/vrun_blacklimeblack_3.webp",
    "img/gallery/vrun_blacklimeblack_4.webp",
-   "img/gallery/vrun_blacklimeblack_5.webp"
+   "img/gallery/vrun_blacklimeblack_5.webp",
+   "img/gallery/vrun_blacklimeblack_6.webp",
+   "img/gallery/vrun_blacklimeblack_7.webp"
   ],
+  "worn": 2,
   "notes": ""
  },
  "vrun_blackblue": {
@@ -396,9 +445,11 @@
   "side_source": "poster:(625, 1762, 1055, 1935)",
   "side_quality": "poster",
   "gallery": [
-   "img/gallery/vrun_blackblue_1.webp"
+   "img/gallery/vrun_blackblue_1.webp",
+   "img/gallery/vrun_blackblue_2.webp"
   ],
-  "notes": "Cut from the SEP 2026 category poster."
+  "worn": 1,
+  "notes": "Side cut from the SEP 2026 category poster; pair shot from Drive folder 'V-Run_Black_Blue'."
  },
  "vrun_blackfig": {
   "side": "img/side/vrun_blackfig.png",
@@ -411,6 +462,7 @@
    "img/gallery/vrun_blackfig_4.webp",
    "img/gallery/vrun_blackfig_5.webp"
   ],
+  "worn": 0,
   "notes": ""
  },
  "vrun_brownivoryblack": {
@@ -422,8 +474,10 @@
    "img/gallery/vrun_brownivoryblack_2.webp",
    "img/gallery/vrun_brownivoryblack_3.webp",
    "img/gallery/vrun_brownivoryblack_4.webp",
-   "img/gallery/vrun_brownivoryblack_5.webp"
+   "img/gallery/vrun_brownivoryblack_5.webp",
+   "img/gallery/vrun_brownivoryblack_6.webp"
   ],
+  "worn": 1,
   "notes": ""
  },
  "vrun_dustypink": {
@@ -437,6 +491,7 @@
    "img/gallery/vrun_dustypink_4.webp",
    "img/gallery/vrun_dustypink_5.webp"
   ],
+  "worn": 0,
   "notes": "Pack shots supplied by Barefoot Inc (Drive folder 'V-RUN 25W7003 DUSTY PINK', 600px)."
  },
  "vrun_figivoryagreen": {
@@ -448,8 +503,12 @@
    "img/gallery/vrun_figivoryagreen_2.webp",
    "img/gallery/vrun_figivoryagreen_3.webp",
    "img/gallery/vrun_figivoryagreen_4.webp",
-   "img/gallery/vrun_figivoryagreen_5.webp"
+   "img/gallery/vrun_figivoryagreen_5.webp",
+   "img/gallery/vrun_figivoryagreen_6.webp",
+   "img/gallery/vrun_figivoryagreen_7.webp",
+   "img/gallery/vrun_figivoryagreen_8.webp"
   ],
+  "worn": 3,
   "notes": "vibram.com file names say Black_Fig; the photo itself shows Fig/Ivory/A.Green."
  },
  "vrun_totalblack": {
@@ -461,8 +520,11 @@
    "img/gallery/vrun_totalblack_2.webp",
    "img/gallery/vrun_totalblack_3.webp",
    "img/gallery/vrun_totalblack_4.webp",
-   "img/gallery/vrun_totalblack_5.webp"
+   "img/gallery/vrun_totalblack_5.webp",
+   "img/gallery/vrun_totalblack_6.webp",
+   "img/gallery/vrun_totalblack_7.webp"
   ],
+  "worn": 3,
   "notes": ""
  },
  "vrun_totalivory": {
@@ -474,8 +536,12 @@
    "img/gallery/vrun_totalivory_2.webp",
    "img/gallery/vrun_totalivory_3.webp",
    "img/gallery/vrun_totalivory_4.webp",
-   "img/gallery/vrun_totalivory_5.webp"
+   "img/gallery/vrun_totalivory_5.webp",
+   "img/gallery/vrun_totalivory_6.webp",
+   "img/gallery/vrun_totalivory_7.webp",
+   "img/gallery/vrun_totalivory_8.webp"
   ],
+  "worn": 3,
   "notes": ""
  },
  "vsoul_babyblue": {
@@ -487,8 +553,11 @@
    "img/gallery/vsoul_babyblue_2.webp",
    "img/gallery/vsoul_babyblue_3.webp",
    "img/gallery/vsoul_babyblue_4.webp",
-   "img/gallery/vsoul_babyblue_5.webp"
+   "img/gallery/vsoul_babyblue_5.webp",
+   "img/gallery/vsoul_babyblue_6.webp",
+   "img/gallery/vsoul_babyblue_7.webp"
   ],
+  "worn": 2,
   "notes": ""
  },
  "vsoul_black": {
@@ -500,18 +569,26 @@
    "img/gallery/vsoul_black_2.webp",
    "img/gallery/vsoul_black_3.webp",
    "img/gallery/vsoul_black_4.webp",
-   "img/gallery/vsoul_black_5.webp"
+   "img/gallery/vsoul_black_5.webp",
+   "img/gallery/vsoul_black_6.webp",
+   "img/gallery/vsoul_black_7.webp",
+   "img/gallery/vsoul_black_8.webp"
   ],
+  "worn": 3,
   "notes": ""
  },
  "vsoul_fuchsia": {
   "side": "img/side/vsoul_fuchsia.png",
-  "side_source": "poster:(1062, 4615, 1475, 4772)",
-  "side_quality": "poster",
+  "side_source": "file:drive2/vsoul_fuchsia_2.jpg",
+  "side_quality": "official",
   "gallery": [
-   "img/gallery/vsoul_fuchsia_1.webp"
+   "img/gallery/vsoul_fuchsia_1.webp",
+   "img/gallery/vsoul_fuchsia_2.webp",
+   "img/gallery/vsoul_fuchsia_3.webp",
+   "img/gallery/vsoul_fuchsia_4.webp"
   ],
-  "notes": "Cut from the SEP 2026 category poster."
+  "worn": 0,
+  "notes": "Pack shots supplied by Barefoot Inc (Drive folder 'V-SOUL_26W7204_Fucsia')."
  },
  "vsoul_ivorybasil": {
   "side": null,
@@ -525,12 +602,19 @@
  },
  "vsoul_limegreen": {
   "side": "img/side/vsoul_limegreen.png",
-  "side_source": "poster:(615, 4610, 1035, 4772)",
-  "side_quality": "poster",
+  "side_source": "file:drive2/vsoul_7203_0715.jpg",
+  "side_quality": "official",
   "gallery": [
-   "img/gallery/vsoul_limegreen_1.webp"
+   "img/gallery/vsoul_limegreen_1.webp",
+   "img/gallery/vsoul_limegreen_2.webp",
+   "img/gallery/vsoul_limegreen_3.webp",
+   "img/gallery/vsoul_limegreen_4.webp",
+   "img/gallery/vsoul_limegreen_5.webp",
+   "img/gallery/vsoul_limegreen_6.webp",
+   "img/gallery/vsoul_limegreen_7.webp"
   ],
-  "notes": "Cut from the SEP 2026 category poster."
+  "worn": 3,
+  "notes": "Pack shots supplied by Barefoot Inc (Drive folder 'V_Soul_26W7203')."
  },
  "vsoul_nude": {
   "side": "img/side/vsoul_nude.png",
@@ -542,6 +626,7 @@
    "img/gallery/vsoul_nude_3.webp",
    "img/gallery/vsoul_nude_4.webp"
   ],
+  "worn": 0,
   "notes": "Pack shots supplied by Barefoot Inc (Drive folder 'V-Soul_W_Nude', style 18W7203)."
  },
  "vsoul_purple": {
@@ -555,6 +640,7 @@
    "img/gallery/vsoul_purple_4.webp",
    "img/gallery/vsoul_purple_5.webp"
   ],
+  "worn": 0,
   "notes": ""
  },
  "vsoul_silver": {
@@ -565,8 +651,12 @@
    "img/gallery/vsoul_silver_1.webp",
    "img/gallery/vsoul_silver_2.webp",
    "img/gallery/vsoul_silver_3.webp",
-   "img/gallery/vsoul_silver_4.webp"
+   "img/gallery/vsoul_silver_4.webp",
+   "img/gallery/vsoul_silver_5.webp",
+   "img/gallery/vsoul_silver_6.webp",
+   "img/gallery/vsoul_silver_7.webp"
   ],
+  "worn": 3,
   "notes": ""
  },
  "vtrain20_blackblack": {
@@ -577,8 +667,10 @@
    "img/gallery/vtrain20_blackblack_1.webp",
    "img/gallery/vtrain20_blackblack_2.webp",
    "img/gallery/vtrain20_blackblack_3.webp",
-   "img/gallery/vtrain20_blackblack_4.webp"
+   "img/gallery/vtrain20_blackblack_4.webp",
+   "img/gallery/vtrain20_blackblack_5.webp"
   ],
+  "worn": 1,
   "notes": "Pack shots supplied by Barefoot Inc (Drive folder 'V-TRAIN 2.0_20M7701_Black_Black')."
  },
  "vtrek_blackblack": {
@@ -590,8 +682,10 @@
    "img/gallery/vtrek_blackblack_2.webp",
    "img/gallery/vtrek_blackblack_3.webp",
    "img/gallery/vtrek_blackblack_4.webp",
-   "img/gallery/vtrek_blackblack_5.webp"
+   "img/gallery/vtrek_blackblack_5.webp",
+   "img/gallery/vtrek_blackblack_6.webp"
   ],
+  "worn": 1,
   "notes": "Lateral pack shot taken from barefootinc.jp (500px, slightly upscaled)."
  },
  "vtrek_militarydarkgray": {
@@ -605,6 +699,7 @@
    "img/gallery/vtrek_militarydarkgray_4.webp",
    "img/gallery/vtrek_militarydarkgray_5.webp"
   ],
+  "worn": 0,
   "notes": "Lateral pack shot taken from barefootinc.jp item 18M7402 (500px, slightly upscaled)."
  },
  "vibx_charcoalblack": {
