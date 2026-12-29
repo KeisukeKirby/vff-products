@@ -3,7 +3,7 @@ import { track } from '@vercel/analytics';
 import Modal from './Modal';
 import { CONTACT } from '../data/stores';
 import { useLang } from '../lib/i18n';
-import { askMessage, fmt, lineUrl, orderMessage } from '../lib/order';
+import { askMessage, fmt, lineCopy, lineUrl, orderMessage } from '../lib/order';
 import { lineKey, useOrder } from '../lib/orderStore';
 import { ICON, LineGlyph } from './Lineup';
 
@@ -99,7 +99,10 @@ export function OrderSheet() {
           href={lineUrl(text)}
           target="_blank"
           rel="noopener noreferrer"
-          onClick={() => track('line_send', { pairs: items.length, total, receive })}
+          onClick={() => {
+            lineCopy(text, lang);
+            track('line_send', { pairs: items.length, total, receive });
+          }}
         >
           <LineGlyph />
           {t.oSend}
@@ -175,7 +178,10 @@ export default function OrderBar() {
           target="_blank"
           rel="noopener noreferrer"
           aria-label={t.floatAsk}
-          onClick={() => track('line_ask', { from: 'float' })}
+          onClick={() => {
+            lineCopy(askMessage({ lang }), lang);
+            track('line_ask', { from: 'float' });
+          }}
         >
           <LineGlyph />
           <span className="vf-float__text">{t.floatAsk}</span>

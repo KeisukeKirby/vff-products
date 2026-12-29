@@ -40,6 +40,31 @@ export function askMessage({ model, colour, g, lang = 'en', topic = '' } = {}) {
   return [`${ASK[lang] || ASK.en} ${what}`, topic && `Topic: ${topic}`, '(sent from the product page)'].filter(Boolean).join('\n');
 }
 
+// LINE's prefilled-message link only works inside the LINE app on a phone; on a
+// computer it lands on LINE's home page. There we open the account page (QR code
+// and "open in LINE") and put the message on the clipboard instead.
+const UA = typeof navigator === 'undefined' ? '' : navigator.userAgent;
+export const ON_PHONE = /Android|iPhone|iPad|iPod/i.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1);
+
 export function lineUrl(text) {
+  if (!ON_PHONE) return CONTACT.lineUrl;
   return `https://line.me/R/oaMessage/${encodeURIComponent(CONTACT.line)}/?${encodeURIComponent(text)}`;
+}
+
+const COPIED = {
+  en: 'Message copied. Scan the QR code with your phone, or paste the message into the LINE chat.',
+  th: 'คัดลอกข้อความแล้ว สแกน QR ด้วยมือถือ หรือวางข้อความในแชต LINE ได้เลย',
+};
+
+/** Call from the link's onClick: on a computer, copies the message and says so. */
+export function lineCopy(text, lang = 'en') {
+  if (ON_PHONE || typeof document === 'undefined') return;
+  navigator.clipboard?.writeText(text).catch(() => {});
+  const host = document.querySelector('dialog[open]') || document.body;
+  const el = document.createElement('div');
+  el.className = 'vf-toast';
+  el.setAttribute('role', 'status');
+  el.textContent = COPIED[lang] || COPIED.en;
+  host.appendChild(el);
+  setTimeout(() => el.remove(), 9000);
 }

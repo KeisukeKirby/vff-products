@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { track } from '@vercel/analytics';
 import DATA from '../data/lineup.json';
 import { useLang } from '../lib/i18n';
-import { askMessage, fmt, lineUrl } from '../lib/order';
+import { askMessage, fmt, lineCopy, lineUrl } from '../lib/order';
 import { useOrder } from '../lib/orderStore';
 import { availability, channelsOf, useStock } from '../lib/stock';
 import Modal from './Modal';
@@ -362,7 +362,10 @@ function Detail({ m, rows, item, size, onSelect, onSize, onClose, onChart, t, la
                 href={lineUrl(askMessage({ model: m.name, colour: cw.colour, g: item.g, lang }))}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => track('line_ask', { model: m.name, from: 'detail' })}
+                onClick={() => {
+                  lineCopy(askMessage({ model: m.name, colour: cw.colour, g: item.g, lang }), lang);
+                  track('line_ask', { model: m.name, from: 'detail' });
+                }}
               >
                 <LineGlyph />
                 {t.askModel}

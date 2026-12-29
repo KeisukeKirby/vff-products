@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { track } from '@vercel/analytics';
 import { useLang } from '../lib/i18n';
-import { askMessage, lineUrl } from '../lib/order';
+import { askMessage, lineCopy, lineUrl } from '../lib/order';
 import { LineGlyph } from './Lineup';
 import Modal from './Modal';
 
@@ -40,7 +40,10 @@ export default function HowTo() {
                 href={lineUrl(askMessage({ lang, topic: 'Size advice' }))}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => track('line_ask', { from: 'size' })}
+                onClick={() => {
+                  lineCopy(askMessage({ lang, topic: 'Size advice' }), lang);
+                  track('line_ask', { from: 'size' });
+                }}
               >
                 <LineGlyph />
                 {t.askSize}
