@@ -4,7 +4,7 @@ Sources are local marketing folders (not in the repository); the index files
 sources/hero_*.txt map the numbers used below to file names.
 Run: python -I -X utf8 tools/build_hero.py
 """
-import io, json, os, zipfile
+import io, json, os, shutil, zipfile
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
@@ -72,6 +72,9 @@ G_RIGHT = [
 ]
 
 
+CHOSEN = 8  # the right-hand candidate the owner picked
+
+
 def main():
     out = ROOT / "public/img/hero"
     out.mkdir(parents=True, exist_ok=True)
@@ -110,6 +113,11 @@ def main():
         d.text((x0 + 4, y0 + 5), f"G{n}   {gl[2]}  |  {label}", fill="black", font=font)
         meta[f"g{n}"] = [["g-l", f"{gl[3]}% {gl[4]}%", gl[2]], [f"g{n}-r", f"{fx}% {fy}%", label]]
     sheet.save(ROOT / "sources/hero_g_right_candidates.jpg", quality=86)
+    # The pair in use gets its own file names: candidate names were reused for
+    # different photos, and browsers keep the old picture under the old name.
+    for side, src in (("l", "g-l"), ("r", f"g{CHOSEN}-r")):
+        shutil.copyfile(out / f"{src}.jpg", out / f"main-{side}.jpg")
+    meta["main"] = [["main-l", meta[f"g{CHOSEN}"][0][1], meta[f"g{CHOSEN}"][0][2]], ["main-r", meta[f"g{CHOSEN}"][1][1], meta[f"g{CHOSEN}"][1][2]]]
     (ROOT / "src/data/hero.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     print(len(SETS), "sets", sum(f.stat().st_size for f in out.glob("*.jpg")) // 1024, "KB")
 

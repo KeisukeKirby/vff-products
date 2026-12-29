@@ -7,7 +7,7 @@ import { scrollToId } from '../lib/nav';
 // tools/build_hero.py: [file, focal point (CSS object-position), model shown].
 // Opening the page with ?hero=<letter> shows that pair plus a row of letters
 // to flip through them (g1, g2, … keep the left photo of g and vary the right); visitors without the parameter get DEFAULT.
-const DEFAULT = 'g8';
+const DEFAULT = 'main';
 
 export default function Hero() {
   const { t } = useLang();
@@ -42,7 +42,7 @@ export default function Hero() {
       {asked !== null && (
         <div className="vf-heropick">
           <div className="vf-heropick__row">
-            {Object.keys(SETS).filter((k) => /\d/.test(k) === /\d/.test(key)).map((k) => (
+            {Object.keys(SETS).filter((k) => k !== 'main' && /\d/.test(k) === /\d/.test(key)).map((k) => (
               <button key={k} type="button" aria-pressed={k === key} onClick={() => setKey(k)}>
                 {k.toUpperCase()}
               </button>
