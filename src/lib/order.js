@@ -25,10 +25,22 @@ const CHANNEL = {
   sd: 'Siam Discovery',
   online: 'Online',
 };
-export const RECEIVE = { delivery: 'Delivery', pickup: 'Pick up at a store', undecided: 'To decide in chat' };
+export const RECEIVE = {
+  delivery: 'Delivery',
+  pickup: 'Pick up at a store',
+  undecided: 'To decide in chat',
+  ask: 'I have a question first',
+};
+// For customers who want to ask before ordering: staff see at once it is not an order yet.
+const HELLO_ASK = {
+  en: 'Hello, I have a question before ordering:',
+  th: 'สวัสดีค่ะ/ครับ ขอสอบถามก่อนสั่งซื้อสินค้าตามนี้',
+};
 
 export function orderMessage(items, { receive = 'undecided', lang = 'en' } = {}) {
-  const lines = ['[ORDER] Vibram FiveFingers', HELLO[lang] || HELLO.en, ''];
+  const ask = receive === 'ask';
+  const hello = ask ? HELLO_ASK : HELLO;
+  const lines = [`[${ask ? 'QUESTION' : 'ORDER'}] Vibram FiveFingers`, hello[lang] || hello.en, ''];
   items.forEach((it, i) => {
     lines.push(`${i + 1}) ${it.model} - ${it.colour}`);
     lines.push(`   ${G[it.g]} EU ${it.size} / THB ${fmt(it.price)}`);

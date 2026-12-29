@@ -8,6 +8,23 @@ import QrCode from './QrCode';
 import { lineKey, useOrder } from '../lib/orderStore';
 import { ICON, LineGlyph } from './Lineup';
 
+// The three things that happen after the message is sent, drawn rather than written out.
+const NEXT_ICON = [
+  <svg key="a" viewBox="0 0 48 48" aria-hidden="true">
+    <path d="M8 10h32a3 3 0 0 1 3 3v19a3 3 0 0 1-3 3H22l-9 7v-7H8a3 3 0 0 1-3-3V13a3 3 0 0 1 3-3z" />
+    <path d="m16 22 6 6 11-11" />
+  </svg>,
+  <svg key="b" viewBox="0 0 48 48" aria-hidden="true">
+    <rect x="5" y="11" width="38" height="26" rx="3" />
+    <path d="M5 19h38M11 29h9M30 29h7" />
+  </svg>,
+  <svg key="c" viewBox="0 0 48 48" aria-hidden="true">
+    <path d="M4 13h24v20H4zM28 20h9l7 7v6H28z" />
+    <circle cx="13" cy="35" r="4" />
+    <circle cx="35" cy="35" r="4" />
+  </svg>,
+];
+
 const gLabel = (t, g) => (g === 'M' ? t.men : g === 'W' ? t.women : t.unisex);
 
 /** The order sheet: review the pairs, choose delivery or pickup, open LINE. */
@@ -16,6 +33,7 @@ export function OrderSheet() {
   const { items, remove, clear, open, setOpen } = useOrder();
   const [receive, setReceive] = useState('undecided');
   const [copied, setCopied] = useState(false);
+  const [help, setHelp] = useState(false);
   const close = () => setOpen(false);
   // LINE only fills in the message; the customer still has to tap send there.
   // When they come back to this page after opening LINE, ask whether it went out.
@@ -62,7 +80,6 @@ export function OrderSheet() {
       <div className="iq vf-sheet">
         <p className="iq-eyebrow">{t.oEyebrow}</p>
         <h3 className="iq-title">{t.oTitle}</h3>
-        <p className="iq-lead">{t.oLead}</p>
 
         <ul className="iq-list">
           {items.map((it) => (
@@ -100,6 +117,7 @@ export function OrderSheet() {
             ['delivery', t.oDelivery],
             ['pickup', t.oPickup],
             ['undecided', t.oUndecided],
+            ['ask', t.oAskFirst],
           ].map(([v, label]) => (
             <button key={v} type="button" aria-pressed={receive === v} onClick={() => setReceive(v)}>
               {label}
@@ -157,25 +175,55 @@ export function OrderSheet() {
           onClick={() => toLine(false)}
         >
           <LineGlyph />
-          {ON_PHONE ? t.oSend : t.oSendPc}
+          {!ON_PHONE ? t.oSendPc : receive === 'ask' ? t.oSendAsk : t.oSend}
         </a>
         {ON_PHONE && <p className="vf-sendhint">{t.oSendHint}</p>}
 
         <ol className="vf-next" aria-label={t.oNext}>
-          {t.oSteps.map((s) => (
-            <li key={s}>{s}</li>
+          {t.oSteps.map((s, i) => (
+            <li key={s}>
+              <span className="vf-next__icon">
+                {NEXT_ICON[i]}
+                <i>{i + 1}</i>
+              </span>
+              <span>{s}</span>
+            </li>
           ))}
         </ol>
 
         <div className="iq-foot vf-sheet__foot">
-          <p>{t.oNoLine}</p>
+          <button
+            type="button"
+            className="vf-nohelp"
+            aria-expanded={help}
+            onClick={() => {
+              setHelp((v) => !v);
+              if (!help) track('line_help_open');
+            }}
+          >
+            {t.oNoLine}
+          </button>
+          {help && (
+            <ol className="vf-helpsteps">
+              <li>
+                <i>1</i>
+                <button type="button" onClick={copy}>
+                  {copied ? `✓ ${t.oCopied}` : t.oHelpCopy}
+                </button>
+              </li>
+              <li>
+                <i>2</i>
+                <a href={CONTACT.lineUrl} target="_blank" rel="noopener noreferrer">
+                  {t.oHelpAdd}
+                </a>
+              </li>
+              <li>
+                <i>3</i>
+                <span>{t.oHelpPaste}</span>
+              </li>
+            </ol>
+          )}
           <div className="vf-sheet__links">
-            <button type="button" className="vf-link" onClick={copy}>
-              {copied ? `✓ ${t.oCopied}` : t.oCopy}
-            </button>
-            <a className="vf-link" href={CONTACT.lineUrl} target="_blank" rel="noopener noreferrer">
-              {t.oAddFriend}
-            </a>
             <button type="button" className="vf-link" onClick={close}>
               {t.oKeep}
             </button>
