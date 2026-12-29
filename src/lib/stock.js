@@ -57,6 +57,8 @@ export function availability(stock, cw, g) {
 
 /** Channels one size is available through. */
 export function channelsOf(av, size) {
+  // 'ns' (not sure of the size): every place that has the colour at all
+  if (size === 'ns') return CH.filter((c) => av[c].length);
   return CH.filter((c) => av[c].includes(size));
 }
 

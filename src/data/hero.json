@@ -327,16 +327,24 @@
   [
    "main-l",
    "50% 75%",
-   "V-Run Total Black"
+   "V-Run Total Black",
+   {
+    "pos": "30% 50%",
+    "zoom": 1,
+    "origin": "50% 0%"
+   }
   ],
   [
    "main-r",
    "60% 55%",
    "Trailope WP Brown/Black",
    {
-    "pos": "0% 100%",
-    "zoom": 1.35,
-    "origin": "50% 100%"
+    "pos": "83% 50%",
+    "zoom": 1.1,
+    "origin": "50% 0%",
+    "shift": "86px",
+    "bg": "linear-gradient(180deg, #2897c3 0%, #40a4ce 100%)",
+    "fade": "150px"
    }
   ]
  ]

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { track } from '@vercel/analytics';
 import DATA from '../data/lineup.json';
 import { useLang } from '../lib/i18n';
-import { askMessage, fmt, lineCopy, lineUrl } from '../lib/order';
+import { NOT_SURE, askMessage, fmt, lineCopy, lineUrl } from '../lib/order';
 import { useOrder } from '../lib/orderStore';
 import { CH, STORE_CH, availability, channelsOf, inStore, useStock } from '../lib/stock';
 import Modal from './Modal';
@@ -24,6 +24,52 @@ const STORE_ICON = (
     <path d="M5 12v7.5h14V12M9.5 19.5v-4.5h5v4.5" />
   </svg>
 );
+// Phones have no hover, so the "See the details" veil shows by itself: briefly
+// when a photo scrolls into view, and again whenever the page has been still
+// for a few seconds.
+function usePeek(listRef, deps) {
+  useEffect(() => {
+    const root = listRef.current;
+    if (!root || !window.matchMedia('(hover: none)').matches || !('IntersectionObserver' in window)) return undefined;
+    const visible = new Set();
+    const timers = new Map();
+    const peek = (el) => {
+      el.classList.add('is-peek');
+      clearTimeout(timers.get(el));
+      timers.set(el, setTimeout(() => el.classList.remove('is-peek'), 1300));
+    };
+    const io = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) {
+          if (e.isIntersecting) {
+            if (!visible.has(e.target)) peek(e.target);
+            visible.add(e.target);
+          } else visible.delete(e.target);
+        }
+      },
+      { threshold: 0.75 },
+    );
+    root.querySelectorAll('.lu-photo').forEach((el) => io.observe(el));
+    let idle;
+    const arm = () => {
+      clearTimeout(idle);
+      idle = setTimeout(() => {
+        if (!document.querySelector('dialog[open]')) visible.forEach(peek);
+        arm();
+      }, 5000);
+    };
+    arm();
+    window.addEventListener('scroll', arm, { passive: true });
+    return () => {
+      io.disconnect();
+      clearTimeout(idle);
+      timers.forEach(clearTimeout);
+      window.removeEventListener('scroll', arm);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, deps);
+}
+
 export const ICON = {
   ...Object.fromEntries(STORE_CH.map((c) => [c, STORE_ICON])),
   online: (
@@ -83,6 +129,15 @@ function SwatchRows({ rows, cur, onSelect, t }) {
   );
 }
 
+/** The chip after the largest size, for customers who want help choosing. */
+function NotSure({ size, onSize, t }) {
+  return (
+    <button className="vf-chip vf-chip--ns" aria-pressed={size === NOT_SURE} onClick={() => onSize(size === NOT_SURE ? null : NOT_SURE)}>
+      {t.notSure}
+    </button>
+  );
+}
+
 function Sizes({ item, size, onSize, t, nudge }) {
   const av = item.av;
   // Pointing at a size previews where it is; a tap (the chosen size) keeps it shown.
@@ -108,9 +163,12 @@ function Sizes({ item, size, onSize, t, nudge }) {
             {s}
           </button>
         ))}
+        <NotSure size={size} onSize={onSize} t={t} />
       </div>
       <div className="vf-sizes__where" aria-live="polite">
-        {shown && av.sizes.includes(shown) ? (
+        {shown === NOT_SURE ? (
+          <span className="vf-sizes__hint">{t.notSureHint}</span>
+        ) : shown && av.sizes.includes(shown) ? (
           <>
             <span className="vf-sizes__eu">EU {shown}</span>
             <Channels list={channelsOf(av, shown)} t={t} compact />
@@ -177,6 +235,9 @@ function Card({ m, rows, item, size, onSelect, onSize, onOpen, t, lang }) {
       <button className="lu-photo" onClick={onOpen} aria-label={`${m.name} — ${t.details}`}>
         <Img src={item.cw.side} alt={`${m.name} ${item.cw.colour}`} t={t} />
         {item.cw.isNew && <span className="vf-badge">{t.badgeNew}</span>}
+        <span className="vf-peek" aria-hidden="true">
+          {t.seeDetails}
+        </span>
       </button>
       <div className="lu-body">
         <div className="vf-head">
@@ -205,7 +266,7 @@ function Card({ m, rows, item, size, onSelect, onSize, onOpen, t, lang }) {
           }}
         />
         <div className="lu-actions">
-          <OrderButton m={m} item={item} size={size} t={t} onMissing={() => setNudge(true)} />
+          <OrderButton m={m} item={item} size={size} t={t} onMissing={onOpen} />
           <button className="lu-more" onClick={onOpen}>
             {t.details}
           </button>
@@ -241,11 +302,14 @@ function SizeTable({ av, size, onSize, t }) {
             {s}
           </button>
         ))}
+        <NotSure size={size} onSize={onSize} t={t} />
       </div>
+      {size === NOT_SURE && <span className="vf-sizes__hint">{t.notSureHint}</span>}
       {size && av.last.has(size) && <span className="vf-last">{t.lastPair}</span>}
       <ul className="vf-where__list">
         {places.map((c) => {
-          const has = size ? av[c].includes(size) : true;
+          const picked = size && size !== NOT_SURE;
+          const has = picked ? av[c].includes(size) : true;
           return (
             <li key={c} className={has ? undefined : 'is-off'}>
               <span className={`vf-ch__i vf-ch__i--${c}`}>
@@ -253,7 +317,7 @@ function SizeTable({ av, size, onSize, t }) {
                 <span>{t.ch[c]}</span>
               </span>
               <span className="vf-where__sizes">{ranges(av[c])}</span>
-              {size && <span className="vf-where__mark">{has ? '✓' : '–'}</span>}
+              {picked && <span className="vf-where__mark">{has ? '✓' : '–'}</span>}
             </li>
           );
         })}
@@ -471,6 +535,7 @@ export default function Lineup() {
   const stock = useStock();
   const [g, setG] = useState('all');
   const [ch, setCh] = useState('all');
+  const [type, setType] = useState('all');
   const [q, setQ] = useState('');
   const [sel, setSel] = useState({}); // model id -> { id: colourway, g }
   const [size, setSize] = useState({}); // model id -> EU size
@@ -513,14 +578,16 @@ export default function Lineup() {
       const hay = `${m.name} ${it.cw.colour} ${t.use[m.use]} ${t.cat[m.cat]} ${gLabel(t, it.g)}`.toLowerCase();
       return words.every((w) => hay.includes(w));
     };
-    return CATS.map((cat) => ({
+    return CATS.filter((cat) => type === 'all' || cat === type).map((cat) => ({
       cat,
       list: models
         .filter((x) => x.m.cat === cat)
         .map((x) => ({ m: x.m, items: x.items.filter((it) => keep(x.m, it)) }))
         .filter((x) => x.items.length),
     })).filter((x) => x.list.length);
-  }, [models, g, ch, q, t]);
+  }, [models, g, ch, type, q, t]);
+
+  usePeek(listRef, [groups]);
 
   const rowsOf = (items) =>
     GENDER_ROWS.map((gg) => ({ g: gg, items: items.filter((it) => it.g === gg) })).filter((r) => r.items.length);
@@ -528,7 +595,7 @@ export default function Lineup() {
     const s = sel[m.id];
     return (s && items.find((it) => it.cw.id === s.id && it.g === s.g)) || (s && items.find((it) => it.cw.id === s.id)) || items[0];
   };
-  const sizeOf = (m, item) => (item.av.sizes.includes(size[m.id]) ? size[m.id] : null);
+  const sizeOf = (m, item) => (size[m.id] === NOT_SURE || item.av.sizes.includes(size[m.id]) ? size[m.id] : null);
   const select = (m, it) => setSel((s) => ({ ...s, [m.id]: { id: it.cw.id, g: it.g } }));
   const chooseSize = (m, s) => setSize((x) => ({ ...x, [m.id]: s }));
 
@@ -560,6 +627,8 @@ export default function Lineup() {
     ['M', t.men],
     ['W', t.women],
   ];
+  // Only the types that have something in stock right now.
+  const TYPES = [['all', t.fAllTypes], ...CATS.filter((c) => models.some((x) => x.m.cat === c)).map((c) => [c, t.cat[c]])];
   const CHANNELS = [
     ['all', t.fAll, null],
     ['kv', t.fStore, ICON.kv],
@@ -619,6 +688,20 @@ export default function Lineup() {
                 }}
               >
                 {icon}
+                {label}
+              </button>
+            ))}
+          </div>
+          <div className="lu-seg lu-seg--type">
+            {TYPES.map(([v, label]) => (
+              <button
+                key={v}
+                aria-pressed={type === v}
+                onClick={() => {
+                  setType(v);
+                  refocus();
+                }}
+              >
                 {label}
               </button>
             ))}

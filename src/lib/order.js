@@ -6,6 +6,9 @@ import { CONTACT } from '../data/stores';
 
 export const fmt = (n) => n.toLocaleString('en-US');
 
+/** The size value for a customer who wants staff to help choose. */
+export const NOT_SURE = 'ns';
+
 // The message stays in English so every staff member can read it; the first
 // line is in the customer's language so staff know which language to reply in.
 const HELLO = {
@@ -44,7 +47,7 @@ export function orderMessage(items, { receive = 'undecided', lang = 'en' } = {})
   items.forEach((it, i) => {
     if (i) lines.push('');
     lines.push(`${i + 1}) ${it.model} - ${it.colour}`);
-    lines.push(`   ${G[it.g]} EU ${it.size} / THB ${fmt(it.price)}`);
+    lines.push(`   ${G[it.g]} ${it.size === NOT_SURE ? 'size: not sure, please advise' : `EU ${it.size}`} / THB ${fmt(it.price)}`);
     if (it.channels?.length) lines.push(`   Stock: ${it.channels.map((c) => CHANNEL[c]).join(', ')}`);
   });
   const total = items.reduce((a, it) => a + it.price, 0);

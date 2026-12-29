@@ -3,7 +3,7 @@ import { track } from '@vercel/analytics';
 import Modal from './Modal';
 import { CONTACT } from '../data/stores';
 import { useLang } from '../lib/i18n';
-import { ON_PHONE, askMessage, fmt, lineCopy, lineMessageUrl, lineUrl, orderMessage } from '../lib/order';
+import { NOT_SURE, ON_PHONE, askMessage, fmt, lineCopy, lineMessageUrl, lineUrl, orderMessage } from '../lib/order';
 import QrCode from './QrCode';
 import { lineKey, useOrder } from '../lib/orderStore';
 import { ICON, LineGlyph } from './Lineup';
@@ -94,7 +94,7 @@ export function OrderSheet() {
                 <div>
                   <b>{it.model}</b>
                   <span>
-                    {it.colour} · {gLabel(t, it.g)} · EU {it.size}
+                    {it.colour} · {gLabel(t, it.g)} · {it.size === NOT_SURE ? `${t.size}: ${t.notSure}` : `EU ${it.size}`}
                   </span>
                   <ul className="vf-ch vf-ch--compact">
                     {it.channels.map((c) => (
