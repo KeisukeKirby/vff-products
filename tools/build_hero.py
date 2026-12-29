@@ -56,17 +56,18 @@ SETS = {
 # Right-hand candidates shown next to the left photo of set "g" (keys g1, g2, …)
 G_RIGHT = [
     (M, 81, "Groundsplay LS Ivory/Deep Lake", 50, 80),
-    (L, 29, "Spidrwalk Brown/Black", 50, 45),
-    (S, 18, "V-Soul Lime Green", 50, 75),
-    (L, 45, "Trailope", 50, 78),
-    (S, 24, "V-Run Total Ivory", 50, 75),
-    (S, 55, "V-Run Fig/Ivory/A.Green", 50, 80),
-    (L, 19, "Scramkey", 50, 60),
-    (S, 13, "Graspifier Ivory/Fuchsia", 50, 55),
-    (M, 0, "KSO EVO Deep Lake/Black", 50, 45),
-    (M, 95, "Trailope WP Brown/Black", 50, 55),
-    (S, 5, "Groundsplay", 50, 85),
-    (M, 14, "Spidrwalk Fuchsia", 50, 50),
+    (L, 0, "Scramkey", 60, 45),
+    (L, 16, "Scramkey", 50, 60),
+    (L, 8, "Scramkey", 50, 75),
+    (L, 32, "Spidrwalk Brown/Black", 50, 40),
+    (M, 94, "Spidrwalk", 50, 60),
+    (L, 51, "Trailope", 50, 70),
+    (L, 50, "Trailope", 60, 55),
+    (L, 75, "Trailope", 50, 55),
+    (L, 68, "Trailope", 60, 40),
+    (S, 17, "V-Soul Lime Green", 50, 80),
+    (S, 2, "Graspifier Ivory/Fuchsia", 12, 85),
+    (S, 10, "Groundsplay", 35, 12),
 ]
 
 
@@ -92,6 +93,8 @@ def main():
     sheet.save(ROOT / "sources/hero_split_candidates.jpg", quality=86)
     gl = SETS["g"][0]
     left = Image.open(out / "g-l.jpg")
+    for old in out.glob('g[0-9]*-r.jpg'):
+        old.unlink()
     rows = -(-len(G_RIGHT) // cols)
     sheet = Image.new("RGB", (cols * (cw + 20), rows * (ch + 40)), "white")
     d = ImageDraw.Draw(sheet)

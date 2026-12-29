@@ -187,8 +187,8 @@
   ],
   [
    "g2-r",
-   "50% 45%",
-   "Spidrwalk Brown/Black"
+   "60% 45%",
+   "Scramkey"
   ]
  ],
  "g3": [
@@ -199,8 +199,8 @@
   ],
   [
    "g3-r",
-   "50% 75%",
-   "V-Soul Lime Green"
+   "50% 60%",
+   "Scramkey"
   ]
  ],
  "g4": [
@@ -211,8 +211,8 @@
   ],
   [
    "g4-r",
-   "50% 78%",
-   "Trailope"
+   "50% 75%",
+   "Scramkey"
   ]
  ],
  "g5": [
@@ -223,8 +223,8 @@
   ],
   [
    "g5-r",
-   "50% 75%",
-   "V-Run Total Ivory"
+   "50% 40%",
+   "Spidrwalk Brown/Black"
   ]
  ],
  "g6": [
@@ -235,8 +235,8 @@
   ],
   [
    "g6-r",
-   "50% 80%",
-   "V-Run Fig/Ivory/A.Green"
+   "50% 60%",
+   "Spidrwalk"
   ]
  ],
  "g7": [
@@ -247,8 +247,8 @@
   ],
   [
    "g7-r",
-   "50% 60%",
-   "Scramkey"
+   "50% 70%",
+   "Trailope"
   ]
  ],
  "g8": [
@@ -259,8 +259,8 @@
   ],
   [
    "g8-r",
-   "50% 55%",
-   "Graspifier Ivory/Fuchsia"
+   "60% 55%",
+   "Trailope"
   ]
  ],
  "g9": [
@@ -271,8 +271,8 @@
   ],
   [
    "g9-r",
-   "50% 45%",
-   "KSO EVO Deep Lake/Black"
+   "50% 55%",
+   "Trailope"
   ]
  ],
  "g10": [
@@ -283,8 +283,8 @@
   ],
   [
    "g10-r",
-   "50% 55%",
-   "Trailope WP Brown/Black"
+   "60% 40%",
+   "Trailope"
   ]
  ],
  "g11": [
@@ -295,8 +295,8 @@
   ],
   [
    "g11-r",
-   "50% 85%",
-   "Groundsplay"
+   "50% 80%",
+   "V-Soul Lime Green"
   ]
  ],
  "g12": [
@@ -307,8 +307,20 @@
   ],
   [
    "g12-r",
-   "50% 50%",
-   "Spidrwalk Fuchsia"
+   "12% 85%",
+   "Graspifier Ivory/Fuchsia"
+  ]
+ ],
+ "g13": [
+  [
+   "g-l",
+   "50% 75%",
+   "V-Run Total Black"
+  ],
+  [
+   "g13-r",
+   "35% 12%",
+   "Groundsplay"
   ]
  ]
 }
