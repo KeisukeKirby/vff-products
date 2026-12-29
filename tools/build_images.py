@@ -169,6 +169,7 @@ _W = lambda i: "aw:" + {int(r[0]): r[1] for r in _rows("worn_local.txt")}[i]
 _L = lambda i: "aw:Product Lineup/New Outdoor and Running lifestyle Assets/" + {int(r[0]): r[1] for r in _rows("hero_all.txt")}[i]
 _G = lambda i: "aw:" + {int(r[0]): r[2] for r in _rows("hero_more.txt")}[i]
 _S = lambda i: "zip:OneDrive_2026-06-16 (1).zip::" + {int(r[0]): r[1] for r in _rows("hero_scene.txt")}[i]
+_V = lambda i: f"file:drive4/v{i}.jpg"  # VIBRAM > Marketing tree (not link-shared); numbers index sources/vibram_mkt.tsv
 _D = lambda i: f"file:drive3/d{i}.jpg"  # shared Drive, VFF_2024 shoot; numbers index sources/drive_sel.tsv
 WORN = {
     "vrun_blacklimeblack": [(_W, 26), (_W, 36)],
@@ -178,19 +179,21 @@ WORN = {
     "vrun_totalivory": [(_S, 23), (_S, 24), (_S, 25)],
     "trailope_deeplake": [(_W, 35), (_W, 34)],
     "trailopewp_brownblack": [(_L, 51), (_L, 50), (_L, 57)],
-    "scramkey_black": [(_W, 17), (_W, 16)],
+    "scramkey_black": [(_V, 297), (_W, 17), (_W, 16)],
     "vtrek_blackblack": [(_W, 13)],
     "spidrwalk_brownblack": [(_L, 30), (_L, 38)],
     "spidrwalk_totalblack": [(_G, 94)],
     "breezandal_black": [(_W, 43)],
     "breezandal_ivorygreen": [(_W, 21), (_W, 19), (_W, 24)],
     "valpha_black": [(_W, 14)],
-    "groundsplayls_ivorydeeplake": [(_G, 81)],
+    "groundsplayls_ivorydeeplake": [(_V, 124), (_V, 122), (_G, 81)],
     "vsoul_babyblue": [(_W, 50), (_W, 51)],
     "vsoul_black": [(_W, 15), (_W, 12), (_G, 100)],
     "vsoul_limegreen": [(_S, 19), (_S, 18), (_S, 17)],
     "vsoul_silver": [(_D, 179), (_D, 178), (_W, 11)],
     # Drive "VFF_2024/PIC/KSOEVO" shoot (men's all-black pair)
+    "vsoul_purple": [(_V, 255), (_V, 254)],
+    "spidrwalk_limegreen": [(_V, 155), (_V, 156)],
     "ksoevo_black": [(_D, 164), (_D, 162), (_W, 4)],  # W4 confirmed as KSO EVO Black by Keisuke 2026-12-29
     "graspifier_ivoryfuchsia": [(_S, 2), (_S, 3), (_S, 0)],
 }

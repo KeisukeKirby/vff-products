@@ -133,9 +133,11 @@
    "img/gallery/groundsplayls_ivorydeeplake_4.webp",
    "img/gallery/groundsplayls_ivorydeeplake_5.webp",
    "img/gallery/groundsplayls_ivorydeeplake_6.webp",
-   "img/gallery/groundsplayls_ivorydeeplake_7.webp"
+   "img/gallery/groundsplayls_ivorydeeplake_7.webp",
+   "img/gallery/groundsplayls_ivorydeeplake_8.webp",
+   "img/gallery/groundsplayls_ivorydeeplake_9.webp"
   ],
-  "worn": 2,
+  "worn": 4,
   "notes": ""
  },
  "groundsplayls_ivoryorange": {
@@ -227,9 +229,10 @@
    "img/gallery/scramkey_black_4.webp",
    "img/gallery/scramkey_black_5.webp",
    "img/gallery/scramkey_black_6.webp",
-   "img/gallery/scramkey_black_7.webp"
+   "img/gallery/scramkey_black_7.webp",
+   "img/gallery/scramkey_black_8.webp"
   ],
-  "worn": 2,
+  "worn": 3,
   "notes": ""
  },
  "scramkey_deeplakeblack": {
@@ -286,9 +289,11 @@
    "img/gallery/spidrwalk_limegreen_2.webp",
    "img/gallery/spidrwalk_limegreen_3.webp",
    "img/gallery/spidrwalk_limegreen_4.webp",
-   "img/gallery/spidrwalk_limegreen_5.webp"
+   "img/gallery/spidrwalk_limegreen_5.webp",
+   "img/gallery/spidrwalk_limegreen_6.webp",
+   "img/gallery/spidrwalk_limegreen_7.webp"
   ],
-  "worn": 0,
+  "worn": 2,
   "notes": ""
  },
  "spidrwalk_totalblack": {
@@ -641,9 +646,11 @@
    "img/gallery/vsoul_purple_2.webp",
    "img/gallery/vsoul_purple_3.webp",
    "img/gallery/vsoul_purple_4.webp",
-   "img/gallery/vsoul_purple_5.webp"
+   "img/gallery/vsoul_purple_5.webp",
+   "img/gallery/vsoul_purple_6.webp",
+   "img/gallery/vsoul_purple_7.webp"
   ],
-  "worn": 0,
+  "worn": 2,
   "notes": ""
  },
  "vsoul_silver": {
