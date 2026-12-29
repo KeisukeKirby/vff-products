@@ -3,7 +3,8 @@
 
 export const CONTACT = {
   line: '@barefootinc.th',
-  lineUrl: 'https://lin.ee/5iJqsKw',
+  // Opens the chat with the account in `line` (the short lin.ee link pointed at another account id)
+  lineUrl: 'https://line.me/R/ti/p/%40barefootinc.th',
   instagram: 'https://www.instagram.com/barefootinc.th/',
   facebook: 'https://www.facebook.com/barefootincthailand',
   shopUrl: 'https://barefootinc.jp',
