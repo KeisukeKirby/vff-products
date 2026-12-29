@@ -1,0 +1,2011 @@
+{
+ "cats": [
+  "new",
+  "running",
+  "outdoor",
+  "training",
+  "walking"
+ ],
+ "models": [
+  {
+   "id": "tieralite",
+   "name": "TieraLite",
+   "cat": "walking",
+   "use": "walk",
+   "price": 6400,
+   "isNew": true,
+   "copy": {
+    "en": {
+     "tagline": "The lightest, softest FiveFingers ground interface, made for city walking",
+     "intro": "Built around the new Vibram Gumlite Litebase ground interface for lightweight, all-day comfort when walking in the city and on smooth surfaces.",
+     "feats": [
+      {
+       "t": "Gumlite Litebase ground interface",
+       "d": "The lightest and softest ground interface of any FiveFingers, up to 35% lighter than a standard rubber outsole."
+      },
+      {
+       "t": "Stretch slip-on",
+       "d": "Hugs the foot and is easy to put on and take off."
+      },
+      {
+       "t": "Foam-free insole",
+       "d": "Keeps the sole thin for a direct feel of the ground."
+      },
+      {
+       "t": "Deep cut lines with carrarmato star lugs",
+       "d": "Maximum flexibility so the sole moves with every step."
+      },
+      {
+       "t": "Medial and lateral metatarsal cuts",
+       "d": "Adds stability in a more refined profile."
+      },
+      {
+       "t": "Toe protection",
+       "d": "Protects the toe area."
+      }
+     ],
+     "specs": {
+      "weight": "W37: 100 g / M43: 130 g",
+      "sole": "Vibram Gumlite Litebase",
+      "upper": "Stretch slip-on"
+     }
+    },
+    "th": {
+     "tagline": "พื้นรองเท้าที่เบาและนุ่มที่สุดของ FiveFingers สำหรับเดินในเมือง",
+     "intro": "ใช้พื้นรองเท้า Vibram Gumlite Litebase ใหม่ เน้นความเบาและใส่สบายตลอดวัน เหมาะกับการเดินในเมืองและบนพื้นผิวเรียบ",
+     "feats": [
+      {
+       "t": "พื้นรองเท้า Gumlite Litebase",
+       "d": "เบาและนุ่มที่สุดในบรรดา FiveFingers เบากว่าพื้นยางมาตรฐานสูงสุด 35%"
+      },
+      {
+       "t": "แบบสวมเข้า ยืดหยุ่นได้",
+       "d": "กระชับเท้า สวมและถอดง่าย"
+      },
+      {
+       "t": "พื้นเสริมแบบไม่มีโฟม",
+       "d": "คงความบางของพื้นรองเท้า รู้สึกถึงพื้นได้ชัดเจน"
+      },
+      {
+       "t": "ร่องตัดลึกและดอกยางรูปดาว carrarmato",
+       "d": "เพิ่มความยืดหยุ่นให้พื้นรองเท้าเคลื่อนไหวไปกับทุกก้าว"
+      },
+      {
+       "t": "รอยตัดด้านในและด้านนอกบริเวณกลางเท้า",
+       "d": "เพิ่มความมั่นคงในรูปทรงที่เรียบเนียบ"
+      },
+      {
+       "t": "ป้องกันบริเวณปลายเท้า",
+       "d": "ปกป้องส่วนปลายเท้า"
+      }
+     ],
+     "specs": {
+      "weight": "W37: 100 กรัม / M43: 130 กรัม",
+      "sole": "Vibram Gumlite Litebase",
+      "upper": "แบบสวมเข้า ยืดหยุ่นได้"
+     }
+    }
+   },
+   "cw": [
+    {
+     "id": "tieralite_ivoryblack",
+     "colour": "Ivory / Black",
+     "genders": [
+      "M",
+      "W"
+     ],
+     "side": "img/fallback/tieralite_ivoryblack.png",
+     "sideIsFallback": true,
+     "gallery": [
+      "img/gallery/tieralite_ivoryblack_1.webp"
+     ],
+     "isNew": true
+    },
+    {
+     "id": "tieralite_totalblack",
+     "colour": "Total Black",
+     "genders": [
+      "M",
+      "W"
+     ],
+     "side": "img/fallback/tieralite_totalblack.png",
+     "sideIsFallback": true,
+     "gallery": [
+      "img/gallery/tieralite_totalblack_1.webp"
+     ],
+     "isNew": true
+    },
+    {
+     "id": "tieralite_triplebrown",
+     "colour": "Triple Brown",
+     "genders": [
+      "W"
+     ],
+     "side": "img/fallback/tieralite_triplebrown.png",
+     "sideIsFallback": true,
+     "gallery": [
+      "img/gallery/tieralite_triplebrown_1.webp"
+     ],
+     "isNew": true
+    }
+   ]
+  },
+  {
+   "id": "vibx",
+   "name": "Vi-B X",
+   "cat": "walking",
+   "use": "walk",
+   "price": 5400,
+   "isNew": true,
+   "copy": {
+    "en": {
+     "tagline": "The most breathable FiveFingers",
+     "intro": "Designed for the urban walker, this easy, classic slip-on pairs everyday style with comfort. A super-breathable mesh keeps it light and cool.",
+     "feats": [
+      {
+       "t": "Super-breathable mesh",
+       "d": "The most breathable FiveFingers model."
+      },
+      {
+       "t": "Slip-on",
+       "d": "Stretch binding makes it easy on and off."
+      },
+      {
+       "t": "Herringbone traction",
+       "d": "Ecostep Evo rubber sole for grip on smooth surfaces."
+      },
+      {
+       "t": "Foam-free insole",
+       "d": "Keeps the sole thin for ground feel."
+      },
+      {
+       "t": "Women's and men's",
+       "d": "Offered in both genders."
+      }
+     ],
+     "specs": {
+      "weight": "W37: 100 g / M43: 130 g",
+      "sole": "3.7 mm natural rubber (Vibram Ecostep Evo)",
+      "upper": "Highly breathable mesh"
+     }
+    },
+    "th": {
+     "tagline": "FiveFingers ที่ระบายอากาศได้ดีที่สุด",
+     "intro": "ดีไซน์คลาสสิกสวมง่ายสำหรับคนเดินในเมือง ผสานสไตล์ใช้งานทุกวันเข้ากับความสบาย ตาข่ายระบายอากาศได้ดีมาก ช่วยให้เบาและเย็นสบาย",
+     "feats": [
+      {
+       "t": "ตาข่ายระบายอากาศดีมาก",
+       "d": "ระบายอากาศได้ดีที่สุดในบรรดา FiveFingers"
+      },
+      {
+       "t": "แบบสวมเข้า",
+       "d": "ขอบยืดช่วยให้สวมและถอดง่าย"
+      },
+      {
+       "t": "ดอกยางลายก้างปลา",
+       "d": "พื้นยาง Ecostep Evo ยึดเกาะดีบนพื้นผิวเรียบ"
+      },
+      {
+       "t": "พื้นเสริมแบบไม่มีโฟม",
+       "d": "คงความบางของพื้น รู้สึกถึงพื้นได้ชัดเจน"
+      },
+      {
+       "t": "มีทั้งผู้หญิงและผู้ชาย",
+       "d": "มีให้เลือกทั้งสองเพศ"
+      }
+     ],
+     "specs": {
+      "weight": "W37: 100 กรัม / M43: 130 กรัม",
+      "sole": "ยางธรรมชาติ 3.7 มม. (Vibram Ecostep Evo)",
+      "upper": "ตาข่ายระบายอากาศได้ดี"
+     }
+    }
+   },
+   "cw": [
+    {
+     "id": "vibx_charcoalblack",
+     "colour": "Charcoal / Black",
+     "genders": [
+      "W"
+     ],
+     "side": "img/fallback/vibx_charcoalblack.png",
+     "sideIsFallback": true,
+     "gallery": [
+      "img/gallery/vibx_charcoalblack_1.webp"
+     ],
+     "isNew": true
+    },
+    {
+     "id": "vibx_ivoryhoney",
+     "colour": "Ivory / Honey",
+     "genders": [
+      "W"
+     ],
+     "side": "img/fallback/vibx_ivoryhoney.png",
+     "sideIsFallback": true,
+     "gallery": [
+      "img/gallery/vibx_ivoryhoney_1.webp"
+     ],
+     "isNew": true
+    }
+   ]
+  },
+  {
+   "id": "vrun",
+   "name": "V-Run",
+   "cat": "running",
+   "use": "road",
+   "price": 6280,
+   "isNew": false,
+   "copy": {
+    "en": {
+     "tagline": "Lightweight, breathable minimalist running shoe for a natural stride",
+     "intro": "A lightweight, breathable minimalist running shoe for runners moving from traditional footwear to a more natural running experience. The thin sole enhances ground feedback, helping proprioception, balance and running technique, while the soft, perforated upper maximizes airflow.",
+     "feats": [
+      {
+       "t": "Easy minimalist transition",
+       "d": "Designed to support a gradual shift from traditional shoes to minimalist running."
+      },
+      {
+       "t": "Thin sole, real ground feel",
+       "d": "The thin sole construction enhances ground feedback to help balance and technique."
+      },
+      {
+       "t": "Breathable perforated upper",
+       "d": "The soft, perforated upper maximizes airflow for all-day comfort."
+      },
+      {
+       "t": "Medium ground feel",
+       "d": "Balances flexibility, responsiveness and essential protection."
+      },
+      {
+       "t": "Beyond running",
+       "d": "Suits walking, gym training and general fitness focused on natural movement."
+      }
+     ],
+     "specs": {
+      "weight": "Men's EU43: 136 g",
+      "sole": "Max 8.5 mm: 2 mm EVA insole + 4 mm EVA midsole + 2.5 mm rubber outsole",
+      "upper": "Polyester Lycra stretch mesh + polyester microfiber"
+     }
+    },
+    "th": {
+     "tagline": "รองเท้าวิ่งมินิมอลน้ำหนักเบา ระบายอากาศดี เพื่อก้าวเดินแบบธรรมชาติ",
+     "intro": "รองเท้าวิ่งมินิมอลน้ำหนักเบาและระบายอากาศได้ดี เหมาะสำหรับผู้ที่ต้องการเปลี่ยนจากรองเท้าแบบดั้งเดิมสู่การวิ่งที่เป็นธรรมชาติมากขึ้น พื้นรองเท้าบางช่วยให้รับรู้พื้นได้ชัดเจน ช่วยเรื่องการทรงตัวและท่าวิ่ง ส่วนอัปเปอร์นุ่มแบบเจาะรูช่วยให้อากาศถ่ายเทได้ดี",
+     "feats": [
+      {
+       "t": "ปรับสู่มินิมอลได้ง่าย",
+       "d": "ออกแบบมาเพื่อให้ค่อยๆ เปลี่ยนจากรองเท้าแบบเดิมสู่การวิ่งแบบมินิมอล"
+      },
+      {
+       "t": "พื้นบาง สัมผัสพื้นชัด",
+       "d": "โครงสร้างพื้นบางช่วยให้รับรู้พื้นได้ดีขึ้น ช่วยเรื่องการทรงตัวและเทคนิคการวิ่ง"
+      },
+      {
+       "t": "อัปเปอร์เจาะรู ระบายอากาศดี",
+       "d": "อัปเปอร์นุ่มแบบเจาะรูให้อากาศถ่ายเทสูงสุด สวมสบายได้ทั้งวัน"
+      },
+      {
+       "t": "สัมผัสพื้นระดับกลาง",
+       "d": "สมดุลระหว่างความยืดหยุ่น การตอบสนอง และการปกป้องที่จำเป็น"
+      },
+      {
+       "t": "ใช้ได้มากกว่าการวิ่ง",
+       "d": "เหมาะกับการเดิน ออกกำลังกายในยิม และการเคลื่อนไหวแบบธรรมชาติทั่วไป"
+      }
+     ],
+     "specs": {
+      "weight": "ผู้ชาย EU43: 136 กรัม",
+      "sole": "หนาสูงสุด 8.5 มม.: พื้นเสริม EVA 2 มม. + มิดโซล EVA 4 มม. + ยางเอาท์โซล 2.5 มม.",
+      "upper": "Polyester Lycra stretch mesh + polyester microfiber"
+     }
+    }
+   },
+   "cw": [
+    {
+     "id": "vrun_blacklimeblack",
+     "colour": "Black / Lime / Black",
+     "genders": [
+      "M"
+     ],
+     "side": "img/side/vrun_blacklimeblack.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/vrun_blacklimeblack_1.webp",
+      "img/gallery/vrun_blacklimeblack_2.webp",
+      "img/gallery/vrun_blacklimeblack_3.webp",
+      "img/gallery/vrun_blacklimeblack_4.webp",
+      "img/gallery/vrun_blacklimeblack_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "vrun_blackblue",
+     "colour": "Black / Blue",
+     "genders": [
+      "M"
+     ],
+     "side": "img/side/vrun_blackblue.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/vrun_blackblue_1.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "vrun_blackfig",
+     "colour": "Black / Fig",
+     "genders": [
+      "W"
+     ],
+     "side": "img/side/vrun_blackfig.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/vrun_blackfig_1.webp",
+      "img/gallery/vrun_blackfig_2.webp",
+      "img/gallery/vrun_blackfig_3.webp",
+      "img/gallery/vrun_blackfig_4.webp",
+      "img/gallery/vrun_blackfig_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "vrun_brownivoryblack",
+     "colour": "Brown / Ivory / Black",
+     "genders": [
+      "M"
+     ],
+     "side": "img/side/vrun_brownivoryblack.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/vrun_brownivoryblack_1.webp",
+      "img/gallery/vrun_brownivoryblack_2.webp",
+      "img/gallery/vrun_brownivoryblack_3.webp",
+      "img/gallery/vrun_brownivoryblack_4.webp",
+      "img/gallery/vrun_brownivoryblack_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "vrun_dustypink",
+     "colour": "Dusty Pink",
+     "genders": [
+      "W"
+     ],
+     "side": "img/side/vrun_dustypink.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/vrun_dustypink_1.webp",
+      "img/gallery/vrun_dustypink_2.webp",
+      "img/gallery/vrun_dustypink_3.webp",
+      "img/gallery/vrun_dustypink_4.webp",
+      "img/gallery/vrun_dustypink_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "vrun_figivoryagreen",
+     "colour": "Fig / Ivory / A.Green",
+     "genders": [
+      "M"
+     ],
+     "side": "img/side/vrun_figivoryagreen.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/vrun_figivoryagreen_1.webp",
+      "img/gallery/vrun_figivoryagreen_2.webp",
+      "img/gallery/vrun_figivoryagreen_3.webp",
+      "img/gallery/vrun_figivoryagreen_4.webp",
+      "img/gallery/vrun_figivoryagreen_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "vrun_totalblack",
+     "colour": "Total Black",
+     "genders": [
+      "M"
+     ],
+     "side": "img/side/vrun_totalblack.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/vrun_totalblack_1.webp",
+      "img/gallery/vrun_totalblack_2.webp",
+      "img/gallery/vrun_totalblack_3.webp",
+      "img/gallery/vrun_totalblack_4.webp",
+      "img/gallery/vrun_totalblack_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "vrun_totalivory",
+     "colour": "Total Ivory",
+     "genders": [
+      "M",
+      "W"
+     ],
+     "side": "img/side/vrun_totalivory.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/vrun_totalivory_1.webp",
+      "img/gallery/vrun_totalivory_2.webp",
+      "img/gallery/vrun_totalivory_3.webp",
+      "img/gallery/vrun_totalivory_4.webp",
+      "img/gallery/vrun_totalivory_5.webp"
+     ],
+     "isNew": false
+    }
+   ]
+  },
+  {
+   "id": "trailope",
+   "name": "Trailope",
+   "cat": "running",
+   "use": "trail",
+   "price": 6400,
+   "isNew": false,
+   "copy": {
+    "en": {
+     "tagline": "A reliable minimalist trail running companion",
+     "intro": "Trailope is a trail running shoe designed with a focus on comfort, protection and performance. The 5.7 mm sole integrates the 3D Cocoon protection layer, which disperses impact from small sharp objects while maintaining ground feel and responsiveness.",
+     "feats": [
+      {
+       "t": "Vibram Megagrip",
+       "d": "Engineered for traction on both dry and wet terrain."
+      },
+      {
+       "t": "3D Cocoon protection",
+       "d": "Disperses impact from rocks and debris while keeping ground feel."
+      },
+      {
+       "t": "Debris-resistant wing overlay",
+       "d": "Helps limit the entry of dirt and trail elements, and enhances fit around the toes."
+      },
+      {
+       "t": "Mixed and rocky terrain",
+       "d": "Perfect for trail running on mixed terrain and uneven, rocky paths."
+      },
+      {
+       "t": "Durable, secure fit",
+       "d": "Built for users seeking durability and a secure fit on trails."
+      }
+     ],
+     "specs": {
+      "weight": "Men's EU43: 172.9 g / Women's EU37: 128.1 g",
+      "sole": "5.7 mm total thickness with integrated 3D Cocoon layer",
+      "upper": "Mesh wing overlay and extra resistant polyester fabric"
+     }
+    },
+    "th": {
+     "tagline": "รองเท้าเทรลรันนิ่งแบบมินิมอลที่ไว้ใจได้",
+     "intro": "Trailope ออกแบบสำหรับเทรลรันนิ่ง โดยเน้นความสบาย การปกป้อง และประสิทธิภาพ พื้นหนา 5.7 มม. มีชั้นป้องกัน 3D Cocoon ช่วยกระจายแรงกระแทกจากวัตถุแหลมเล็ก ๆ โดยยังคงสัมผัสพื้นและการตอบสนองที่ดี",
+     "feats": [
+      {
+       "t": "Vibram Megagrip",
+       "d": "ออกแบบให้ยึดเกาะได้ดีทั้งบนพื้นแห้งและพื้นเปียก"
+      },
+      {
+       "t": "ชั้นป้องกัน 3D Cocoon",
+       "d": "กระจายแรงกระแทกจากหินและเศษวัสดุ โดยยังรับรู้สัมผัสพื้นได้"
+      },
+      {
+       "t": "Wing overlay กันเศษวัสดุ",
+       "d": "ช่วยลดการเข้าของฝุ่นและเศษต่าง ๆ บนเส้นทาง และช่วยให้กระชับสบายบริเวณปลายเท้า"
+      },
+      {
+       "t": "พื้นผิวผสมและทางหิน",
+       "d": "เหมาะกับการวิ่งเทรลบนพื้นผิวผสมและเส้นทางขรุขระที่เป็นหิน"
+      },
+      {
+       "t": "ทนทานและกระชับ",
+       "d": "เหมาะกับผู้ที่ต้องการความทนทานและการสวมใส่ที่กระชับบนเส้นทางเทรล"
+      }
+     ],
+     "specs": {
+      "weight": "ผู้ชาย EU43: 172.9 กรัม / ผู้หญิง EU37: 128.1 กรัม",
+      "sole": "ความหนารวม 5.7 มม. พร้อมชั้นป้องกัน 3D Cocoon",
+      "upper": "ตาข่าย wing overlay และผ้าโพลีเอสเตอร์ทนทานพิเศษ"
+     }
+    }
+   },
+   "cw": [
+    {
+     "id": "trailope_black",
+     "colour": "Black",
+     "genders": [
+      "M"
+     ],
+     "side": "img/side/trailope_black.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/trailope_black_1.webp",
+      "img/gallery/trailope_black_2.webp",
+      "img/gallery/trailope_black_3.webp",
+      "img/gallery/trailope_black_4.webp",
+      "img/gallery/trailope_black_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "trailope_deeplake",
+     "colour": "Deep Lake",
+     "genders": [
+      "M"
+     ],
+     "side": "img/side/trailope_deeplake.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/trailope_deeplake_1.webp",
+      "img/gallery/trailope_deeplake_2.webp",
+      "img/gallery/trailope_deeplake_3.webp",
+      "img/gallery/trailope_deeplake_4.webp",
+      "img/gallery/trailope_deeplake_5.webp"
+     ],
+     "isNew": false
+    }
+   ]
+  },
+  {
+   "id": "trailopewp",
+   "name": "Trailope WP",
+   "cat": "running",
+   "use": "trail",
+   "price": 7980,
+   "isNew": false,
+   "copy": {
+    "en": {
+     "tagline": "Waterproof performance for the Vibram FiveFingers trail experience",
+     "intro": "Trailope HDry combines the natural movement, sensory feedback and grip of the original Trailope with the waterproof protection of HDry technology. It helps keep feet drier in rain, mud and wet trail conditions while staying flexible and breathable.",
+     "feats": [
+      {
+       "t": "HDry waterproof membrane",
+       "d": "Directly laminated to the inside of the upper as a one-piece barrier, with no gaps where water can collect."
+      },
+      {
+       "t": "3.7 mm Vibram Megagrip",
+       "d": "Reliable traction across wet, rocky and unpredictable surfaces."
+      },
+      {
+       "t": "Debris-deflecting wing overlay",
+       "d": "Helps keep debris out of the shoe."
+      },
+      {
+       "t": "Neoprene collar",
+       "d": "A conforming wrap collar that fits the ankle and helps keep foreign material out."
+      },
+      {
+       "t": "Not fully waterproof",
+       "d": "Water may enter through the collar opening if the water level rises above the ankle opening."
+      }
+     ],
+     "specs": {
+      "weight": "Men's: 220 g / Women's: 162 g",
+      "sole": "3.7 mm Vibram Megagrip rubber outsole",
+      "upper": "Water-resistant mesh with HDry waterproof membrane"
+     }
+    },
+    "th": {
+     "tagline": "เทรลชูส์กันน้ำ ให้ประสบการณ์แบบ Vibram FiveFingers",
+     "intro": "Trailope HDry ผสานการเคลื่อนไหวที่เป็นธรรมชาติ การรับรู้สัมผัสพื้น และการยึดเกาะของ Trailope รุ่นดั้งเดิม เข้ากับการป้องกันน้ำด้วยเทคโนโลยี HDry ช่วยให้เท้าแห้งสบายขึ้นในสภาพฝน โคลน และเส้นทางเปียก โดยยังยืดหยุ่นและระบายอากาศได้",
+     "feats": [
+      {
+       "t": "เมมเบรนกันน้ำ HDry",
+       "d": "ลามิเนตติดด้านในอัปเปอร์โดยตรงเป็นชั้นกันน้ำชิ้นเดียว ไม่มีช่องว่างให้น้ำขัง"
+      },
+      {
+       "t": "Vibram Megagrip 3.7 มม.",
+       "d": "ยึดเกาะได้ดีบนพื้นเปียก พื้นหิน และพื้นผิวที่คาดเดาไม่ได้"
+      },
+      {
+       "t": "Wing overlay ปัดเศษวัสดุ",
+       "d": "ช่วยลดเศษวัสดุเข้าไปในรองเท้า"
+      },
+      {
+       "t": "ขอบคอรองเท้านีโอพรีน",
+       "d": "กระชับรอบข้อเท้า ช่วยลดสิ่งแปลกปลอมเข้าไปในรองเท้า"
+      },
+      {
+       "t": "ไม่กันน้ำสมบูรณ์",
+       "d": "หากระดับน้ำสูงเกินขอบปากรองเท้า น้ำอาจเข้าทางปากรองเท้าได้"
+      }
+     ],
+     "specs": {
+      "weight": "ผู้ชาย: 220 กรัม / ผู้หญิง: 162 กรัม",
+      "sole": "พื้นนอกยาง Vibram Megagrip หนา 3.7 มม.",
+      "upper": "ตาข่ายกันน้ำ พร้อมเมมเบรนกันน้ำ HDry"
+     }
+    }
+   },
+   "cw": [
+    {
+     "id": "trailopewp_brownblack",
+     "colour": "Brown / Black",
+     "genders": [
+      "M"
+     ],
+     "side": "img/side/trailopewp_brownblack.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/trailopewp_brownblack_1.webp",
+      "img/gallery/trailopewp_brownblack_2.webp",
+      "img/gallery/trailopewp_brownblack_3.webp",
+      "img/gallery/trailopewp_brownblack_4.webp",
+      "img/gallery/trailopewp_brownblack_5.webp"
+     ],
+     "isNew": false
+    }
+   ]
+  },
+  {
+   "id": "scramkey",
+   "name": "Scramkey",
+   "cat": "outdoor",
+   "use": "trek",
+   "price": 6400,
+   "isNew": false,
+   "copy": {
+    "en": {
+     "tagline": "Built for scrambling and technical movement on rock",
+     "intro": "Scramkey is a minimalist design developed for scrambling in rugged outdoor environments, with a focus on grip, precision and durability. It features Traction Lug technology and the Vibram Megagrip Elite compound, plus a sole-integrated power strap for a secure fit.",
+     "feats": [
+      {
+       "t": "Traction Lug technology",
+       "d": "Enhances grip and stability on varied surfaces."
+      },
+      {
+       "t": "Vibram Megagrip Elite",
+       "d": "Developed with a focus on grip on both dry and wet surfaces."
+      },
+      {
+       "t": "Sole-integrated power strap",
+       "d": "Helps ensure a secure, stable fit during demanding movement."
+      },
+      {
+       "t": "Double hook-and-loop closure",
+       "d": "Allows an adjustable fit that keeps the foot stable on technical ascents and descents."
+      },
+      {
+       "t": "Stretch polyester and TPU",
+       "d": "TPU reinforcements balance adaptability and protection, and add durability."
+      }
+     ],
+     "specs": {
+      "weight": "Unisex EU43: 203 g (per shoe)",
+      "sole": "4 mm rubber, 2 mm EVA and polyester insole",
+      "upper": "Stretch polyester with bonded TPU overlays"
+     }
+    },
+    "th": {
+     "tagline": "ออกแบบมาเพื่อการไต่ปีนบนทางหินและการเคลื่อนไหวเชิงเทคนิค",
+     "intro": "Scramkey เป็นดีไซน์มินิมอลที่พัฒนาสำหรับการสแครมเบิลในสภาพแวดล้อมกลางแจ้งที่ขรุขระ เน้นการยึดเกาะ ความแม่นยำ และความทนทาน มาพร้อมเทคโนโลยี Traction Lug และสารประกอบ Vibram Megagrip Elite รวมถึง power strap ที่ติดกับพื้น ช่วยให้สวมใส่กระชับมั่นคง",
+     "feats": [
+      {
+       "t": "เทคโนโลยี Traction Lug",
+       "d": "เพิ่มการยึดเกาะและความมั่นคงบนพื้นผิวหลากหลาย"
+      },
+      {
+       "t": "Vibram Megagrip Elite",
+       "d": "พัฒนาโดยเน้นการยึดเกาะทั้งบนพื้นแห้งและพื้นเปียก"
+      },
+      {
+       "t": "Power strap ติดกับพื้น",
+       "d": "ช่วยให้สวมใส่กระชับและมั่นคงในการเคลื่อนไหวที่ต้องใช้แรง"
+      },
+      {
+       "t": "แถบตีนตุ๊กแกสองชั้น",
+       "d": "ปรับความกระชับได้ ช่วยให้เท้ามั่นคงทั้งตอนขึ้นและลงทางเทคนิค"
+      },
+      {
+       "t": "โพลีเอสเตอร์ยืดหยุ่น + TPU",
+       "d": "ส่วนเสริม TPU ช่วยสร้างสมดุลระหว่างความยืดหยุ่นและการปกป้อง พร้อมเพิ่มความทนทาน"
+      }
+     ],
+     "specs": {
+      "weight": "ยูนิเซ็กซ์ EU43: 203 กรัม (ต่อข้าง)",
+      "sole": "ยางหนา 4 มม. แผ่นรองด้านในโฟม EVA 2 มม. พร้อมผ้าโพลีเอสเตอร์",
+      "upper": "โพลีเอสเตอร์ยืดหยุ่น พร้อมแผ่น TPU เสริม"
+     }
+    }
+   },
+   "cw": [
+    {
+     "id": "scramkey_black",
+     "colour": "Black",
+     "genders": [
+      "U"
+     ],
+     "side": "img/side/scramkey_black.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/scramkey_black_1.webp",
+      "img/gallery/scramkey_black_2.webp",
+      "img/gallery/scramkey_black_3.webp",
+      "img/gallery/scramkey_black_4.webp",
+      "img/gallery/scramkey_black_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "scramkey_deeplakeblack",
+     "colour": "Deep Lake / Black",
+     "genders": [
+      "U"
+     ],
+     "side": "img/side/scramkey_deeplakeblack.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/scramkey_deeplakeblack_1.webp",
+      "img/gallery/scramkey_deeplakeblack_2.webp",
+      "img/gallery/scramkey_deeplakeblack_3.webp",
+      "img/gallery/scramkey_deeplakeblack_4.webp",
+      "img/gallery/scramkey_deeplakeblack_5.webp"
+     ],
+     "isNew": false
+    }
+   ]
+  },
+  {
+   "id": "vtrek",
+   "name": "V-Trek",
+   "cat": "outdoor",
+   "use": "trek",
+   "price": 5980,
+   "isNew": false,
+   "copy": {
+    "en": {
+     "tagline": "Recommended for hiking and trekking",
+     "intro": "The 4 mm Megagrip sole combines flexibility, grip and durability, making it a recommended choice for hiking and trekking. Its stylish design also makes it popular for everyday wear.",
+     "feats": [
+      {
+       "t": "4 mm Megagrip outsole",
+       "d": "A 4 mm rubber Megagrip outsole for optimal performance on a variety of surfaces."
+      },
+      {
+       "t": "Wool blend upper",
+       "d": "A 50/50 wool and synthetic upper provides warmth and odor control."
+      },
+      {
+       "t": "Soft insole",
+       "d": "Fitted with a 4 mm soft polyurethane insole."
+      },
+      {
+       "t": "Stylish everyday look",
+       "d": "The stylish design pairs well with casual clothing."
+      }
+     ],
+     "specs": {
+      "weight": "Women's EU38: 139 g",
+      "sole": "4 mm rubber Megagrip outsole",
+      "upper": "50/50 wool / synthetic"
+     }
+    },
+    "th": {
+     "tagline": "แนะนำสำหรับไฮกิ้งและเทรคกิ้ง",
+     "intro": "พื้น Megagrip หนา 4 มม. ผสานความยืดหยุ่น การยึดเกาะ และความทนทาน เหมาะกับการไฮกิ้งและเทรคกิ้ง ดีไซน์ทันสมัย จึงได้รับความนิยมสำหรับใส่ในชีวิตประจำวันด้วย",
+     "feats": [
+      {
+       "t": "พื้น Megagrip 4 มม.",
+       "d": "พื้นยาง Megagrip หนา 4 มม. ให้ประสิทธิภาพที่ดีบนพื้นผิวหลากหลายประเภท"
+      },
+      {
+       "t": "อัปเปอร์ผสมขนแกะ",
+       "d": "วัสดุขนแกะ/สังเคราะห์ในสัดส่วน 50/50 ช่วยให้ความอบอุ่นและลดกลิ่น"
+      },
+      {
+       "t": "แผ่นรองด้านในนุ่ม",
+       "d": "ใช้แผ่นรองด้านในโพลียูรีเทนนุ่มหนา 4 มม."
+      },
+      {
+       "t": "ใส่ได้ทุกวัน",
+       "d": "ดีไซน์ทันสมัย เข้ากับเสื้อผ้าลำลองได้ดี"
+      }
+     ],
+     "specs": {
+      "weight": "ผู้หญิง EU38: 139 กรัม",
+      "sole": "พื้นนอกยาง Megagrip หนา 4 มม.",
+      "upper": "ขนแกะ/วัสดุสังเคราะห์ 50/50"
+     }
+    }
+   },
+   "cw": [
+    {
+     "id": "vtrek_blackblack",
+     "colour": "Black / Black",
+     "genders": [
+      "M"
+     ],
+     "side": "img/side/vtrek_blackblack.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/vtrek_blackblack_1.webp",
+      "img/gallery/vtrek_blackblack_2.webp",
+      "img/gallery/vtrek_blackblack_3.webp",
+      "img/gallery/vtrek_blackblack_4.webp",
+      "img/gallery/vtrek_blackblack_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "vtrek_militarydarkgray",
+     "colour": "Military / Dark Gray",
+     "genders": [
+      "M"
+     ],
+     "side": "img/side/vtrek_militarydarkgray.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/vtrek_militarydarkgray_1.webp",
+      "img/gallery/vtrek_militarydarkgray_2.webp",
+      "img/gallery/vtrek_militarydarkgray_3.webp",
+      "img/gallery/vtrek_militarydarkgray_4.webp",
+      "img/gallery/vtrek_militarydarkgray_5.webp"
+     ],
+     "isNew": false
+    }
+   ]
+  },
+  {
+   "id": "spidrwalk",
+   "name": "Spidrwalk",
+   "cat": "outdoor",
+   "use": "water",
+   "price": 5980,
+   "isNew": false,
+   "copy": {
+    "en": {
+     "tagline": "A minimalist outdoor shoe for wet and variable terrain",
+     "intro": "Spidrwalk is developed with a focus on traction, water management and natural movement. The 3.7 mm Vibram Megagrip outsole is engineered for grip across wet and irregular terrain, including rocks, mud and riverbeds.",
+     "feats": [
+      {
+       "t": "3.7 mm Vibram Megagrip",
+       "d": "Engineered for grip on rocks, mud and riverbeds."
+      },
+      {
+       "t": "Drainage perforations",
+       "d": "Let water flow out and support faster drying."
+      },
+      {
+       "t": "Debris-limiting upper",
+       "d": "The breathable upper helps limit the entry of sand, silt and small debris."
+      },
+      {
+       "t": "Water and land",
+       "d": "Suitable for use across water and land, with smooth transitions between environments."
+      },
+      {
+       "t": "Creek and coastal use",
+       "d": "Intended for creek hiking, stream crossings and coastal exploration."
+      }
+     ],
+     "specs": {
+      "weight": "Men's EU43: 130 g / Women's EU37: 100 g",
+      "sole": "3.7 mm Vibram Megagrip rubber outsole, 2 mm EVA foam insole",
+      "upper": "Stretch polyester with TPU reinforcements"
+     }
+    },
+    "th": {
+     "tagline": "รองเท้ามินิมอลสำหรับพื้นที่เปียกและภูมิประเทศที่เปลี่ยนแปลง",
+     "intro": "Spidrwalk พัฒนาโดยเน้นการยึดเกาะ การระบายน้ำ และการเคลื่อนไหวที่เป็นธรรมชาติ พื้น Vibram Megagrip หนา 3.7 มม. ออกแบบมาเพื่อยึดเกาะบนพื้นผิวเปียกและไม่สม่ำเสมอ เช่น หิน โคลน และท้องน้ำ",
+     "feats": [
+      {
+       "t": "Vibram Megagrip 3.7 มม.",
+       "d": "ออกแบบให้ยึดเกาะได้ดีบนหิน โคลน และท้องน้ำ"
+      },
+      {
+       "t": "รูระบายน้ำ",
+       "d": "ช่วยให้น้ำไหลออกและแห้งเร็วขึ้น"
+      },
+      {
+       "t": "อัปเปอร์ลดเศษวัสดุเข้า",
+       "d": "อัปเปอร์ระบายอากาศได้ ช่วยลดทราย ตะกอน และเศษเล็ก ๆ เข้าไปในรองเท้า"
+      },
+      {
+       "t": "ใช้ได้ทั้งน้ำและบก",
+       "d": "ใช้งานได้ทั้งในน้ำและบนบก เปลี่ยนสภาพแวดล้อมได้ลื่นไหล"
+      },
+      {
+       "t": "เดินลำธารและชายฝั่ง",
+       "d": "เหมาะกับการเดินลำธาร ข้ามลำธาร และสำรวจชายฝั่ง"
+      }
+     ],
+     "specs": {
+      "weight": "ผู้ชาย EU43: 130 กรัม / ผู้หญิง EU37: 100 กรัม",
+      "sole": "พื้นนอกยาง Vibram Megagrip หนา 3.7 มม. แผ่นรองด้านในโฟม EVA 2 มม.",
+      "upper": "โพลีเอสเตอร์ยืดหยุ่น เสริม TPU"
+     }
+    }
+   },
+   "cw": [
+    {
+     "id": "spidrwalk_brownblack",
+     "colour": "Brown / Black",
+     "genders": [
+      "M"
+     ],
+     "side": "img/side/spidrwalk_brownblack.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/spidrwalk_brownblack_1.webp",
+      "img/gallery/spidrwalk_brownblack_2.webp",
+      "img/gallery/spidrwalk_brownblack_3.webp",
+      "img/gallery/spidrwalk_brownblack_4.webp",
+      "img/gallery/spidrwalk_brownblack_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "spidrwalk_fuchsia",
+     "colour": "Fuchsia",
+     "genders": [
+      "W"
+     ],
+     "side": "img/side/spidrwalk_fuchsia.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/spidrwalk_fuchsia_1.webp",
+      "img/gallery/spidrwalk_fuchsia_2.webp",
+      "img/gallery/spidrwalk_fuchsia_3.webp",
+      "img/gallery/spidrwalk_fuchsia_4.webp",
+      "img/gallery/spidrwalk_fuchsia_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "spidrwalk_limegreen",
+     "colour": "Lime Green",
+     "genders": [
+      "M"
+     ],
+     "side": "img/side/spidrwalk_limegreen.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/spidrwalk_limegreen_1.webp",
+      "img/gallery/spidrwalk_limegreen_2.webp",
+      "img/gallery/spidrwalk_limegreen_3.webp",
+      "img/gallery/spidrwalk_limegreen_4.webp",
+      "img/gallery/spidrwalk_limegreen_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "spidrwalk_totalblack",
+     "colour": "Total Black",
+     "genders": [
+      "M",
+      "W"
+     ],
+     "side": "img/side/spidrwalk_totalblack.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/spidrwalk_totalblack_1.webp",
+      "img/gallery/spidrwalk_totalblack_2.webp",
+      "img/gallery/spidrwalk_totalblack_3.webp",
+      "img/gallery/spidrwalk_totalblack_4.webp",
+      "img/gallery/spidrwalk_totalblack_5.webp"
+     ],
+     "isNew": false
+    }
+   ]
+  },
+  {
+   "id": "breezandal",
+   "name": "Breezandal",
+   "cat": "outdoor",
+   "use": "casual",
+   "price": 5980,
+   "isNew": false,
+   "copy": {
+    "en": {
+     "tagline": "The most breathable model in the FiveFingers collection",
+     "intro": "Breezandal is a breathable minimalist shoe for outdoor use in warm conditions, combining lightweight construction with airflow-focused comfort. Its 5.7 mm sole with Vibram Megagrip compound is engineered for traction on dry and wet surfaces, including areas near rivers and lakes.",
+     "feats": [
+      {
+       "t": "3D Cocoon mesh",
+       "d": "A protective layer that disperses impact from small sharp objects while keeping ground feel."
+      },
+      {
+       "t": "Vibram Megagrip",
+       "d": "Engineered for traction on both dry and wet surfaces."
+      },
+      {
+       "t": "G-Hook system",
+       "d": "Enhances ventilation and gives a secure fit."
+      },
+      {
+       "t": "Adjustable closure",
+       "d": "An adjustable heel strap and webbing system allow a customizable fit."
+      },
+      {
+       "t": "Toe abrasion film",
+       "d": "An abrasion-resistant film layer adds durability in high-wear areas."
+      }
+     ],
+     "specs": {
+      "weight": "Men's EU43: 182 g / Women's EU37: 134 g",
+      "sole": "3.7 mm rubber outsole, 5.7 mm total with 3D Cocoon mesh",
+      "upper": "Breathable air-mesh with G-Hook system"
+     }
+    },
+    "th": {
+     "tagline": "รุ่นที่ระบายอากาศดีที่สุดในคอลเลกชัน FiveFingers",
+     "intro": "Breezandal เป็นรองเท้ามินิมอลระบายอากาศดี สำหรับใช้งานกลางแจ้งในสภาพอากาศอบอุ่น ผสานน้ำหนักเบากับความสบายที่เน้นการไหลเวียนของอากาศ พื้นหนา 5.7 มม. ใช้ Vibram Megagrip ยึดเกาะได้ทั้งพื้นแห้งและเปียก รวมถึงบริเวณใกล้แม่น้ำและทะเลสาบ",
+     "feats": [
+      {
+       "t": "3D Cocoon mesh",
+       "d": "ชั้นป้องกันที่กระจายแรงกระแทกจากวัตถุแหลมเล็ก ๆ โดยยังรับรู้สัมผัสพื้นได้"
+      },
+      {
+       "t": "Vibram Megagrip",
+       "d": "ออกแบบให้ยึดเกาะได้ทั้งบนพื้นแห้งและพื้นเปียก"
+      },
+      {
+       "t": "ระบบ G-Hook",
+       "d": "ช่วยระบายอากาศและให้การสวมใส่ที่กระชับมั่นคง"
+      },
+      {
+       "t": "ปรับความกระชับได้",
+       "d": "สายรัดส้นและระบบเว็บบิ้งช่วยให้ปรับความกระชับได้ตามต้องการ"
+      },
+      {
+       "t": "ฟิล์มกันการเสียดสีที่ปลายเท้า",
+       "d": "ชั้นฟิล์มทนการเสียดสีช่วยเพิ่มความทนทานในจุดที่สึกหรอง่าย"
+      }
+     ],
+     "specs": {
+      "weight": "ผู้ชาย EU43: 182 กรัม / ผู้หญิง EU37: 134 กรัม",
+      "sole": "พื้นนอกยางหนา 3.7 มม. ความหนารวม 5.7 มม. พร้อม 3D Cocoon mesh",
+      "upper": "ตาข่ายระบายอากาศ พร้อมระบบ G-Hook"
+     }
+    }
+   },
+   "cw": [
+    {
+     "id": "breezandal_black",
+     "colour": "Black",
+     "genders": [
+      "M",
+      "W"
+     ],
+     "side": "img/side/breezandal_black.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/breezandal_black_1.webp",
+      "img/gallery/breezandal_black_2.webp",
+      "img/gallery/breezandal_black_3.webp",
+      "img/gallery/breezandal_black_4.webp",
+      "img/gallery/breezandal_black_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "breezandal_brownblack",
+     "colour": "Brown / Black",
+     "genders": [
+      "M"
+     ],
+     "side": "img/fallback/breezandal_brownblack.png",
+     "sideIsFallback": true,
+     "gallery": [
+      "img/gallery/breezandal_brownblack_1.webp"
+     ],
+     "isNew": true
+    },
+    {
+     "id": "breezandal_ivorygreen",
+     "colour": "Ivory / Green",
+     "genders": [
+      "M",
+      "W"
+     ],
+     "side": "img/side/breezandal_ivorygreen.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/breezandal_ivorygreen_1.webp",
+      "img/gallery/breezandal_ivorygreen_2.webp",
+      "img/gallery/breezandal_ivorygreen_3.webp",
+      "img/gallery/breezandal_ivorygreen_4.webp",
+      "img/gallery/breezandal_ivorygreen_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "breezandal_mustardblack",
+     "colour": "Mustard / Black",
+     "genders": [
+      "M"
+     ],
+     "side": "img/side/breezandal_mustardblack.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/breezandal_mustardblack_1.webp",
+      "img/gallery/breezandal_mustardblack_2.webp",
+      "img/gallery/breezandal_mustardblack_3.webp",
+      "img/gallery/breezandal_mustardblack_4.webp",
+      "img/gallery/breezandal_mustardblack_5.webp"
+     ],
+     "isNew": false
+    }
+   ]
+  },
+  {
+   "id": "valpha",
+   "name": "V-Alpha",
+   "cat": "outdoor",
+   "use": "casual",
+   "price": 5980,
+   "isNew": false,
+   "copy": {
+    "en": {
+     "tagline": "The essential outdoor minimal training tool",
+     "intro": "The V-Alpha is true to Vibram's original philosophy: a protective tool for the foot that allows ground sensory perception, performance and dexterity. The flexible rubber outsole features Vibram Megagrip, the most versatile compound.",
+     "feats": [
+      {
+       "t": "Vibram Megagrip",
+       "d": "Provides grip and durability over time in both wet and dry conditions."
+      },
+      {
+       "t": "3.7 mm flexible outsole",
+       "d": "A flexible rubber outsole that protects the foot while keeping ground feel."
+      },
+      {
+       "t": "Wool blend upper",
+       "d": "A 50/50 wool and synthetic upper improves breathability and reduces odor."
+      },
+      {
+       "t": "Comfort insole",
+       "d": "A 2 mm foam insole adds comfort."
+      }
+     ],
+     "specs": {
+      "weight": "Men's EU43: 136 g / Women's: 103 g",
+      "sole": "3.7 mm rubber outsole, 2 mm foam insole",
+      "upper": "50/50 wool / synthetic"
+     }
+    },
+    "th": {
+     "tagline": "รองเท้ามินิมอลสำหรับเทรนกลางแจ้ง",
+     "intro": "V-Alpha ยึดปรัชญาดั้งเดิมของ Vibram คือเป็นเครื่องมือปกป้องเท้าที่ยังรับรู้สัมผัสพื้น คงประสิทธิภาพและความคล่องตัวไว้ พื้นยางยืดหยุ่นใช้ Vibram Megagrip สารประกอบที่ใช้งานได้หลากหลายที่สุด",
+     "feats": [
+      {
+       "t": "Vibram Megagrip",
+       "d": "ให้การยึดเกาะและความทนทานในระยะยาว ทั้งสภาพเปียกและแห้ง"
+      },
+      {
+       "t": "พื้นยืดหยุ่น 3.7 มม.",
+       "d": "พื้นยางยืดหยุ่นช่วยปกป้องเท้าและยังรับรู้สัมผัสพื้น"
+      },
+      {
+       "t": "อัปเปอร์ผสมขนแกะ",
+       "d": "วัสดุขนแกะ/สังเคราะห์ 50/50 ช่วยระบายอากาศและลดกลิ่น"
+      },
+      {
+       "t": "พื้นรองเท้าด้านในนุ่ม",
+       "d": "แผ่นรองด้านในโฟมหนา 2 มม. เพิ่มความสบาย"
+      }
+     ],
+     "specs": {
+      "weight": "ผู้ชาย EU43: 136 กรัม / ผู้หญิง: 103 กรัม",
+      "sole": "พื้นนอกยางหนา 3.7 มม. แผ่นรองด้านในโฟมหนา 2 มม.",
+      "upper": "ขนแกะ/วัสดุสังเคราะห์ 50/50"
+     }
+    }
+   },
+   "cw": [
+    {
+     "id": "valpha_black",
+     "colour": "Black",
+     "genders": [
+      "M"
+     ],
+     "side": "img/side/valpha_black.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/valpha_black_1.webp",
+      "img/gallery/valpha_black_2.webp",
+      "img/gallery/valpha_black_3.webp",
+      "img/gallery/valpha_black_4.webp",
+      "img/gallery/valpha_black_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "valpha_deeplake",
+     "colour": "Deep Lake",
+     "genders": [
+      "M",
+      "W"
+     ],
+     "side": "img/side/valpha_deeplake.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/valpha_deeplake_1.webp",
+      "img/gallery/valpha_deeplake_2.webp",
+      "img/gallery/valpha_deeplake_3.webp",
+      "img/gallery/valpha_deeplake_4.webp",
+      "img/gallery/valpha_deeplake_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "valpha_limegreenblack",
+     "colour": "Lime Green / Black",
+     "genders": [
+      "M"
+     ],
+     "side": "img/side/valpha_limegreenblack.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/valpha_limegreenblack_1.webp",
+      "img/gallery/valpha_limegreenblack_2.webp",
+      "img/gallery/valpha_limegreenblack_3.webp",
+      "img/gallery/valpha_limegreenblack_4.webp",
+      "img/gallery/valpha_limegreenblack_5.webp"
+     ],
+     "isNew": false
+    }
+   ]
+  },
+  {
+   "id": "groundsplayls",
+   "name": "Groundsplay LS",
+   "cat": "training",
+   "use": "gym",
+   "price": 5980,
+   "isNew": false,
+   "copy": {
+    "en": {
+     "tagline": "Very thin, flexible sole for indoor gym training",
+     "intro": "Built with a very thin section and micro-traction lugs, the Groundsplay sole has extremely flexible toes for dynamic movement. Whether lifting weights or moving through training circuits, it provides the grip and control needed to maximize performance.",
+     "feats": [
+      {
+       "t": "Made for weight training",
+       "d": "Best for weightlifting, strength training and circuit workouts where stability, control and ground connection are essential."
+      },
+      {
+       "t": "Micro-traction lugs",
+       "d": "The 4.5 mm sole uses micro-traction lugs for enhanced grip and flexibility."
+      },
+      {
+       "t": "Vibram EcoStep Natural",
+       "d": "The outsole compound is developed with a focus on grip and a more sustainable formulation."
+      },
+      {
+       "t": "Max ground feel",
+       "d": "Superior sensory feedback for precise control."
+      }
+     ],
+     "specs": {
+      "weight": "Men's EU43: 147.2 g / Women's EU37: 106.6 g",
+      "sole": "4.5 mm total thickness with micro-traction lugs",
+      "upper": "Breathable mesh with print reinforcements"
+     }
+    },
+    "th": {
+     "tagline": "พื้นบางพิเศษ ยืดหยุ่นสูง เหมาะกับการเทรนในยิม",
+     "intro": "พื้นรองเท้าบางมากพร้อม micro-traction lugs ส่วนปลายเท้ายืดหยุ่นสูง รองรับการเคลื่อนไหวได้อย่างคล่องตัว ไม่ว่าจะยกเวทหรือเทรนแบบเซอร์กิต ก็ให้การยึดเกาะและการควบคุมที่จำเป็นเพื่อดึงประสิทธิภาพออกมาให้เต็มที่",
+     "feats": [
+      {
+       "t": "เหมาะกับการเทรนเวท",
+       "d": "เหมาะสำหรับการยกเวท เวทเทรนนิ่ง และเซอร์กิตเทรนนิ่งที่ต้องการความมั่นคง การควบคุม และสัมผัสพื้น"
+      },
+      {
+       "t": "Micro-traction lugs",
+       "d": "พื้นหนา 4.5 มม. ใช้ micro-traction lugs เพื่อเพิ่มการยึดเกาะและความยืดหยุ่น"
+      },
+      {
+       "t": "Vibram EcoStep Natural",
+       "d": "สารประกอบพื้นนอกพัฒนาโดยเน้นการยึดเกาะและสูตรที่เป็นมิตรต่อสิ่งแวดล้อมมากขึ้น"
+      },
+      {
+       "t": "Max ground feel",
+       "d": "ให้การรับรู้สัมผัสพื้นอย่างเต็มที่ ควบคุมได้แม่นยำ"
+      }
+     ],
+     "specs": {
+      "weight": "ผู้ชาย EU43: 147.2 กรัม / ผู้หญิง EU37: 106.6 กรัม",
+      "sole": "ความหนารวม 4.5 มม. พร้อม micro-traction lugs",
+      "upper": "ตาข่ายระบายอากาศ เสริมด้วยลายพิมพ์"
+     }
+    }
+   },
+   "cw": [
+    {
+     "id": "groundsplayls_blacklime",
+     "colour": "Black / Lime",
+     "genders": [
+      "M"
+     ],
+     "side": "img/side/groundsplayls_blacklime.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/groundsplayls_blacklime_1.webp",
+      "img/gallery/groundsplayls_blacklime_2.webp",
+      "img/gallery/groundsplayls_blacklime_3.webp",
+      "img/gallery/groundsplayls_blacklime_4.webp",
+      "img/gallery/groundsplayls_blacklime_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "groundsplayls_ivorydeeplake",
+     "colour": "Ivory / Deep Lake",
+     "genders": [
+      "M",
+      "W"
+     ],
+     "side": "img/side/groundsplayls_ivorydeeplake.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/groundsplayls_ivorydeeplake_1.webp",
+      "img/gallery/groundsplayls_ivorydeeplake_2.webp",
+      "img/gallery/groundsplayls_ivorydeeplake_3.webp",
+      "img/gallery/groundsplayls_ivorydeeplake_4.webp",
+      "img/gallery/groundsplayls_ivorydeeplake_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "groundsplayls_ivoryorange",
+     "colour": "Ivory / Orange",
+     "genders": [
+      "M"
+     ],
+     "side": "img/fallback/groundsplayls_ivoryorange.png",
+     "sideIsFallback": true,
+     "gallery": [
+      "img/gallery/groundsplayls_ivoryorange_1.webp"
+     ],
+     "isNew": true
+    },
+    {
+     "id": "groundsplayls_ivorypurple",
+     "colour": "Ivory / Purple",
+     "genders": [
+      "W"
+     ],
+     "side": "img/fallback/groundsplayls_ivorypurple.png",
+     "sideIsFallback": true,
+     "gallery": [
+      "img/gallery/groundsplayls_ivorypurple_1.webp"
+     ],
+     "isNew": true
+    },
+    {
+     "id": "groundsplayls_totalblack",
+     "colour": "Total Black",
+     "genders": [
+      "M",
+      "W"
+     ],
+     "side": "img/side/groundsplayls_totalblack.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/groundsplayls_totalblack_1.webp",
+      "img/gallery/groundsplayls_totalblack_2.webp",
+      "img/gallery/groundsplayls_totalblack_3.webp",
+      "img/gallery/groundsplayls_totalblack_4.webp",
+      "img/gallery/groundsplayls_totalblack_5.webp"
+     ],
+     "isNew": false
+    }
+   ]
+  },
+  {
+   "id": "groundsplay",
+   "name": "Groundsplay",
+   "cat": "training",
+   "use": "gym",
+   "price": 6200,
+   "isNew": false,
+   "copy": {
+    "en": {
+     "tagline": "Ultra-thin indoor training shoe with a double-closure system",
+     "intro": "A minimalist training shoe built for maximum control, flexibility and ground connection during indoor workouts. An ultra-thin 4.5 mm sole with micro-traction lugs and articulated toes supports balance, while the double-closure upper locks the foot in place.",
+     "feats": [
+      {
+       "t": "Double-closure system",
+       "d": "An inner strap and outer cover keep the foot locked in and supported."
+      },
+      {
+       "t": "Ultra-thin 4.5 mm sole",
+       "d": "Micro-traction lugs add grip and flexibility."
+      },
+      {
+       "t": "Articulated toes",
+       "d": "Allow natural toe movement for balance and stability."
+      },
+      {
+       "t": "Vibram EcoStep outsole",
+       "d": "Offers reliable traction with a more sustainable material approach."
+      },
+      {
+       "t": "Built for indoor training",
+       "d": "Best for weightlifting, strength work and circuit training."
+      }
+     ],
+     "specs": {
+      "weight": "Women's EU37: 106.6 g / Men's EU43: 147.2 g",
+      "sole": "4.5 mm total (2.5 mm rubber outsole + 2 mm EVA insole) with micro-traction lugs",
+      "upper": "Microfiber poly mesh with double-closure system"
+     }
+    },
+    "th": {
+     "tagline": "รองเท้าเทรนนิ่งในร่มพื้นบางพิเศษ พร้อมระบบล็อกสองชั้น",
+     "intro": "รองเท้ามินิมอลสำหรับเทรนนิ่งในร่ม ให้การควบคุม ความยืดหยุ่น และการสัมผัสพื้นสูงสุด พื้นบางพิเศษ 4.5 มม. พร้อม micro-traction lugs และนิ้วเท้าแยกส่วนช่วยเรื่องการทรงตัว ส่วนอัปเปอร์แบบล็อกสองชั้นยึดเท้าให้แน่นกระชับ",
+     "feats": [
+      {
+       "t": "ระบบล็อกสองชั้น",
+       "d": "สายด้านในและแผ่นครอบด้านนอกช่วยล็อกเท้าให้แน่นและมั่นคง"
+      },
+      {
+       "t": "พื้นบางพิเศษ 4.5 มม.",
+       "d": "micro-traction lugs ช่วยเพิ่มการยึดเกาะและความยืดหยุ่น"
+      },
+      {
+       "t": "นิ้วเท้าแยกส่วน",
+       "d": "นิ้วเท้าขยับได้เป็นธรรมชาติ ช่วยเรื่องการทรงตัวและความมั่นคง"
+      },
+      {
+       "t": "เอาท์โซล Vibram EcoStep",
+       "d": "ยึดเกาะได้ดี ด้วยวัสดุที่เป็นมิตรต่อสิ่งแวดล้อมมากขึ้น"
+      },
+      {
+       "t": "เหมาะกับเทรนนิ่งในร่ม",
+       "d": "เหมาะกับยกน้ำหนัก ฝึกความแข็งแรง และเซอร์กิตเทรนนิ่ง"
+      }
+     ],
+     "specs": {
+      "weight": "ผู้หญิง EU37: 106.6 กรัม / ผู้ชาย EU43: 147.2 กรัม",
+      "sole": "หนารวม 4.5 มม. (เอาท์โซลยาง 2.5 มม. + พื้นเสริม EVA 2 มม.) พร้อม micro-traction lugs",
+      "upper": "Microfiber poly mesh พร้อมระบบล็อกสองชั้น"
+     }
+    }
+   },
+   "cw": [
+    {
+     "id": "groundsplay_black",
+     "colour": "Black",
+     "genders": [
+      "M"
+     ],
+     "side": "img/side/groundsplay_black.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/groundsplay_black_1.webp",
+      "img/gallery/groundsplay_black_2.webp",
+      "img/gallery/groundsplay_black_3.webp",
+      "img/gallery/groundsplay_black_4.webp"
+     ],
+     "isNew": false
+    }
+   ]
+  },
+  {
+   "id": "ksoevo",
+   "name": "KSO EVO",
+   "cat": "training",
+   "use": "gym",
+   "price": 5200,
+   "isNew": false,
+   "copy": {
+    "en": {
+     "tagline": "Minimalist training shoe for a close-to-the-ground feel",
+     "intro": "A minimalist training shoe designed to promote natural movement and a close-to-the-ground feel. Lightweight, breathable and highly flexible, it adapts to the natural motion of the foot, and its simple adjustable upper gives a secure, comfortable fit for functional and strength-based workouts.",
+     "feats": [
+      {
+       "t": "Medium Ground Feel",
+       "d": "Balances perceptible ground feedback with essential underfoot protection."
+      },
+      {
+       "t": "Flexible outsole",
+       "d": "Provides reliable grip and essential protection across many training activities."
+      },
+      {
+       "t": "XS Trek sole",
+       "d": "A zigzag pattern combines grip and flexibility, and the sole suits indoor use."
+      },
+      {
+       "t": "Simple adjustable upper",
+       "d": "Light, airy upper for a comfortable and secure fit."
+      },
+      {
+       "t": "Built for strength work",
+       "d": "Ideal for functional fitness, plyometrics, weightlifting and circuit training."
+      }
+     ],
+     "specs": {
+      "weight": "Men's EU43: 139 g",
+      "sole": "3 mm XS Trek rubber outsole + 2 mm EVA insole",
+      "upper": "Polyester fabric, light and airy adjustable design"
+     }
+    },
+    "th": {
+     "tagline": "รองเท้าเทรนนิ่งมินิมอล ให้ความรู้สึกใกล้พื้นเหมือนเดินเท้าเปล่า",
+     "intro": "รองเท้าเทรนนิ่งมินิมอลที่ออกแบบเพื่อส่งเสริมการเคลื่อนไหวแบบธรรมชาติและความรู้สึกใกล้พื้น น้ำหนักเบา ระบายอากาศดี และยืดหยุ่นสูง ขยับตามการเคลื่อนไหวของเท้าได้อย่างลื่นไหล อัปเปอร์แบบปรับได้ง่ายช่วยให้กระชับสบาย เหมาะกับการออกกำลังกายแบบฟังก์ชันนัลและเสริมสร้างกล้ามเนื้อ",
+     "feats": [
+      {
+       "t": "สัมผัสพื้นระดับกลาง",
+       "d": "สมดุลระหว่างการรับรู้พื้นกับการปกป้องเท้าที่จำเป็น"
+      },
+      {
+       "t": "เอาท์โซลยืดหยุ่น",
+       "d": "ยึดเกาะได้ดีและปกป้องเท้าอย่างเหมาะสมในการเทรนนิ่งหลากหลาย"
+      },
+      {
+       "t": "พื้น XS Trek",
+       "d": "ลายซิกแซกให้ทั้งการยึดเกาะและความยืดหยุ่น เหมาะกับการใช้ในอาคาร"
+      },
+      {
+       "t": "อัปเปอร์เรียบง่าย ปรับได้",
+       "d": "เบา โปร่ง สวมกระชับและสบาย"
+      },
+      {
+       "t": "เหมาะกับเทรนนิ่งสายแข็งแรง",
+       "d": "เหมาะกับฟังก์ชันนัลฟิตเนส พลัยโอเมตริก ยกน้ำหนัก และเซอร์กิตเทรนนิ่ง"
+      }
+     ],
+     "specs": {
+      "weight": "ผู้ชาย EU43: 139 กรัม",
+      "sole": "เอาท์โซลยาง XS Trek 3 มม. + พื้นเสริม EVA 2 มม.",
+      "upper": "ผ้าโพลีเอสเตอร์ ดีไซน์เบาโปร่งและปรับได้"
+     }
+    }
+   },
+   "cw": [
+    {
+     "id": "ksoevo_black",
+     "colour": "Black",
+     "genders": [
+      "M",
+      "W"
+     ],
+     "side": "img/side/ksoevo_black.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/ksoevo_black_1.webp",
+      "img/gallery/ksoevo_black_2.webp",
+      "img/gallery/ksoevo_black_3.webp",
+      "img/gallery/ksoevo_black_4.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "ksoevo_deeplakeblack",
+     "colour": "Deep Lake / Black",
+     "genders": [
+      "M",
+      "W"
+     ],
+     "side": "img/side/ksoevo_deeplakeblack.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/ksoevo_deeplakeblack_1.webp",
+      "img/gallery/ksoevo_deeplakeblack_2.webp",
+      "img/gallery/ksoevo_deeplakeblack_3.webp",
+      "img/gallery/ksoevo_deeplakeblack_4.webp",
+      "img/gallery/ksoevo_deeplakeblack_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "ksoevo_figagreen",
+     "colour": "Fig / A.Green",
+     "genders": [
+      "M",
+      "W"
+     ],
+     "side": "img/side/ksoevo_figagreen.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/ksoevo_figagreen_1.webp",
+      "img/gallery/ksoevo_figagreen_2.webp",
+      "img/gallery/ksoevo_figagreen_3.webp",
+      "img/gallery/ksoevo_figagreen_4.webp",
+      "img/gallery/ksoevo_figagreen_5.webp"
+     ],
+     "isNew": false
+    }
+   ]
+  },
+  {
+   "id": "vtrain20",
+   "name": "V-Train 2.0",
+   "cat": "training",
+   "use": "gym",
+   "price": 6200,
+   "isNew": false,
+   "copy": {
+    "en": {
+     "tagline": "All-round sport model for indoor and outdoor use",
+     "intro": "A versatile sport model for fitness, training and running, indoors or outdoors. A one-touch strap combined with hook-and-loop closure holds the foot firmly, and it handles hard training and lateral movement.",
+     "feats": [
+      {
+       "t": "Double-closure hold",
+       "d": "A one-touch strap plus hook-and-loop closure holds the foot firmly."
+      },
+      {
+       "t": "Ready for lateral moves",
+       "d": "Supports hard training and sideways movement."
+      },
+      {
+       "t": "XS Trek sole",
+       "d": "The specially patterned XS Trek sole offers stability and excellent grip."
+      },
+      {
+       "t": "Non-marking for indoors",
+       "d": "Its construction leaves no marks, so it suits indoor floors."
+      }
+     ],
+     "specs": {
+      "weight": "Men's EU43: 220 g",
+      "sole": "4 mm rubber outsole (XS Trek compound)",
+      "upper": "Polyester fabric + lateral TPU panels"
+     }
+    },
+    "th": {
+     "tagline": "รองเท้าสปอร์ตอเนกประสงค์ ใช้ได้ทั้งในและนอกอาคาร",
+     "intro": "รองเท้าสปอร์ตอเนกประสงค์ ใช้ได้ทั้งฟิตเนส เทรนนิ่ง และการวิ่ง ทั้งในร่มและกลางแจ้ง สายรัดแบบวันทัชและตีนตุ๊กแกช่วยล็อกเท้าให้กระชับ รองรับการเทรนนิ่งหนักและการเคลื่อนไหวด้านข้าง",
+     "feats": [
+      {
+       "t": "ล็อกเท้าสองชั้น",
+       "d": "สายรัดวันทัชร่วมกับตีนตุ๊กแกช่วยยึดเท้าให้กระชับ"
+      },
+      {
+       "t": "รองรับการเคลื่อนไหวด้านข้าง",
+       "d": "รองรับการเทรนนิ่งหนักและการเคลื่อนไหวด้านข้าง"
+      },
+      {
+       "t": "พื้น XS Trek",
+       "d": "ลายพื้น XS Trek เฉพาะตัวให้ความมั่นคงและยึดเกาะได้ดีเยี่ยม"
+      },
+      {
+       "t": "ไม่ทิ้งรอยบนพื้น ใช้ในร่มได้",
+       "d": "โครงสร้างพื้นไม่ทิ้งรอย จึงเหมาะกับการใช้ในอาคาร"
+      }
+     ],
+     "specs": {
+      "weight": "ผู้ชาย EU43: 220 กรัม",
+      "sole": "เอาท์โซลยาง 4 มม. (XS Trek)",
+      "upper": "ผ้าโพลีเอสเตอร์ + แผง TPU ด้านข้าง"
+     }
+    }
+   },
+   "cw": [
+    {
+     "id": "vtrain20_blackblack",
+     "colour": "Black / Black",
+     "genders": [
+      "M",
+      "W"
+     ],
+     "side": "img/side/vtrain20_blackblack.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/vtrain20_blackblack_1.webp",
+      "img/gallery/vtrain20_blackblack_2.webp",
+      "img/gallery/vtrain20_blackblack_3.webp",
+      "img/gallery/vtrain20_blackblack_4.webp"
+     ],
+     "isNew": false
+    }
+   ]
+  },
+  {
+   "id": "vsoul",
+   "name": "V-Soul",
+   "cat": "training",
+   "use": "studio",
+   "price": 5480,
+   "isNew": false,
+   "copy": {
+    "en": {
+     "tagline": "Minimalist women's shoe for indoor training and mind body activities",
+     "intro": "A minimalist women's shoe for indoor training, functional fitness and mind body activities, combining an elegant design with the unmistakable FiveFingers barefoot experience. Built on Vibram's Max Feel approach, it is lightweight and highly flexible for natural foot articulation.",
+     "feats": [
+      {
+       "t": "Max Feel approach",
+       "d": "Allows natural foot movement with enhanced ground awareness and control."
+      },
+      {
+       "t": "Open, breathable upper",
+       "d": "Designed for all-day wear."
+      },
+      {
+       "t": "Adjustable closure",
+       "d": "The hook-and-loop closure gives a customizable, secure fit."
+      },
+      {
+       "t": "Vibram XS Trek outsole",
+       "d": "Designed for consistent traction on smooth indoor surfaces."
+      },
+      {
+       "t": "Made for studio workouts",
+       "d": "Suited to yoga, Pilates, plyometric and balance-focused exercises."
+      }
+     ],
+     "specs": {
+      "weight": "91 g (3.2 oz) per shoe",
+      "sole": "3 mm Vibram XS Trek outsole + 2 mm PU foam insole",
+      "upper": "Shiny polyester with adjustable hook-and-loop closure"
+     }
+    },
+    "th": {
+     "tagline": "รองเท้ามินิมอลสำหรับผู้หญิง เหมาะกับเทรนนิ่งในร่มและกิจกรรมแบบ mind body",
+     "intro": "รองเท้ามินิมอลสำหรับผู้หญิง เหมาะกับการเทรนนิ่งในร่ม ฟังก์ชันนัลฟิตเนส และกิจกรรมแบบ mind body ผสานดีไซน์ที่สวยงามเข้ากับความรู้สึกเหมือนเดินเท้าเปล่าแบบ FiveFingers ด้วยแนวคิด Max Feel ของ Vibram น้ำหนักเบาและยืดหยุ่นสูง ช่วยให้เท้าขยับได้เป็นธรรมชาติ",
+     "feats": [
+      {
+       "t": "แนวคิด Max Feel",
+       "d": "เท้าขยับได้เป็นธรรมชาติ พร้อมรับรู้พื้นและควบคุมได้ดีขึ้น"
+      },
+      {
+       "t": "อัปเปอร์โปร่ง ระบายอากาศดี",
+       "d": "ออกแบบมาให้สวมได้สบายทั้งวัน"
+      },
+      {
+       "t": "ปรับความกระชับได้",
+       "d": "แถบตีนตุ๊กแกปรับให้พอดีและกระชับตามต้องการ"
+      },
+      {
+       "t": "พื้น Vibram XS Trek",
+       "d": "ออกแบบให้ยึดเกาะได้สม่ำเสมอบนพื้นผิวเรียบในอาคาร"
+      },
+      {
+       "t": "เหมาะกับการออกกำลังกายในสตูดิโอ",
+       "d": "เหมาะกับโยคะ พิลาทิส พลัยโอเมตริก และการฝึกทรงตัว"
+      }
+     ],
+     "specs": {
+      "weight": "ข้างละ 91 กรัม (3.2 ออนซ์)",
+      "sole": "เอาท์โซล Vibram XS Trek 3 มม. + พื้นเสริมโฟม PU 2 มม.",
+      "upper": "โพลีเอสเตอร์เงา พร้อมตีนตุ๊กแกปรับได้"
+     }
+    }
+   },
+   "cw": [
+    {
+     "id": "vsoul_babyblue",
+     "colour": "Baby Blue",
+     "genders": [
+      "W"
+     ],
+     "side": "img/side/vsoul_babyblue.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/vsoul_babyblue_1.webp",
+      "img/gallery/vsoul_babyblue_2.webp",
+      "img/gallery/vsoul_babyblue_3.webp",
+      "img/gallery/vsoul_babyblue_4.webp",
+      "img/gallery/vsoul_babyblue_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "vsoul_black",
+     "colour": "Black",
+     "genders": [
+      "W"
+     ],
+     "side": "img/side/vsoul_black.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/vsoul_black_1.webp",
+      "img/gallery/vsoul_black_2.webp",
+      "img/gallery/vsoul_black_3.webp",
+      "img/gallery/vsoul_black_4.webp",
+      "img/gallery/vsoul_black_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "vsoul_fuchsia",
+     "colour": "Fuchsia",
+     "genders": [
+      "W"
+     ],
+     "side": "img/side/vsoul_fuchsia.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/vsoul_fuchsia_1.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "vsoul_ivorybasil",
+     "colour": "Ivory / Basil",
+     "genders": [
+      "W"
+     ],
+     "side": "img/fallback/vsoul_ivorybasil.png",
+     "sideIsFallback": true,
+     "gallery": [
+      "img/gallery/vsoul_ivorybasil_1.webp"
+     ],
+     "isNew": true
+    },
+    {
+     "id": "vsoul_limegreen",
+     "colour": "Lime Green",
+     "genders": [
+      "W"
+     ],
+     "side": "img/side/vsoul_limegreen.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/vsoul_limegreen_1.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "vsoul_nude",
+     "colour": "Nude",
+     "genders": [
+      "W"
+     ],
+     "side": "img/side/vsoul_nude.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/vsoul_nude_1.webp",
+      "img/gallery/vsoul_nude_2.webp",
+      "img/gallery/vsoul_nude_3.webp",
+      "img/gallery/vsoul_nude_4.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "vsoul_purple",
+     "colour": "Purple",
+     "genders": [
+      "W"
+     ],
+     "side": "img/side/vsoul_purple.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/vsoul_purple_1.webp",
+      "img/gallery/vsoul_purple_2.webp",
+      "img/gallery/vsoul_purple_3.webp",
+      "img/gallery/vsoul_purple_4.webp",
+      "img/gallery/vsoul_purple_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "vsoul_silver",
+     "colour": "Silver",
+     "genders": [
+      "W"
+     ],
+     "side": "img/side/vsoul_silver.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/vsoul_silver_1.webp",
+      "img/gallery/vsoul_silver_2.webp",
+      "img/gallery/vsoul_silver_3.webp",
+      "img/gallery/vsoul_silver_4.webp"
+     ],
+     "isNew": false
+    }
+   ]
+  },
+  {
+   "id": "graspifier",
+   "name": "Graspifier",
+   "cat": "training",
+   "use": "studio",
+   "price": 4900,
+   "isNew": false,
+   "copy": {
+    "en": {
+     "tagline": "Lightweight minimalist shoe for a glove-like fit and max ground feel",
+     "intro": "A lightweight minimalist shoe designed for a close-to-the-ground feel, flexibility and natural foot movement. Built on Vibram's Max Feel approach, its thin, segmented sole enhances ground awareness, while the breathable stretch upper conforms to the foot. Best suited to weight training and indoor gym routines.",
+     "feats": [
+      {
+       "t": "Max Feel segmented sole",
+       "d": "A 5 mm sole supports flexibility and natural foot articulation."
+      },
+      {
+       "t": "Glove-like fit",
+       "d": "The breathable, stretchy synthetic upper wraps the foot."
+      },
+      {
+       "t": "EcoStep sole",
+       "d": "Made with 25–30% recycled pre-consumer Vibram rubber."
+      },
+      {
+       "t": "Max ground feel",
+       "d": "Gives maximum sensory feedback and natural movement."
+      },
+      {
+       "t": "Made for gym training",
+       "d": "Best for weight training and indoor routines where balance and stability matter."
+      }
+     ],
+     "specs": {
+      "weight": "Women's EU37: 65 g / Men's EU43: 81 g",
+      "sole": "5 mm total thickness, segmented construction (3 mm rubber outsole + 2 mm EVA insole)",
+      "upper": "Breathable, stretchy synthetic upper (poly mesh)"
+     }
+    },
+    "th": {
+     "tagline": "รองเท้ามินิมอลน้ำหนักเบา สวมกระชับเหมือนถุงมือ สัมผัสพื้นสูงสุด",
+     "intro": "รองเท้ามินิมอลน้ำหนักเบา ออกแบบเพื่อให้รู้สึกใกล้พื้น ยืดหยุ่น และขยับเท้าได้เป็นธรรมชาติ ด้วยแนวคิด Max Feel พื้นบางแบบแบ่งส่วนช่วยให้รับรู้พื้นได้ดี ส่วนอัปเปอร์ยืดหยุ่นระบายอากาศได้กระชับพอดีเท้า เหมาะกับการเทรนนิ่งด้วยน้ำหนักและการออกกำลังกายในยิม",
+     "feats": [
+      {
+       "t": "พื้นแบ่งส่วนแบบ Max Feel",
+       "d": "พื้นหนา 5 มม. ช่วยให้ยืดหยุ่นและเท้าขยับได้เป็นธรรมชาติ"
+      },
+      {
+       "t": "กระชับเหมือนถุงมือ",
+       "d": "อัปเปอร์สังเคราะห์ยืดหยุ่น ระบายอากาศได้ ห่อหุ้มเท้าพอดี"
+      },
+      {
+       "t": "พื้น EcoStep",
+       "d": "ผสมยาง Vibram รีไซเคิลก่อนผ่านผู้บริโภค 25–30%"
+      },
+      {
+       "t": "สัมผัสพื้นสูงสุด",
+       "d": "ให้การตอบสนองจากพื้นสูงสุดและเคลื่อนไหวได้เป็นธรรมชาติ"
+      },
+      {
+       "t": "เหมาะกับเทรนนิ่งในยิม",
+       "d": "เหมาะกับการเวทเทรนนิ่งและการออกกำลังกายในร่มที่ต้องการสมดุลและความมั่นคง"
+      }
+     ],
+     "specs": {
+      "weight": "ผู้หญิง EU37: 65 กรัม / ผู้ชาย EU43: 81 กรัม",
+      "sole": "หนารวม 5 มม. โครงสร้างแบบแบ่งส่วน (เอาท์โซลยาง 3 มม. + พื้นเสริม EVA 2 มม.)",
+      "upper": "วัสดุสังเคราะห์ยืดหยุ่น ระบายอากาศดี (poly mesh)"
+     }
+    }
+   },
+   "cw": [
+    {
+     "id": "graspifier_basilivory",
+     "colour": "Basil / Ivory",
+     "genders": [
+      "M"
+     ],
+     "side": "img/fallback/graspifier_basilivory.png",
+     "sideIsFallback": true,
+     "gallery": [
+      "img/gallery/graspifier_basilivory_1.webp"
+     ],
+     "isNew": true
+    },
+    {
+     "id": "graspifier_ivoryfuchsia",
+     "colour": "Ivory / Fuchsia",
+     "genders": [
+      "W"
+     ],
+     "side": "img/side/graspifier_ivoryfuchsia.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/graspifier_ivoryfuchsia_1.webp",
+      "img/gallery/graspifier_ivoryfuchsia_2.webp",
+      "img/gallery/graspifier_ivoryfuchsia_3.webp",
+      "img/gallery/graspifier_ivoryfuchsia_4.webp",
+      "img/gallery/graspifier_ivoryfuchsia_5.webp"
+     ],
+     "isNew": false
+    },
+    {
+     "id": "graspifier_totalblack",
+     "colour": "Total Black",
+     "genders": [
+      "M",
+      "W"
+     ],
+     "side": "img/side/graspifier_totalblack.png",
+     "sideIsFallback": false,
+     "gallery": [
+      "img/gallery/graspifier_totalblack_1.webp",
+      "img/gallery/graspifier_totalblack_2.webp",
+      "img/gallery/graspifier_totalblack_3.webp",
+      "img/gallery/graspifier_totalblack_4.webp"
+     ],
+     "isNew": false
+    }
+   ]
+  }
+ ]
+}

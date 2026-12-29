@@ -1,0 +1,689 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { track } from '@vercel/analytics';
+import DATA from '../data/lineup.json';
+import { useLang } from '../lib/i18n';
+import { askMessage, fmt, lineUrl } from '../lib/order';
+import { useOrder } from '../lib/orderStore';
+import { availability, channelsOf, useStock } from '../lib/stock';
+import Modal from './Modal';
+import './Lineup.css';
+
+// Same shape as the VIVOBAREFOOT lineup: cards per model, a colour swatch row
+// per gender, a detail dialog. What is new here is that the card itself takes
+// the order: sizes are tappable and "Order on LINE" opens the order sheet.
+
+const CATS = ['walking', 'running', 'outdoor', 'training'];
+const GENDER_ROWS = ['M', 'W', 'U'];
+
+const gLabel = (t, g) => (g === 'M' ? t.men : g === 'W' ? t.women : t.unisex);
+const gMatch = (g, filter) => filter === 'all' || g === filter || g === 'U';
+
+export const ICON = {
+  kv: (
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M3.5 9.2 5 4.5h14l1.5 4.7a2.6 2.6 0 0 1-4.9 1.1 2.7 2.7 0 0 1-5.1 0 2.7 2.7 0 0 1-5.1 0 2.6 2.6 0 0 1-1.9-1.1z" />
+      <path d="M5 12v7.5h14V12M9.5 19.5v-4.5h5v4.5" />
+    </svg>
+  ),
+  online: (
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M12 3 20 7.2v9.6L12 21l-8-4.2V7.2z" />
+      <path d="M4 7.2 12 11.5l8-4.3M12 11.5V21M8 5.1l8 4.3" />
+    </svg>
+  ),
+};
+const CH_LABEL = { kv: 'chStore', online: 'chOnline' };
+const CH = ['kv', 'online'];
+
+/** Icons for the channels a colour (or one size of it) is available through. */
+export function Channels({ list, t, compact = false }) {
+  if (!list.length) return null;
+  return (
+    <ul className={`vf-ch${compact ? ' vf-ch--compact' : ''}`}>
+      {list.map((c) => (
+        <li key={c} className={`vf-ch__i vf-ch__i--${c}`} title={t[CH_LABEL[c]]}>
+          {ICON[c]}
+          <span>{t[CH_LABEL[c]]}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function Img({ src, alt = '', t, eager = false }) {
+  return src ? (
+    <img src={`/${src}`} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+  ) : (
+    <span className="lu-ph">{t.noImg}</span>
+  );
+}
+
+function SwatchRows({ rows, cur, onSelect, t }) {
+  return (
+    <div className="lu-rows">
+      {rows.map((r) => (
+        <div key={r.g} className="lu-row">
+          <span className="lu-row__label">{gLabel(t, r.g)}</span>
+          <div className="lu-swatches" role="group" aria-label={`${gLabel(t, r.g)} ${t.colours}`}>
+            {r.items.map((it) => (
+              <button
+                key={it.cw.id}
+                className="lu-sw"
+                aria-pressed={it.cw.id === cur.cw.id && it.g === cur.g}
+                title={`${it.cw.colour} · ${gLabel(t, it.g)}`}
+                onClick={() => onSelect(it)}
+              >
+                <Img src={it.cw.side} alt={`${it.cw.colour} ${gLabel(t, it.g)}`} t={t} />
+                {it.cw.isNew && <i className="lu-sw__new" aria-hidden="true" />}
+              </button>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function Sizes({ item, size, onSize, t, nudge }) {
+  const av = item.av;
+  return (
+    <div className={`vf-sizes${nudge ? ' is-nudge' : ''}`}>
+      <p className="vf-sizes__label">
+        {t.size}
+        {nudge && !size && <b> — {t.pickSize}</b>}
+      </p>
+      <div className="vf-chips" role="group" aria-label={t.size}>
+        {av.sizes.map((s) => (
+          <button key={s} className="vf-chip" aria-pressed={size === s} onClick={() => onSize(size === s ? null : s)}>
+            {s}
+          </button>
+        ))}
+      </div>
+      {size ? (
+        <div className="vf-sizes__where">
+          <Channels list={channelsOf(av, size)} t={t} />
+          {av.last.has(size) && <span className="vf-last">{t.lastPair}</span>}
+        </div>
+      ) : (
+        <div className="vf-sizes__where">
+          <Channels list={CH.filter((c) => av[c].length)} t={t} />
+        </div>
+      )}
+    </div>
+  );
+}
+
+function OrderButton({ m, item, size, onMissing, afterAdd, wide = false, t }) {
+  const { add, has, setOpen } = useOrder();
+  const line = size && {
+    id: item.cw.id,
+    model: m.name,
+    colour: item.cw.colour,
+    g: item.g,
+    size,
+    price: m.price,
+    img: item.cw.side,
+    channels: channelsOf(item.av, size),
+  };
+  const added = line && has(line);
+  return (
+    <button
+      type="button"
+      className={`vf-order${wide ? ' vf-order--wide' : ''}${added ? ' is-added' : ''}`}
+      onClick={() => {
+        if (!size) {
+          onMissing();
+          return;
+        }
+        if (!added) {
+          add(line);
+          track('order_add', { model: m.name, colour: item.cw.colour, size: String(size) });
+        }
+        afterAdd?.();
+        setOpen(true);
+      }}
+    >
+      <LineGlyph />
+      {t.order}
+    </button>
+  );
+}
+
+export const LineGlyph = () => (
+  <svg className="vf-line" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+    <path
+      fill="currentColor"
+      d="M12 3C6.48 3 2 6.62 2 11.08c0 4 3.55 7.35 8.35 7.98.33.07.77.22.88.5.1.25.07.65.03.9l-.14.85c-.04.25-.2.98.86.53 1.06-.45 5.73-3.37 7.82-5.78C21.24 14.5 22 12.88 22 11.08 22 6.62 17.52 3 12 3z"
+    />
+  </svg>
+);
+
+function Card({ m, rows, item, size, onSelect, onSize, onOpen, t, lang }) {
+  const [nudge, setNudge] = useState(false);
+  const copy = m.copy[lang];
+  return (
+    <article className="lu-card">
+      <button className="lu-photo" onClick={onOpen} aria-label={`${m.name} — ${t.details}`}>
+        <Img src={item.cw.side} alt={`${m.name} ${item.cw.colour}`} t={t} />
+        {item.cw.isNew && <span className="vf-badge">{t.badgeNew}</span>}
+      </button>
+      <div className="lu-body">
+        <div className="vf-head">
+          <h3 className="lu-name">{m.name}</h3>
+          <span className="vf-use">{t.use[m.use]}</span>
+        </div>
+        <p className="lu-tag">{copy.tagline}</p>
+        <SwatchRows rows={rows} cur={item} onSelect={onSelect} t={t} />
+        <div className="lu-cwname">
+          <b>{item.cw.colour}</b>
+          <span className="lu-gpill">{gLabel(t, item.g)}</span>
+        </div>
+        <div className="lu-price">
+          <span className="lu-now">฿{fmt(m.price)}</span>
+        </div>
+        <Sizes
+          item={item}
+          size={size}
+          t={t}
+          nudge={nudge}
+          onSize={(s) => {
+            setNudge(false);
+            onSize(s);
+            if (s) track('size_select', { model: m.name, size: String(s) });
+          }}
+        />
+        <div className="lu-actions">
+          <OrderButton m={m} item={item} size={size} t={t} onMissing={() => setNudge(true)} />
+          <button className="lu-more" onClick={onOpen}>
+            {t.details}
+          </button>
+        </div>
+      </div>
+    </article>
+  );
+}
+
+function SizeTable({ av, size, onSize, t }) {
+  return (
+    <table className="vf-table">
+      <thead>
+        <tr>
+          <th>{t.size}</th>
+          {CH
+            .filter((c) => av[c].length)
+            .map((c) => (
+              <th key={c} title={t[CH_LABEL[c]]}>
+                <span className={`vf-ch__i vf-ch__i--${c}`}>
+                  {ICON[c]}
+                  <span>{t[`${CH_LABEL[c]}Short`]}</span>
+                </span>
+              </th>
+            ))}
+        </tr>
+      </thead>
+      <tbody>
+        {av.sizes.map((s) => (
+          <tr key={s} className={size === s ? 'is-on' : undefined} onClick={() => onSize(size === s ? null : s)}>
+            <td>
+              <button className="vf-chip" aria-pressed={size === s}>
+                {s}
+              </button>
+              {av.last.has(s) && <span className="vf-last">{t.lastPair}</span>}
+            </td>
+            {CH
+              .filter((c) => av[c].length)
+              .map((c) => (
+                <td key={c} className={av[c].includes(s) ? `vf-yes vf-yes--${c}` : 'vf-no'}>
+                  {av[c].includes(s) ? '●' : '–'}
+                </td>
+              ))}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  );
+}
+
+function Detail({ m, rows, item, size, onSelect, onSize, onClose, onChart, t, lang }) {
+  const ref = useRef(null);
+  const [img, setImg] = useState(0);
+  const [nudge, setNudge] = useState(false);
+  const [zoom, setZoom] = useState(false);
+  const copy = m.copy[lang];
+  const cw = item.cw;
+  const imgs = [cw.side, ...cw.gallery].filter(Boolean);
+
+  useEffect(() => {
+    const d = ref.current;
+    if (d && !d.open) d.showModal();
+  }, []);
+  useEffect(() => setImg(0), [cw.id]);
+
+  const close = () => {
+    if (ref.current?.open) ref.current.close();
+    onClose();
+  };
+  const specs = [
+    [t.specWeight, copy.specs.weight],
+    [t.specSole, copy.specs.sole],
+    [t.specUpper, copy.specs.upper],
+  ].filter((s) => s[1]);
+
+  return (
+    <dialog
+      ref={ref}
+      className="lu-dialog"
+      aria-label={m.name}
+      onClose={onClose}
+      onCancel={(e) => {
+        // Escape closes the enlarged photo first, then the dialog.
+        if (zoom) {
+          e.preventDefault();
+          setZoom(false);
+        } else onClose();
+      }}
+      onClick={(e) => e.target === ref.current && close()}
+    >
+      <div className="lu-dlg">
+        <div className="lu-gal">
+          <button
+            type="button"
+            className="lu-main"
+            aria-label={t.zoom}
+            onClick={() => {
+              if (!imgs.length) return;
+              setZoom(true);
+              track('photo_zoom', { model: m.name });
+            }}
+          >
+            <Img src={imgs[img]} alt={`${m.name} ${cw.colour}`} t={t} eager />
+            {imgs.length > 0 && (
+              <span className="vf-zoomhint" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <circle cx="10.5" cy="10.5" r="6.5" />
+                  <path d="m15.5 15.5 5 5M10.5 7.8v5.4M7.8 10.5h5.4" />
+                </svg>
+              </span>
+            )}
+          </button>
+          {imgs.length > 1 && (
+            <div className="lu-thumbs">
+              {imgs.map((s, i) => (
+                <button key={s} aria-pressed={i === img} aria-label={String(i + 1)} onClick={() => setImg(i)}>
+                  <img src={`/${s}`} alt="" loading="lazy" />
+                </button>
+              ))}
+            </div>
+          )}
+          <SwatchRows rows={rows} cur={item} onSelect={onSelect} t={t} />
+          <div className="lu-cwname lu-cwname--dark">
+            <b>{cw.colour}</b>
+            <span className="lu-gpill">{gLabel(t, item.g)}</span>
+          </div>
+        </div>
+
+        <div className="lu-info">
+          <button className="lu-close" onClick={close}>
+            {t.close}
+          </button>
+          <div>
+            <div className="lu-eyebrow">
+              {t.cat[m.cat]} · {t.use[m.use]}
+            </div>
+            <h3>{m.name}</h3>
+          </div>
+          <div className="lu-price">
+            <span className="lu-now">฿{fmt(m.price)}</span>
+            {cw.isNew && <span className="vf-badge vf-badge--inline">{t.badgeNew}</span>}
+          </div>
+
+          <div className={`vf-buy${nudge ? ' is-nudge' : ''}`}>
+            <p className="lu-sec">
+              {t.sizesByChannel}
+              {nudge && !size && <b> — {t.pickSize}</b>}
+            </p>
+            <SizeTable
+              av={item.av}
+              size={size}
+              t={t}
+              onSize={(s) => {
+                setNudge(false);
+                onSize(s);
+              }}
+            />
+            <OrderButton m={m} item={item} size={size} t={t} wide onMissing={() => setNudge(true)} afterAdd={close} />
+            <div className="vf-help">
+              <button type="button" onClick={onChart}>
+                {t.sizeGuide}
+              </button>
+              <a
+                href={lineUrl(askMessage({ model: m.name, colour: cw.colour, g: item.g, lang }))}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => track('line_ask', { model: m.name, from: 'detail' })}
+              >
+                <LineGlyph />
+                {t.askModel}
+              </a>
+            </div>
+          </div>
+
+          {copy.tagline && (
+            <p className="lu-lead">
+              <b>{copy.tagline}</b>
+            </p>
+          )}
+          {copy.intro && <p className="lu-lead">{copy.intro}</p>}
+          {specs.length > 0 && (
+            <div>
+              <p className="lu-sec">{t.spec}</p>
+              <dl className="vf-specs">
+                {specs.map(([k, v]) => (
+                  <div key={k}>
+                    <dt>{k}</dt>
+                    <dd>{v}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          )}
+          {copy.feats.length > 0 && (
+            <div>
+              <p className="lu-sec">{t.feats}</p>
+              <ul className="lu-feats">
+                {copy.feats.map((f, i) => (
+                  <li key={i}>
+                    {f.t && <b>{f.t}</b>}
+                    {f.d}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+      </div>
+
+      {zoom && imgs[img] && (
+        <div className="vf-zoom" role="dialog" aria-modal="true" aria-label={t.zoom} onClick={() => setZoom(false)}>
+          <img src={`/${imgs[img]}`} alt={`${m.name} ${cw.colour}`} />
+          <button type="button" className="vf-zoom__close" aria-label={t.close}>
+            ×
+          </button>
+          {imgs.length > 1 && (
+            <>
+              <button
+                type="button"
+                className="vf-zoom__nav vf-zoom__nav--prev"
+                aria-label={t.prev}
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setImg((img - 1 + imgs.length) % imgs.length);
+                }}
+              >
+                ‹
+              </button>
+              <button
+                type="button"
+                className="vf-zoom__nav vf-zoom__nav--next"
+                aria-label={t.next}
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setImg((img + 1) % imgs.length);
+                }}
+              >
+                ›
+              </button>
+              <span className="vf-zoom__count">
+                {img + 1} / {imgs.length}
+              </span>
+            </>
+          )}
+        </div>
+      )}
+    </dialog>
+  );
+}
+
+export default function Lineup() {
+  const { t, lang } = useLang();
+  const stock = useStock();
+  const [g, setG] = useState('all');
+  const [ch, setCh] = useState('all');
+  const [q, setQ] = useState('');
+  const [sel, setSel] = useState({}); // model id -> { id: colourway, g }
+  const [size, setSize] = useState({}); // model id -> EU size
+  const [openId, setOpenId] = useState(null);
+  const [chart, setChart] = useState(false);
+  const listRef = useRef(null);
+
+  // Every colourway with something to sell, per gender, with its stock attached.
+  const models = useMemo(
+    () =>
+      DATA.models
+        .map((m) => ({
+          m,
+          items: m.cw.flatMap((cw) =>
+            cw.genders.map((gg) => ({ cw, g: gg, av: availability(stock, cw, gg) })).filter((it) => it.av.sizes.length),
+          ),
+        }))
+        .filter((x) => x.items.length),
+    [stock],
+  );
+
+  const stats = useMemo(() => {
+    const prices = models.map((x) => x.m.price);
+    return {
+      m: models.length,
+      c: new Set(models.flatMap((x) => x.items.map((it) => it.cw.id))).size,
+      lo: Math.min(...prices),
+      hi: Math.max(...prices),
+    };
+  }, [models]);
+
+  const groups = useMemo(() => {
+    const words = q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const keep = (m, it) => {
+      if (!gMatch(it.g, g)) return false;
+      if (ch === 'kv' && !it.av.kv.length) return false;
+      if (ch === 'online' && !it.av.online.length) return false;
+      if (ch === 'new' && !it.cw.isNew) return false;
+      if (!words.length) return true;
+      const hay = `${m.name} ${it.cw.colour} ${t.use[m.use]} ${t.cat[m.cat]} ${gLabel(t, it.g)}`.toLowerCase();
+      return words.every((w) => hay.includes(w));
+    };
+    return CATS.map((cat) => ({
+      cat,
+      list: models
+        .filter((x) => x.m.cat === cat)
+        .map((x) => ({ m: x.m, items: x.items.filter((it) => keep(x.m, it)) }))
+        .filter((x) => x.items.length),
+    })).filter((x) => x.list.length);
+  }, [models, g, ch, q, t]);
+
+  const rowsOf = (items) =>
+    GENDER_ROWS.map((gg) => ({ g: gg, items: items.filter((it) => it.g === gg) })).filter((r) => r.items.length);
+  const pickItem = (m, items) => {
+    const s = sel[m.id];
+    return (s && items.find((it) => it.cw.id === s.id && it.g === s.g)) || (s && items.find((it) => it.cw.id === s.id)) || items[0];
+  };
+  const sizeOf = (m, item) => (item.av.sizes.includes(size[m.id]) ? size[m.id] : null);
+  const select = (m, it) => setSel((s) => ({ ...s, [m.id]: { id: it.cw.id, g: it.g } }));
+  const chooseSize = (m, s) => setSize((x) => ({ ...x, [m.id]: s }));
+
+  // Filtering while scrolled down leaves the viewport on similar-looking cards,
+  // so bring the top of the filtered list up under the sticky filter bar.
+  const refocus = () =>
+    requestAnimationFrame(() => {
+      const list = listRef.current;
+      const bar = document.querySelector('.lu-bar');
+      if (!list || !bar) return;
+      const barBottom = bar.getBoundingClientRect().bottom;
+      const top = list.getBoundingClientRect().top;
+      if (top < barBottom) window.scrollTo({ top: top + window.scrollY - barBottom - 8, behavior: 'smooth' });
+    });
+
+  const nM = groups.reduce((a, x) => a + x.list.length, 0);
+  const nC = groups.reduce((a, x) => a + x.list.reduce((b, i) => b + new Set(i.items.map((it) => it.cw.id)).size, 0), 0);
+  const open = openId && models.find((x) => x.m.id === openId);
+  const updated = new Date(stock.asOf).toLocaleString(lang === 'th' ? 'th-TH' : 'en-GB', {
+    timeZone: 'Asia/Bangkok',
+    day: 'numeric',
+    month: 'short',
+    hour: '2-digit',
+    minute: '2-digit',
+  });
+
+  const GENDERS = [
+    ['all', t.all],
+    ['M', t.men],
+    ['W', t.women],
+  ];
+  const CHANNELS = [
+    ['all', t.fAll, null],
+    ['kv', t.fStore, ICON.kv],
+    ['online', t.fOnline, ICON.online],
+    // "New" only appears once a new-season colour is actually in stock.
+    ...(models.some((x) => x.items.some((it) => it.cw.isNew)) ? [['new', t.fNew, null]] : []),
+  ];
+
+  return (
+    <section className="section lu" id="lineup">
+      <div className="container">
+        <header className="lu-top">
+          <div>
+            <h2 className="h-section">{t.lineupTitle}</h2>
+          </div>
+          <div className="lu-stats">
+            <div className="lu-stat">
+              <b>{stats.m}</b>
+              <span>{t.stModels}</span>
+            </div>
+            <div className="lu-stat">
+              <b>{stats.c}</b>
+              <span>{t.stColours}</span>
+            </div>
+            <div className="lu-stat">
+              <b>
+                ฿{fmt(stats.lo)}–{fmt(stats.hi)}
+              </b>
+              <span>{t.stPrice}</span>
+            </div>
+          </div>
+        </header>
+
+        <div className="lu-bar" role="toolbar">
+          <div className="lu-seg">
+            {GENDERS.map(([v, label]) => (
+              <button
+                key={v}
+                aria-pressed={g === v}
+                onClick={() => {
+                  setG(v);
+                  refocus();
+                }}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+          <div className="lu-seg lu-seg--ch">
+            {CHANNELS.map(([v, label, icon]) => (
+              <button
+                key={v}
+                aria-pressed={ch === v}
+                onClick={() => {
+                  setCh(v);
+                  refocus();
+                }}
+              >
+                {icon}
+                {label}
+              </button>
+            ))}
+          </div>
+          <label className="lu-search">
+            <input type="search" value={q} placeholder={t.search} aria-label={t.search} onChange={(e) => setQ(e.target.value)} />
+          </label>
+          <span className="lu-count">{t.count(nM, nC)}</span>
+        </div>
+
+        <ul className="vf-legend" aria-label={t.availability}>
+          {CH.map((c) => (
+            <li key={c} className={`vf-ch__i vf-ch__i--${c}`}>
+              {ICON[c]}
+              <span>{t[CH_LABEL[c]]}</span>
+            </li>
+          ))}
+          <li className="vf-legend__time">
+            {t.stUpdated}: {updated}
+          </li>
+        </ul>
+
+        <div ref={listRef}>
+          {groups.length ? (
+            groups.map(({ cat, list }) => (
+              <div className="lu-cat" key={cat} id={`lineup-${cat}`}>
+                <h3 className="lu-cath">
+                  {t.cat[cat]}
+                  <small>{t.catNote[cat]}</small>
+                </h3>
+                <div className="lu-grid">
+                  {list.map(({ m, items }) => {
+                    const item = pickItem(m, items);
+                    return (
+                      <Card
+                        key={m.id}
+                        m={m}
+                        rows={rowsOf(items)}
+                        item={item}
+                        size={sizeOf(m, item)}
+                        onSelect={(it) => select(m, it)}
+                        onSize={(s) => chooseSize(m, s)}
+                        onOpen={() => {
+                          setOpenId(m.id);
+                          track('detail_open', { model: m.name });
+                        }}
+                        t={t}
+                        lang={lang}
+                      />
+                    );
+                  })}
+                </div>
+              </div>
+            ))
+          ) : (
+            <p className="lu-empty">{t.empty}</p>
+          )}
+        </div>
+
+        <p className="lu-foot">{t.foot}</p>
+      </div>
+
+      {open &&
+        (() => {
+          const item = pickItem(open.m, open.items);
+          return (
+            <Detail
+              m={open.m}
+              rows={rowsOf(open.items)}
+              item={item}
+              size={sizeOf(open.m, item)}
+              onSelect={(it) => select(open.m, it)}
+              onSize={(s) => chooseSize(open.m, s)}
+              onClose={() => setOpenId(null)}
+              onChart={() => {
+                setOpenId(null);
+                setChart(true);
+              }}
+              t={t}
+              lang={lang}
+            />
+          );
+        })()}
+
+      <Modal open={chart} onClose={() => setChart(false)} label={t.sizeGuide} wide image>
+        <img className="modal__image" src="/img/size-chart.jpg" alt={t.sizeGuide} />
+      </Modal>
+    </section>
+  );
+}

@@ -1,0 +1,630 @@
+{
+ "breezandal_black": {
+  "side": "img/side/breezandal_black.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dwa1185045/images/W43_1/BREEZANDAL_25M4301_BLACK_01.png",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/breezandal_black_1.webp",
+   "img/gallery/breezandal_black_2.webp",
+   "img/gallery/breezandal_black_3.webp",
+   "img/gallery/breezandal_black_4.webp",
+   "img/gallery/breezandal_black_5.webp"
+  ],
+  "notes": ""
+ },
+ "breezandal_brownblack": {
+  "side": null,
+  "side_source": "none (fallback from file:po_xls/xls_31.png)",
+  "side_quality": "substitute",
+  "gallery": [
+   "img/gallery/breezandal_brownblack_1.webp"
+  ],
+  "notes": "No true lateral photo of this colourway was found, so side is null. Only the small (about 150-250px) two-shoe shot embedded in the SS27 distributor PO form exists; fallback is its front shoe (3/4 view, upscaled, soft).",
+  "fallback": "img/fallback/breezandal_brownblack.png"
+ },
+ "breezandal_ivorygreen": {
+  "side": "img/side/breezandal_ivorygreen.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dw561a7ad8/images/W43_1/BREEZANDAL_25W4302_IVORY-GREEN_01.png",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/breezandal_ivorygreen_1.webp",
+   "img/gallery/breezandal_ivorygreen_2.webp",
+   "img/gallery/breezandal_ivorygreen_3.webp",
+   "img/gallery/breezandal_ivorygreen_4.webp",
+   "img/gallery/breezandal_ivorygreen_5.webp"
+  ],
+  "notes": ""
+ },
+ "breezandal_mustardblack": {
+  "side": "img/side/breezandal_mustardblack.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dw596a20a2/images/M43_1*/Breezandal_26M4302_0366.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/breezandal_mustardblack_1.webp",
+   "img/gallery/breezandal_mustardblack_2.webp",
+   "img/gallery/breezandal_mustardblack_3.webp",
+   "img/gallery/breezandal_mustardblack_4.webp",
+   "img/gallery/breezandal_mustardblack_5.webp"
+  ],
+  "notes": ""
+ },
+ "graspifier_basilivory": {
+  "side": null,
+  "side_source": "none (fallback from file:po_xls/xls_12.png)",
+  "side_quality": "substitute",
+  "gallery": [
+   "img/gallery/graspifier_basilivory_1.webp"
+  ],
+  "notes": "No true lateral photo of this colourway was found, so side is null. Only the small (about 150-250px) two-shoe shot embedded in the SS27 distributor PO form exists; fallback is its front shoe (3/4 view, upscaled, soft).",
+  "fallback": "img/fallback/graspifier_basilivory.png"
+ },
+ "graspifier_ivoryfuchsia": {
+  "side": "img/side/graspifier_ivoryfuchsia.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dw784a9d35/images/W06_1/SS26/Graspifier_26W0604_0158.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/graspifier_ivoryfuchsia_1.webp",
+   "img/gallery/graspifier_ivoryfuchsia_2.webp",
+   "img/gallery/graspifier_ivoryfuchsia_3.webp",
+   "img/gallery/graspifier_ivoryfuchsia_4.webp",
+   "img/gallery/graspifier_ivoryfuchsia_5.webp"
+  ],
+  "notes": "Page SKU is M06_1 but the files are women's style 26W0604."
+ },
+ "graspifier_totalblack": {
+  "side": "img/side/graspifier_totalblack.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dwd04e6b40/images/M06_1/total%20black/25M0603_Graspifier_Total%20Black_01.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/graspifier_totalblack_1.webp",
+   "img/gallery/graspifier_totalblack_2.webp",
+   "img/gallery/graspifier_totalblack_3.webp",
+   "img/gallery/graspifier_totalblack_4.webp"
+  ],
+  "notes": ""
+ },
+ "groundsplay_black": {
+  "side": "img/side/groundsplay_black.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dw5df4866f/images/M88/fivefingers_25M8811_Black_01.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/groundsplay_black_1.webp",
+   "img/gallery/groundsplay_black_2.webp",
+   "img/gallery/groundsplay_black_3.webp",
+   "img/gallery/groundsplay_black_4.webp"
+  ],
+  "notes": ""
+ },
+ "groundsplayls_blacklime": {
+  "side": "img/side/groundsplayls_blacklime.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dw1bde4d1f/images/M32/FW26/26M3207_%20Groundsplay_LS_Black_Lime_01.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/groundsplayls_blacklime_1.webp",
+   "img/gallery/groundsplayls_blacklime_2.webp",
+   "img/gallery/groundsplayls_blacklime_3.webp",
+   "img/gallery/groundsplayls_blacklime_4.webp",
+   "img/gallery/groundsplayls_blacklime_5.webp"
+  ],
+  "notes": ""
+ },
+ "groundsplayls_ivorydeeplake": {
+  "side": "img/side/groundsplayls_ivorydeeplake.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dw0b3e4572/images/M32/FW26/26W3202_Groundsplay_LS_Ivory-Deep%20Lake_01.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/groundsplayls_ivorydeeplake_1.webp",
+   "img/gallery/groundsplayls_ivorydeeplake_2.webp",
+   "img/gallery/groundsplayls_ivorydeeplake_3.webp",
+   "img/gallery/groundsplayls_ivorydeeplake_4.webp",
+   "img/gallery/groundsplayls_ivorydeeplake_5.webp"
+  ],
+  "notes": ""
+ },
+ "groundsplayls_ivoryorange": {
+  "side": null,
+  "side_source": "none (fallback from file:po_xls/xls_04.png)",
+  "side_quality": "substitute",
+  "gallery": [
+   "img/gallery/groundsplayls_ivoryorange_1.webp"
+  ],
+  "notes": "No true lateral photo of this colourway was found, so side is null. Only the small (about 150-250px) two-shoe shot embedded in the SS27 distributor PO form exists; fallback is its front shoe (3/4 view, upscaled, soft).",
+  "fallback": "img/fallback/groundsplayls_ivoryorange.png"
+ },
+ "groundsplayls_ivorypurple": {
+  "side": null,
+  "side_source": "none (fallback from file:po_xls/xls_05.png)",
+  "side_quality": "substitute",
+  "gallery": [
+   "img/gallery/groundsplayls_ivorypurple_1.webp"
+  ],
+  "notes": "No true lateral photo of this colourway was found, so side is null. Only the small (about 150-250px) two-shoe shot embedded in the SS27 distributor PO form exists; fallback is its front shoe (3/4 view, upscaled, soft).",
+  "fallback": "img/fallback/groundsplayls_ivorypurple.png"
+ },
+ "groundsplayls_totalblack": {
+  "side": "img/side/groundsplayls_totalblack.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dwb42fc923/images/M32_NEW/Groundsplay_Laced%20Up_26M3201_0333.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/groundsplayls_totalblack_1.webp",
+   "img/gallery/groundsplayls_totalblack_2.webp",
+   "img/gallery/groundsplayls_totalblack_3.webp",
+   "img/gallery/groundsplayls_totalblack_4.webp",
+   "img/gallery/groundsplayls_totalblack_5.webp"
+  ],
+  "notes": ""
+ },
+ "ksoevo_black": {
+  "side": "img/side/ksoevo_black.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dwc9f69274/images/M07/black/black%20new/KSO_EVO_14M0701_BLACK_01.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/ksoevo_black_1.webp",
+   "img/gallery/ksoevo_black_2.webp",
+   "img/gallery/ksoevo_black_3.webp",
+   "img/gallery/ksoevo_black_4.webp"
+  ],
+  "notes": ""
+ },
+ "ksoevo_deeplakeblack": {
+  "side": "img/side/ksoevo_deeplakeblack.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dw163369c7/images/M07/SS26/KSO_Evo_26M0706_0317.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/ksoevo_deeplakeblack_1.webp",
+   "img/gallery/ksoevo_deeplakeblack_2.webp",
+   "img/gallery/ksoevo_deeplakeblack_3.webp",
+   "img/gallery/ksoevo_deeplakeblack_4.webp",
+   "img/gallery/ksoevo_deeplakeblack_5.webp"
+  ],
+  "notes": ""
+ },
+ "ksoevo_figagreen": {
+  "side": "img/side/ksoevo_figagreen.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dwa7854c08/images/W07/Fig/25W0707_KSO%20Evo_Fig_01.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/ksoevo_figagreen_1.webp",
+   "img/gallery/ksoevo_figagreen_2.webp",
+   "img/gallery/ksoevo_figagreen_3.webp",
+   "img/gallery/ksoevo_figagreen_4.webp",
+   "img/gallery/ksoevo_figagreen_5.webp"
+  ],
+  "notes": ""
+ },
+ "scramkey_black": {
+  "side": "img/side/scramkey_black.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dwe6249d08/images/U46/SCARMKEY_25U4601_BLACK_01.png",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/scramkey_black_1.webp",
+   "img/gallery/scramkey_black_2.webp",
+   "img/gallery/scramkey_black_3.webp",
+   "img/gallery/scramkey_black_4.webp",
+   "img/gallery/scramkey_black_5.webp"
+  ],
+  "notes": ""
+ },
+ "scramkey_deeplakeblack": {
+  "side": "img/side/scramkey_deeplakeblack.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dw9988d116/images/U46/Scramkey_26U4606_0326.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/scramkey_deeplakeblack_1.webp",
+   "img/gallery/scramkey_deeplakeblack_2.webp",
+   "img/gallery/scramkey_deeplakeblack_3.webp",
+   "img/gallery/scramkey_deeplakeblack_4.webp",
+   "img/gallery/scramkey_deeplakeblack_5.webp"
+  ],
+  "notes": ""
+ },
+ "spidrwalk_brownblack": {
+  "side": "img/side/spidrwalk_brownblack.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dwd8e4aec8/images/M50_1/FW26/26W5002_Spidrwalk_Brown_Black_01.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/spidrwalk_brownblack_1.webp",
+   "img/gallery/spidrwalk_brownblack_2.webp",
+   "img/gallery/spidrwalk_brownblack_3.webp",
+   "img/gallery/spidrwalk_brownblack_4.webp",
+   "img/gallery/spidrwalk_brownblack_5.webp"
+  ],
+  "notes": ""
+ },
+ "spidrwalk_fuchsia": {
+  "side": "img/side/spidrwalk_fuchsia.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dw89c581d1/images/M50_1/New_BETAMAX_26M5004_0276.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/spidrwalk_fuchsia_1.webp",
+   "img/gallery/spidrwalk_fuchsia_2.webp",
+   "img/gallery/spidrwalk_fuchsia_3.webp",
+   "img/gallery/spidrwalk_fuchsia_4.webp",
+   "img/gallery/spidrwalk_fuchsia_5.webp"
+  ],
+  "notes": "Files are style 26M5004, listed on vibram.com under M50_Fuchsia."
+ },
+ "spidrwalk_limegreen": {
+  "side": "img/side/spidrwalk_limegreen.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dwb02b1145/images/M50_1/New_BETAMAX_26M5003_0292.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/spidrwalk_limegreen_1.webp",
+   "img/gallery/spidrwalk_limegreen_2.webp",
+   "img/gallery/spidrwalk_limegreen_3.webp",
+   "img/gallery/spidrwalk_limegreen_4.webp",
+   "img/gallery/spidrwalk_limegreen_5.webp"
+  ],
+  "notes": ""
+ },
+ "spidrwalk_totalblack": {
+  "side": "img/side/spidrwalk_totalblack.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dw0d16ef3d/images/M50_1/New_BETAMAX_26M5001_0232.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/spidrwalk_totalblack_1.webp",
+   "img/gallery/spidrwalk_totalblack_2.webp",
+   "img/gallery/spidrwalk_totalblack_3.webp",
+   "img/gallery/spidrwalk_totalblack_4.webp",
+   "img/gallery/spidrwalk_totalblack_5.webp"
+  ],
+  "notes": ""
+ },
+ "tieralite_ivoryblack": {
+  "side": null,
+  "side_source": "none (fallback from legacy:up_tieraivoryblack.webp)",
+  "side_quality": "substitute",
+  "gallery": [
+   "img/gallery/tieralite_ivoryblack_1.webp"
+  ],
+  "notes": "No true lateral photo of this colourway was found, so side is null. Only a small (240-300px) two-shoe shot from the previous lineup page exists; fallback is its front shoe (3/4 view, upscaled, soft).",
+  "fallback": "img/fallback/tieralite_ivoryblack.png"
+ },
+ "tieralite_totalblack": {
+  "side": null,
+  "side_source": "none (fallback from legacy:up_tieratotalblack.webp)",
+  "side_quality": "substitute",
+  "gallery": [
+   "img/gallery/tieralite_totalblack_1.webp"
+  ],
+  "notes": "No true lateral photo of this colourway was found, so side is null. Only a small (240-300px) two-shoe shot from the previous lineup page exists; fallback is its front shoe (3/4 view, upscaled, soft).",
+  "fallback": "img/fallback/tieralite_totalblack.png"
+ },
+ "tieralite_triplebrown": {
+  "side": null,
+  "side_source": "none (fallback from legacy:up_tieratriplebrown.webp)",
+  "side_quality": "substitute",
+  "gallery": [
+   "img/gallery/tieralite_triplebrown_1.webp"
+  ],
+  "notes": "No true lateral photo of this colourway was found, so side is null. Only a small (240-300px) two-shoe shot from the previous lineup page exists; fallback is its front shoe (3/4 view, upscaled, soft).",
+  "fallback": "img/fallback/tieralite_triplebrown.png"
+ },
+ "trailope_black": {
+  "side": "img/side/trailope_black.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dw70c33bae/images/M75/25M7501_New%20V-Trail-Wing_Final%20Name%20Tbd_Total%20Black_01.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/trailope_black_1.webp",
+   "img/gallery/trailope_black_2.webp",
+   "img/gallery/trailope_black_3.webp",
+   "img/gallery/trailope_black_4.webp",
+   "img/gallery/trailope_black_5.webp"
+  ],
+  "notes": ""
+ },
+ "trailope_deeplake": {
+  "side": "img/side/trailope_deeplake.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dwc0c6dfe1/images/M75/SS26/Trailope_26M7506_0241.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/trailope_deeplake_1.webp",
+   "img/gallery/trailope_deeplake_2.webp",
+   "img/gallery/trailope_deeplake_3.webp",
+   "img/gallery/trailope_deeplake_4.webp",
+   "img/gallery/trailope_deeplake_5.webp"
+  ],
+  "notes": "Files are style 26M7506, listed on vibram.com under M75_DeepLake."
+ },
+ "trailopewp_brownblack": {
+  "side": "img/side/trailopewp_brownblack.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dwdbbe352d/images/M57_1/26M5701_Trailope%20WP_Brow_Black_01.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/trailopewp_brownblack_1.webp",
+   "img/gallery/trailopewp_brownblack_2.webp",
+   "img/gallery/trailopewp_brownblack_3.webp",
+   "img/gallery/trailopewp_brownblack_4.webp",
+   "img/gallery/trailopewp_brownblack_5.webp"
+  ],
+  "notes": ""
+ },
+ "valpha_black": {
+  "side": "img/side/valpha_black.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dw9d4d2fe8/images/W71/W71%20black%20new/V-ALPHA_18W7101_BLACK_01.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/valpha_black_1.webp",
+   "img/gallery/valpha_black_2.webp",
+   "img/gallery/valpha_black_3.webp",
+   "img/gallery/valpha_black_4.webp",
+   "img/gallery/valpha_black_5.webp"
+  ],
+  "notes": ""
+ },
+ "valpha_deeplake": {
+  "side": "img/side/valpha_deeplake.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dw145ef41b/images/M71/Deep%20Lake/25M7106_V-Alpha_Green_01.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/valpha_deeplake_1.webp",
+   "img/gallery/valpha_deeplake_2.webp",
+   "img/gallery/valpha_deeplake_3.webp",
+   "img/gallery/valpha_deeplake_4.webp",
+   "img/gallery/valpha_deeplake_5.webp"
+  ],
+  "notes": ""
+ },
+ "valpha_limegreenblack": {
+  "side": "img/side/valpha_limegreenblack.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dw5e06b627/images/W71/SS25/V-ALPHA_25W7104_LIMEGREEN-BLACK_01.png",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/valpha_limegreenblack_1.webp",
+   "img/gallery/valpha_limegreenblack_2.webp",
+   "img/gallery/valpha_limegreenblack_3.webp",
+   "img/gallery/valpha_limegreenblack_4.webp",
+   "img/gallery/valpha_limegreenblack_5.webp"
+  ],
+  "notes": ""
+ },
+ "vrun_blacklimeblack": {
+  "side": "img/side/vrun_blacklimeblack.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dw058277f8/images/M31-2/fw26/26M7004_V-RUN_Black_Lime_Black_01.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/vrun_blacklimeblack_1.webp",
+   "img/gallery/vrun_blacklimeblack_2.webp",
+   "img/gallery/vrun_blacklimeblack_3.webp",
+   "img/gallery/vrun_blacklimeblack_4.webp",
+   "img/gallery/vrun_blacklimeblack_5.webp"
+  ],
+  "notes": ""
+ },
+ "vrun_blackblue": {
+  "side": "img/side/vrun_blackblue.png",
+  "side_source": "poster:(625, 1762, 1055, 1935)",
+  "side_quality": "poster",
+  "gallery": [
+   "img/gallery/vrun_blackblue_1.webp"
+  ],
+  "notes": "Cut from the SEP 2026 category poster."
+ },
+ "vrun_blackfig": {
+  "side": "img/side/vrun_blackfig.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dwc1d0b1dc/images/M31-2/FW25/25W7005_V-RUN_Black_Fig_01.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/vrun_blackfig_1.webp",
+   "img/gallery/vrun_blackfig_2.webp",
+   "img/gallery/vrun_blackfig_3.webp",
+   "img/gallery/vrun_blackfig_4.webp",
+   "img/gallery/vrun_blackfig_5.webp"
+  ],
+  "notes": ""
+ },
+ "vrun_brownivoryblack": {
+  "side": "img/side/vrun_brownivoryblack.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dwb76b2c12/images/M31-2/fw26/26W7003_V-RUN_Brown-Ivory_Black_01.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/vrun_brownivoryblack_1.webp",
+   "img/gallery/vrun_brownivoryblack_2.webp",
+   "img/gallery/vrun_brownivoryblack_3.webp",
+   "img/gallery/vrun_brownivoryblack_4.webp",
+   "img/gallery/vrun_brownivoryblack_5.webp"
+  ],
+  "notes": ""
+ },
+ "vrun_dustypink": {
+  "side": "img/side/vrun_dustypink.png",
+  "side_source": "file:drive/vrun_dustypink_5.png",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/vrun_dustypink_1.webp",
+   "img/gallery/vrun_dustypink_2.webp",
+   "img/gallery/vrun_dustypink_3.webp",
+   "img/gallery/vrun_dustypink_4.webp",
+   "img/gallery/vrun_dustypink_5.webp"
+  ],
+  "notes": "Pack shots supplied by Barefoot Inc (Drive folder 'V-RUN 25W7003 DUSTY PINK', 600px)."
+ },
+ "vrun_figivoryagreen": {
+  "side": "img/side/vrun_figivoryagreen.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dwa398c5db/images/M31-2/FW25/25M7007_V-RUN_Black_Fig_01.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/vrun_figivoryagreen_1.webp",
+   "img/gallery/vrun_figivoryagreen_2.webp",
+   "img/gallery/vrun_figivoryagreen_3.webp",
+   "img/gallery/vrun_figivoryagreen_4.webp",
+   "img/gallery/vrun_figivoryagreen_5.webp"
+  ],
+  "notes": "vibram.com file names say Black_Fig; the photo itself shows Fig/Ivory/A.Green."
+ },
+ "vrun_totalblack": {
+  "side": "img/side/vrun_totalblack.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dwe1bfebc4/images/M31-2/SS26/V-RUN_26M7001_0303.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/vrun_totalblack_1.webp",
+   "img/gallery/vrun_totalblack_2.webp",
+   "img/gallery/vrun_totalblack_3.webp",
+   "img/gallery/vrun_totalblack_4.webp",
+   "img/gallery/vrun_totalblack_5.webp"
+  ],
+  "notes": ""
+ },
+ "vrun_totalivory": {
+  "side": "img/side/vrun_totalivory.png",
+  "side_source": "https://www.vibram.com/dw/image/v2/AAWR_PRD/on/demandware.static/-/Sites-vbi-apparel-footwear/default/dw3fb98a5a/images/M31-2/SS26/V-RUN_26M7002_0285.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/vrun_totalivory_1.webp",
+   "img/gallery/vrun_totalivory_2.webp",
+   "img/gallery/vrun_totalivory_3.webp",
+   "img/gallery/vrun_totalivory_4.webp",
+   "img/gallery/vrun_totalivory_5.webp"
+  ],
+  "notes": ""
+ },
+ "vsoul_babyblue": {
+  "side": "img/side/vsoul_babyblue.png",
+  "side_source": "zip:FW26 (1).zip::FW26/V-Soul/26W7205_V-Soul_Baby Blue/26W7205_V-Soul_Baby Blue_01.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/vsoul_babyblue_1.webp",
+   "img/gallery/vsoul_babyblue_2.webp",
+   "img/gallery/vsoul_babyblue_3.webp",
+   "img/gallery/vsoul_babyblue_4.webp",
+   "img/gallery/vsoul_babyblue_5.webp"
+  ],
+  "notes": ""
+ },
+ "vsoul_black": {
+  "side": "img/side/vsoul_black.png",
+  "side_source": "zip:产品白底图.zip::产品白底图/V-Soul black/LOW Resolution/V-SOUL black lat.png",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/vsoul_black_1.webp",
+   "img/gallery/vsoul_black_2.webp",
+   "img/gallery/vsoul_black_3.webp",
+   "img/gallery/vsoul_black_4.webp",
+   "img/gallery/vsoul_black_5.webp"
+  ],
+  "notes": ""
+ },
+ "vsoul_fuchsia": {
+  "side": "img/side/vsoul_fuchsia.png",
+  "side_source": "poster:(1062, 4615, 1475, 4772)",
+  "side_quality": "poster",
+  "gallery": [
+   "img/gallery/vsoul_fuchsia_1.webp"
+  ],
+  "notes": "Cut from the SEP 2026 category poster."
+ },
+ "vsoul_ivorybasil": {
+  "side": null,
+  "side_source": "none (fallback from file:po_xls/xls_09.png)",
+  "side_quality": "substitute",
+  "gallery": [
+   "img/gallery/vsoul_ivorybasil_1.webp"
+  ],
+  "notes": "No true lateral photo of this colourway was found, so side is null. Only the small (about 150-250px) two-shoe shot embedded in the SS27 distributor PO form exists; fallback is its front shoe (3/4 view, upscaled, soft).",
+  "fallback": "img/fallback/vsoul_ivorybasil.png"
+ },
+ "vsoul_limegreen": {
+  "side": "img/side/vsoul_limegreen.png",
+  "side_source": "poster:(615, 4610, 1035, 4772)",
+  "side_quality": "poster",
+  "gallery": [
+   "img/gallery/vsoul_limegreen_1.webp"
+  ],
+  "notes": "Cut from the SEP 2026 category poster."
+ },
+ "vsoul_nude": {
+  "side": "img/side/vsoul_nude.png",
+  "side_source": "file:drive/vsoul_nude_LATERAL.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/vsoul_nude_1.webp",
+   "img/gallery/vsoul_nude_2.webp",
+   "img/gallery/vsoul_nude_3.webp",
+   "img/gallery/vsoul_nude_4.webp"
+  ],
+  "notes": "Pack shots supplied by Barefoot Inc (Drive folder 'V-Soul_W_Nude', style 18W7203)."
+ },
+ "vsoul_purple": {
+  "side": "img/side/vsoul_purple.png",
+  "side_source": "zip:FW26 (1).zip::FW26/V-Soul/26W7206_V-Soul_Purple/26W7206_V-Soul_Purple_01.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/vsoul_purple_1.webp",
+   "img/gallery/vsoul_purple_2.webp",
+   "img/gallery/vsoul_purple_3.webp",
+   "img/gallery/vsoul_purple_4.webp",
+   "img/gallery/vsoul_purple_5.webp"
+  ],
+  "notes": ""
+ },
+ "vsoul_silver": {
+  "side": "img/side/vsoul_silver.png",
+  "side_source": "zip:产品白底图.zip::产品白底图/V-Soul silver/LOW Resolution/V-SOUL silver lat.png",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/vsoul_silver_1.webp",
+   "img/gallery/vsoul_silver_2.webp",
+   "img/gallery/vsoul_silver_3.webp",
+   "img/gallery/vsoul_silver_4.webp"
+  ],
+  "notes": ""
+ },
+ "vtrain20_blackblack": {
+  "side": "img/side/vtrain20_blackblack.png",
+  "side_source": "file:drive/vtrain_c.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/vtrain20_blackblack_1.webp",
+   "img/gallery/vtrain20_blackblack_2.webp",
+   "img/gallery/vtrain20_blackblack_3.webp",
+   "img/gallery/vtrain20_blackblack_4.webp"
+  ],
+  "notes": "Pack shots supplied by Barefoot Inc (Drive folder 'V-TRAIN 2.0_20M7701_Black_Black')."
+ },
+ "vtrek_blackblack": {
+  "side": "img/side/vtrek_blackblack.png",
+  "side_source": "https://makeshop-multi-images.akamaized.net/Barefootinc/shopimages/12/00/1_000000000012.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/vtrek_blackblack_1.webp",
+   "img/gallery/vtrek_blackblack_2.webp",
+   "img/gallery/vtrek_blackblack_3.webp",
+   "img/gallery/vtrek_blackblack_4.webp",
+   "img/gallery/vtrek_blackblack_5.webp"
+  ],
+  "notes": "Lateral pack shot taken from barefootinc.jp (500px, slightly upscaled)."
+ },
+ "vtrek_militarydarkgray": {
+  "side": "img/side/vtrek_militarydarkgray.png",
+  "side_source": "https://makeshop-multi-images.akamaized.net/Barefootinc/shopimages/14/00/2_000000000014.jpg",
+  "side_quality": "official",
+  "gallery": [
+   "img/gallery/vtrek_militarydarkgray_1.webp",
+   "img/gallery/vtrek_militarydarkgray_2.webp",
+   "img/gallery/vtrek_militarydarkgray_3.webp",
+   "img/gallery/vtrek_militarydarkgray_4.webp",
+   "img/gallery/vtrek_militarydarkgray_5.webp"
+  ],
+  "notes": "Lateral pack shot taken from barefootinc.jp item 18M7402 (500px, slightly upscaled)."
+ },
+ "vibx_charcoalblack": {
+  "side": null,
+  "side_source": "none (fallback from legacy:up_vibxcharcoalblack.webp)",
+  "side_quality": "substitute",
+  "gallery": [
+   "img/gallery/vibx_charcoalblack_1.webp"
+  ],
+  "notes": "No true lateral photo of this colourway was found, so side is null. Only a small (240-300px) two-shoe shot from the previous lineup page exists; fallback is its front shoe (3/4 view, upscaled, soft).",
+  "fallback": "img/fallback/vibx_charcoalblack.png"
+ },
+ "vibx_ivoryhoney": {
+  "side": null,
+  "side_source": "none (fallback from file:po_xls/xls_18.png)",
+  "side_quality": "substitute",
+  "gallery": [
+   "img/gallery/vibx_ivoryhoney_1.webp"
+  ],
+  "notes": "No true lateral photo of this colourway was found, so side is null. Only the small (about 150-250px) two-shoe shot embedded in the SS27 distributor PO form exists; fallback is its front shoe (3/4 view, upscaled, soft). Matches the legacy 'SS Ivory/Honey' picture.",
+  "fallback": "img/fallback/vibx_ivoryhoney.png"
+ }
+}

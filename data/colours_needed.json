@@ -1,0 +1,442 @@
+[
+ {
+  "id": "breezandal_black",
+  "model": "Breezandal",
+  "colour": "Black",
+  "genders": "MW",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "breezandal_brownblack",
+  "model": "Breezandal",
+  "colour": "Brown/Black",
+  "genders": "M",
+  "style_no": [
+   "27M4307"
+  ],
+  "new": true
+ },
+ {
+  "id": "breezandal_ivorygreen",
+  "model": "Breezandal",
+  "colour": "Ivory/Green",
+  "genders": "MW",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "breezandal_mustardblack",
+  "model": "Breezandal",
+  "colour": "Mustard/Black",
+  "genders": "M",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "graspifier_basilivory",
+  "model": "Graspifier",
+  "colour": "Basil/Ivory",
+  "genders": "M",
+  "style_no": [
+   "27M0603"
+  ],
+  "new": true
+ },
+ {
+  "id": "graspifier_ivoryfuchsia",
+  "model": "Graspifier",
+  "colour": "Ivory/Fuchsia",
+  "genders": "W",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "graspifier_totalblack",
+  "model": "Graspifier",
+  "colour": "Total Black",
+  "genders": "MW",
+  "style_no": [
+   "25W0603"
+  ],
+  "new": true
+ },
+ {
+  "id": "groundsplay_black",
+  "model": "Groundsplay",
+  "colour": "Black",
+  "genders": "M",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "groundsplayls_blacklime",
+  "model": "Groundsplay LS",
+  "colour": "Black/Lime",
+  "genders": "M",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "groundsplayls_ivorydeeplake",
+  "model": "Groundsplay LS",
+  "colour": "Ivory/Deep Lake",
+  "genders": "MW",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "groundsplayls_ivoryorange",
+  "model": "Groundsplay LS",
+  "colour": "Ivory/Orange",
+  "genders": "M",
+  "style_no": [
+   "27M3204"
+  ],
+  "new": true
+ },
+ {
+  "id": "groundsplayls_ivorypurple",
+  "model": "Groundsplay LS",
+  "colour": "Ivory/Purple",
+  "genders": "W",
+  "style_no": [
+   "27W3205"
+  ],
+  "new": true
+ },
+ {
+  "id": "groundsplayls_totalblack",
+  "model": "Groundsplay LS",
+  "colour": "Total Black",
+  "genders": "MW",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "ksoevo_black",
+  "model": "KSO EVO",
+  "colour": "Black",
+  "genders": "MW",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "ksoevo_deeplakeblack",
+  "model": "KSO EVO",
+  "colour": "Deep Lake/Black",
+  "genders": "MW",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "ksoevo_figagreen",
+  "model": "KSO EVO",
+  "colour": "Fig/A Green",
+  "genders": "MW",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "scramkey_black",
+  "model": "Scramkey",
+  "colour": "Black",
+  "genders": "U",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "scramkey_deeplakeblack",
+  "model": "Scramkey",
+  "colour": "Deep Lake/Black",
+  "genders": "U",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "spidrwalk_brownblack",
+  "model": "Spidrwalk",
+  "colour": "Brown/Black",
+  "genders": "M",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "spidrwalk_fuchsia",
+  "model": "Spidrwalk",
+  "colour": "Fuchsia",
+  "genders": "W",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "spidrwalk_limegreen",
+  "model": "Spidrwalk",
+  "colour": "Lime Green",
+  "genders": "M",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "spidrwalk_totalblack",
+  "model": "Spidrwalk",
+  "colour": "Total Black",
+  "genders": "MW",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "tieralite_ivoryblack",
+  "model": "TieraLite",
+  "colour": "Ivory/Black",
+  "genders": "MW",
+  "style_no": [
+   "27M9402",
+   "27W9402"
+  ],
+  "new": true
+ },
+ {
+  "id": "tieralite_totalblack",
+  "model": "TieraLite",
+  "colour": "Total Black",
+  "genders": "MW",
+  "style_no": [
+   "27M9401",
+   "27W9401"
+  ],
+  "new": true
+ },
+ {
+  "id": "tieralite_triplebrown",
+  "model": "TieraLite",
+  "colour": "Triple Brown",
+  "genders": "W",
+  "style_no": [
+   "27W9407"
+  ],
+  "new": true
+ },
+ {
+  "id": "trailope_black",
+  "model": "Trailope",
+  "colour": "Black",
+  "genders": "M",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "trailope_deeplake",
+  "model": "Trailope",
+  "colour": "Deep Lake",
+  "genders": "M",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "trailopewp_brownblack",
+  "model": "Trailope WP",
+  "colour": "Brown/Black",
+  "genders": "M",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "valpha_black",
+  "model": "V-Alpha",
+  "colour": "Black",
+  "genders": "M",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "valpha_deeplake",
+  "model": "V-Alpha",
+  "colour": "Deep Lake",
+  "genders": "MW",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "valpha_limegreenblack",
+  "model": "V-Alpha",
+  "colour": "Lime Green/Black",
+  "genders": "M",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "vrun_blacklimeblack",
+  "model": "V-Run",
+  "colour": "Black Lime/Black",
+  "genders": "M",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "vrun_blackblue",
+  "model": "V-Run",
+  "colour": "Black/Blue",
+  "genders": "M",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "vrun_blackfig",
+  "model": "V-Run",
+  "colour": "Black/Fig",
+  "genders": "W",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "vrun_brownivoryblack",
+  "model": "V-Run",
+  "colour": "Brown Ivory/Black",
+  "genders": "M",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "vrun_dustypink",
+  "model": "V-Run",
+  "colour": "Dusty Pink",
+  "genders": "W",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "vrun_figivoryagreen",
+  "model": "V-Run",
+  "colour": "Fig/Ivory/A.Green",
+  "genders": "M",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "vrun_totalblack",
+  "model": "V-Run",
+  "colour": "Total Black",
+  "genders": "M",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "vrun_totalivory",
+  "model": "V-Run",
+  "colour": "Total Ivory",
+  "genders": "MW",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "vsoul_babyblue",
+  "model": "V-Soul",
+  "colour": "Baby Blue",
+  "genders": "W",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "vsoul_black",
+  "model": "V-Soul",
+  "colour": "Black",
+  "genders": "W",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "vsoul_fuchsia",
+  "model": "V-Soul",
+  "colour": "Fuchsia",
+  "genders": "W",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "vsoul_ivorybasil",
+  "model": "V-Soul",
+  "colour": "Ivory/Basil",
+  "genders": "W",
+  "style_no": [
+   "27W7202"
+  ],
+  "new": true
+ },
+ {
+  "id": "vsoul_limegreen",
+  "model": "V-Soul",
+  "colour": "Lime Green",
+  "genders": "W",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "vsoul_nude",
+  "model": "V-Soul",
+  "colour": "Nude",
+  "genders": "W",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "vsoul_purple",
+  "model": "V-Soul",
+  "colour": "Purple",
+  "genders": "W",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "vsoul_silver",
+  "model": "V-Soul",
+  "colour": "Silver",
+  "genders": "W",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "vtrain20_blackblack",
+  "model": "V-Train 2.0",
+  "colour": "Black/Black",
+  "genders": "MW",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "vtrek_blackblack",
+  "model": "V-Trek",
+  "colour": "Black/Black",
+  "genders": "M",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "vtrek_militarydarkgray",
+  "model": "V-Trek",
+  "colour": "Military/Dark Gray",
+  "genders": "M",
+  "style_no": [],
+  "new": false
+ },
+ {
+  "id": "vibx_charcoalblack",
+  "model": "Vi-B X",
+  "colour": "Charcoal/Black",
+  "genders": "W",
+  "style_no": [
+   "27W8701"
+  ],
+  "new": true
+ },
+ {
+  "id": "vibx_ivoryhoney",
+  "model": "Vi-B X",
+  "colour": "Ivory/Honey",
+  "genders": "W",
+  "style_no": [
+   "27W8702"
+  ],
+  "new": true
+ }
+]
