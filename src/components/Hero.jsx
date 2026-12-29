@@ -1,24 +1,19 @@
+import { useState } from 'react';
+import SETS from '../data/hero.json';
 import { useLang } from '../lib/i18n';
 import { scrollToId } from '../lib/nav';
 
-// Two photos side by side, like the VIVOBAREFOOT page. Each entry is
-// [left, right] with the focal point of each photo (CSS object-position).
-// ?hero=b / c / d previews the other pairs.
-const SETS = {
-  a: [['a-l', '50% 80%'], ['a-r', '50% 78%']], // V-Run | Trailope
-  b: [['b-l', '50% 75%'], ['b-r', '50% 80%']], // V-Soul | Groundsplay LS
-  c: [['c-l', '50% 45%'], ['c-r', '50% 60%']], // Spidrwalk | Scramkey
-  d: [['d-l', '12% 85%'], ['d-r', '50% 45%']], // Graspifier | KSO EVO
-};
-
-function pick() {
-  const k = new URLSearchParams(window.location.search).get('hero');
-  return SETS[k] || SETS.a;
-}
+// Two photos side by side, like the VIVOBAREFOOT page. The pairs come from
+// tools/build_hero.py: [file, focal point (CSS object-position), model shown].
+// Opening the page with ?hero=<letter> shows that pair plus a row of letters
+// to flip through all of them; visitors without the parameter get DEFAULT.
+const DEFAULT = 'a';
 
 export default function Hero() {
   const { t } = useLang();
-  const set = pick();
+  const asked = new URLSearchParams(window.location.search).get('hero');
+  const [key, setKey] = useState(SETS[asked] ? asked : DEFAULT);
+  const set = SETS[key];
   return (
     <section className="hero vf-hero" id="top">
       <div className="vf-hero__split" aria-hidden="true">
@@ -44,6 +39,20 @@ export default function Hero() {
           </a>
         </div>
       </div>
+      {asked !== null && (
+        <div className="vf-heropick">
+          <div className="vf-heropick__row">
+            {Object.keys(SETS).map((k) => (
+              <button key={k} type="button" aria-pressed={k === key} onClick={() => setKey(k)}>
+                {k.toUpperCase()}
+              </button>
+            ))}
+          </div>
+          <p>
+            {key.toUpperCase()}: {set[0][2]} | {set[1][2]}
+          </p>
+        </div>
+      )}
     </section>
   );
 }
