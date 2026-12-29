@@ -47,7 +47,8 @@ const UA = typeof navigator === 'undefined' ? '' : navigator.userAgent;
 export const ON_PHONE = /Android|iPhone|iPad|iPod/i.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1);
 
 export function lineUrl(text) {
-  if (!ON_PHONE) return CONTACT.lineUrl;
+  // Straight to the account's own page (QR code and Chat button), not through line.me's redirect
+  if (!ON_PHONE) return `https://page.line.me/${CONTACT.line.replace('@', '')}?openQrModal=true`;
   return `https://line.me/R/oaMessage/${encodeURIComponent(CONTACT.line)}/?${encodeURIComponent(text)}`;
 }
 
