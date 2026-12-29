@@ -19,7 +19,7 @@ export default function Hero() {
     <section className="hero vf-hero" id="top">
       <div className="vf-hero__split" aria-hidden="true">
         {set.map(([name, pos, , mobile], i) => (
-          <div key={name} className="vf-hero__half" style={{ '--pos': pos, '--mpos': mobile?.pos || pos, '--mzoom': mobile?.zoom || 1, '--morigin': mobile?.origin || mobile?.pos || pos, '--mshift': mobile?.shift || '0px', '--mbg': mobile?.bg || 'none', '--mfade': mobile?.fade || '0px' }}>
+          <div key={name} className="vf-hero__half" style={{ '--pos': pos, '--mpos': mobile?.pos || pos, '--mzoom': mobile?.zoom || 1, '--morigin': mobile?.origin || mobile?.pos || pos, '--mshift': mobile?.shift || '0px', '--mbg': mobile?.bg || 'none', '--mfade': mobile?.fade || '0px', '--mh': mobile?.h || '100%', '--mfadeb': mobile?.fadeb || '0px' }}>
             <img src={`/img/hero/${name}.jpg`} alt="" fetchPriority={i ? 'auto' : 'high'} />
           </div>
         ))}

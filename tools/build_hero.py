@@ -74,11 +74,12 @@ G_RIGHT = [
 
 CHOSEN = 8  # the right-hand candidate the owner picked
 # Phone widths: where to look in each half of the chosen pair, and how far to zoom in
-# Phone: each half is a tall narrow strip. Left shows the rear (left-foot) shoe; right moves the
+# Phone: each half is a tall narrow strip. Left is drawn at 80% height from the top so the front shoe sits above the buttons, with
+# the ground colour filling the strip below it; right moves the
 # airborne (right-foot) shoe down out from behind the text: zoom from the top, shift down, and fade
 # the top edge into a sky-coloured background.
 MAIN_MOBILE = [
-    {"pos": "30% 50%", "zoom": 1, "origin": "50% 0%"},
+    {"pos": "50% 50%", "zoom": 1, "origin": "50% 0%", "h": "80%", "fadeb": "30px", "bg": "linear-gradient(180deg, #828f9a 0%, #7f93a1 100%)"},
     {"pos": "83% 50%", "zoom": 1.1, "origin": "50% 0%", "shift": "86px", "bg": "linear-gradient(180deg, #2897c3 0%, #40a4ce 100%)", "fade": "150px"},
 ]
 

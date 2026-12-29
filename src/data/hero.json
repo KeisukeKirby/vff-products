@@ -329,9 +329,12 @@
    "50% 75%",
    "V-Run Total Black",
    {
-    "pos": "30% 50%",
+    "pos": "50% 50%",
     "zoom": 1,
-    "origin": "50% 0%"
+    "origin": "50% 0%",
+    "h": "80%",
+    "fadeb": "30px",
+    "bg": "linear-gradient(180deg, #828f9a 0%, #7f93a1 100%)"
    }
   ],
   [

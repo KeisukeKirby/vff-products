@@ -233,7 +233,7 @@ html:lang(ja) body { line-height: 1.6; }
 .vf-hero__half img { width: 100%; height: 100%; object-fit: cover; object-position: var(--pos); display: block; }
 @media (max-width: 700px) {
   .vf-hero__half { background: var(--mbg); }
-  .vf-hero__half img { object-position: var(--mpos); transform: translateY(var(--mshift)) scale(var(--mzoom)); transform-origin: var(--morigin); -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 var(--mfade)); mask-image: linear-gradient(180deg, transparent 0, #000 var(--mfade)); }
+  .vf-hero__half img { height: var(--mh); object-position: var(--mpos); transform: translateY(var(--mshift)) scale(var(--mzoom)); transform-origin: var(--morigin); -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 var(--mfade), #000 calc(100% - var(--mfadeb)), transparent 100%); mask-image: linear-gradient(180deg, transparent 0, #000 var(--mfade), #000 calc(100% - var(--mfadeb)), transparent 100%); }
 }
 .vf-hero .hero__scrim { background: linear-gradient(180deg, rgba(0, 0, 0, .42) 0%, rgba(0, 0, 0, .3) 45%, rgba(0, 0, 0, .55) 100%); }
 
