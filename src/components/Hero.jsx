@@ -7,7 +7,7 @@ import { scrollToId } from '../lib/nav';
 // tools/build_hero.py: [file, focal point (CSS object-position), model shown].
 // Opening the page with ?hero=<letter> shows that pair plus a row of letters
 // to flip through them (g1, g2, … keep the left photo of g and vary the right); visitors without the parameter get DEFAULT.
-const DEFAULT = 'a';
+const DEFAULT = 'g8';
 
 export default function Hero() {
   const { t } = useLang();
