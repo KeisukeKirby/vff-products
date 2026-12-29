@@ -268,3 +268,12 @@ html:lang(ja) body { line-height: 1.6; }
 
 /* computer only: "message copied" note after a LINE button is pressed */
 .vf-toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 90; max-width: min(520px, calc(100vw - 32px)); padding: 12px 16px; border-radius: 10px; background: #111; color: #fff; font-size: 14px; line-height: 1.5; box-shadow: 0 8px 28px rgba(0, 0, 0, .3); }
+
+/* order sheet: reminder that the message still has to be sent inside LINE */
+.vf-sendhint { margin: 8px 0 0; font-size: 12.5px; line-height: 1.5; text-align: center; color: var(--lu-muted, #666); }
+.vf-sentask { margin: 14px 0 0; padding: 12px 14px; border: 2px solid #06c755; border-radius: 10px; background: #f1fbf5; font-size: 14px; line-height: 1.5; }
+.vf-sentask b { display: block; margin-bottom: 8px; }
+.vf-sentask > div { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.vf-sentask button, .vf-sentask a { display: flex; align-items: center; justify-content: center; min-height: 40px; padding: 0 8px; border-radius: 8px; border: 1.5px solid #111; background: #fff; color: #111; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
+.vf-sentask a { background: #06c755; border-color: #06c755; color: #fff; }
+.vf-sentask--ok { font-weight: 600; }

@@ -16,6 +16,20 @@ export function OrderSheet() {
   const [receive, setReceive] = useState('undecided');
   const [copied, setCopied] = useState(false);
   const close = () => setOpen(false);
+  // LINE only fills in the message; the customer still has to tap send there.
+  // When they come back to this page after opening LINE, ask whether it went out.
+  const [sent, setSent] = useState('idle'); // idle | ask | thanks
+  const wentToLine = useRef(false);
+  useEffect(() => {
+    const back = () => {
+      if (document.visibilityState === 'visible' && wentToLine.current) {
+        wentToLine.current = false;
+        setSent('ask');
+      }
+    };
+    document.addEventListener('visibilitychange', back);
+    return () => document.removeEventListener('visibilitychange', back);
+  }, []);
 
   useEffect(() => {
     if (open) track('order_sheet_open', { pairs: items.length });
@@ -26,6 +40,11 @@ export function OrderSheet() {
   // Pickup only makes sense when every pair is (or will be) at the store.
   const total = items.reduce((a, it) => a + it.price, 0);
   const text = orderMessage(items, { receive, lang });
+  const toLine = (again) => {
+    wentToLine.current = true;
+    lineCopy(text, lang);
+    track(again ? 'line_send_again' : 'line_send', { pairs: items.length, total, receive });
+  };
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(text);
@@ -94,19 +113,42 @@ export function OrderSheet() {
           <b>฿{fmt(total)}</b>
         </div>
 
+        {sent === 'ask' && (
+          <div className="vf-sentask" role="status">
+            <b>{t.oSentAsk}</b>
+            <div>
+              <button
+                type="button"
+                onClick={() => {
+                  setSent('thanks');
+                  track('line_sent_yes', { pairs: items.length });
+                }}
+              >
+                {t.oSentYes}
+              </button>
+              <a href={lineUrl(text)} target="_blank" rel="noopener noreferrer" onClick={() => toLine(true)}>
+                {t.oSentAgain}
+              </a>
+            </div>
+          </div>
+        )}
+        {sent === 'thanks' && (
+          <p className="vf-sentask vf-sentask--ok" role="status">
+            ✓ {t.oSentThanks}
+          </p>
+        )}
+
         <a
           className="iq-send vf-send"
           href={lineUrl(text)}
           target="_blank"
           rel="noopener noreferrer"
-          onClick={() => {
-            lineCopy(text, lang);
-            track('line_send', { pairs: items.length, total, receive });
-          }}
+          onClick={() => toLine(false)}
         >
           <LineGlyph />
           {t.oSend}
         </a>
+        <p className="vf-sendhint">{t.oSendHint}</p>
 
         <ol className="vf-next" aria-label={t.oNext}>
           {t.oSteps.map((s) => (
