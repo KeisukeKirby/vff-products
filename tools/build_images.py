@@ -186,13 +186,12 @@ WORN = {
     "breezandal_ivorygreen": [(_W, 21), (_W, 19), (_W, 24)],
     "valpha_black": [(_W, 14)],
     "groundsplayls_ivorydeeplake": [(_G, 81)],
-    "vtrain20_blackblack": [(_W, 4)],
     "vsoul_babyblue": [(_W, 50), (_W, 51)],
     "vsoul_black": [(_W, 15), (_W, 12), (_G, 100)],
     "vsoul_limegreen": [(_S, 19), (_S, 18), (_S, 17)],
     "vsoul_silver": [(_D, 179), (_D, 178), (_W, 11)],
     # Drive "VFF_2024/PIC/KSOEVO" shoot (men's all-black pair)
-    "ksoevo_black": [(_D, 164), (_D, 162), (_D, 159)],
+    "ksoevo_black": [(_D, 164), (_D, 162), (_W, 4)],  # W4 confirmed as KSO EVO Black by Keisuke 2026-12-29
     "graspifier_ivoryfuchsia": [(_S, 2), (_S, 3), (_S, 0)],
 }
 
