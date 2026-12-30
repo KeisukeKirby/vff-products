@@ -434,10 +434,18 @@ function Detail({ m, rows, item, size, onSelect, onSize, onClose, onChart, t, la
           </div>
 
           <div className={`vf-buy${nudge ? ' is-nudge' : ''}`}>
-            <p className="lu-sec">
-              {t.sizesByChannel}
-              {nudge && !size && <b> — {t.pickSize}</b>}
-            </p>
+            <div className="vf-buy__head">
+              <p className="lu-sec">
+                {t.sizesByChannel}
+                {nudge && !size && <b> — {t.pickSize}</b>}
+              </p>
+              <button type="button" className="vf-guide" onClick={onChart}>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M3 8h18v8H3zM7 8v3M11 8v4M15 8v3M19 8v4" />
+                </svg>
+                {t.sizeGuide}
+              </button>
+            </div>
             <SizeTable
               av={item.av}
               size={size}
@@ -448,11 +456,6 @@ function Detail({ m, rows, item, size, onSelect, onSize, onClose, onChart, t, la
               }}
             />
             <OrderButton m={m} item={item} size={size} t={t} wide onMissing={() => setNudge(true)} afterAdd={close} />
-            <div className="vf-help">
-              <button type="button" onClick={onChart}>
-                {t.sizeGuide}
-              </button>
-            </div>
           </div>
 
           {copy.tagline && (
