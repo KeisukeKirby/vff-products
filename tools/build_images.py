@@ -170,16 +170,17 @@ _L = lambda i: "aw:Product Lineup/New Outdoor and Running lifestyle Assets/" + {
 _G = lambda i: "aw:" + {int(r[0]): r[2] for r in _rows("hero_more.txt")}[i]
 _S = lambda i: "zip:OneDrive_2026-06-16 (1).zip::" + {int(r[0]): r[1] for r in _rows("hero_scene.txt")}[i]
 _V = lambda i: f"file:drive4/v{i}.jpg"  # VIBRAM > Marketing tree (not link-shared); numbers index sources/vibram_mkt.tsv
+_X = lambda n: f"file:drive5/{n}.jpg"  # VIBRAM > Marketing originals fetched at full size (s<number> = row in sources/vibram_mkt.tsv)
 _D = lambda i: f"file:drive3/d{i}.jpg"  # shared Drive, VFF_2024 shoot; numbers index sources/drive_sel.tsv
 WORN = {
     "vrun_blacklimeblack": [(_W, 26), (_W, 36)],
     "vrun_blackblue": [(_W, 44)],
-    "vrun_figivoryagreen": [(_S, 55), (_S, 58), (_S, 60)],
+    "vrun_figivoryagreen": [(_S, 55), (_S, 58), (_S, 60), (_X, "s216")],
     "vrun_totalblack": [(_S, 43), (_S, 32)],
     "vrun_totalivory": [(_S, 23), (_S, 24), (_S, 25)],
-    "trailope_deeplake": [(_W, 35), (_W, 34)],
+    "trailope_deeplake": [(_X, "s333"), (_W, 35), (_W, 34)],
     "trailopewp_brownblack": [(_L, 51), (_L, 50), (_L, 57)],
-    "scramkey_black": [(_V, 297), (_W, 17), (_W, 16)],
+    "scramkey_black": [(_V, 297), (_X, "s300"), (_W, 17), (_W, 16)],
     "vtrek_blackblack": [(_W, 13)],
     "spidrwalk_brownblack": [(_L, 30), (_L, 38)],
     "spidrwalk_totalblack": [(_G, 94)],
