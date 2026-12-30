@@ -226,11 +226,14 @@ function OrderButton({ m, item, size, onMissing, afterAdd, wide = false, t }) {
   );
 }
 
+// The LINE mark: a speech bubble with the word LINE cut out of it, so it reads
+// as LINE on a green button (white bubble) and on a white one (green bubble).
 export const LineGlyph = () => (
   <svg className="vf-line" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
     <path
       fill="currentColor"
-      d="M12 3C6.48 3 2 6.62 2 11.08c0 4 3.55 7.35 8.35 7.98.33.07.77.22.88.5.1.25.07.65.03.9l-.14.85c-.04.25-.2.98.86.53 1.06-.45 5.73-3.37 7.82-5.78C21.24 14.5 22 12.88 22 11.08 22 6.62 17.52 3 12 3z"
+      fillRule="evenodd"
+      d="M12 2.6C6.2 2.6 1.5 6.4 1.5 11.1c0 4.2 3.7 7.7 8.8 8.4.35.07.8.23.92.52.1.26.07.68.03.95l-.15.9c-.04.26-.2 1.03.9.56 1.12-.47 6.02-3.54 8.2-6.07 1.52-1.66 2.3-3.36 2.3-5.26 0-4.7-4.7-8.5-10.5-8.5zM5.3 8.5h1.25v3.75H8.5v1.2H5.3zM9.4 8.5h1.25v4.95H9.4zM11.75 8.5h1.2l1.75 2.75V8.5h1.25v4.95h-1.2L13 10.7v2.75h-1.25zM16.95 8.5h2.85v1.15h-1.6v.75h1.5v1.1h-1.5v.8h1.6v1.15h-2.85z"
     />
   </svg>
 );

@@ -584,3 +584,12 @@ html, body { overflow-anchor: none; }
   .vf-idx__cat b { padding: 0 12px; font-size: 21px; letter-spacing: .03em; }
   .vf-idx__cat i { margin: 5px 12px 0; padding: 2px 10px; font-size: 12px; }
 }
+
+/* ---------- 2026-12-30 (6): the LINE mark ---------- */
+.vf-line { width: 24px; height: 24px; }
+.vf-send .vf-line { width: 28px; height: 28px; }
+.vf-float .vf-line { width: 32px; height: 32px; }
+.vf-bar__cta .vf-line, .lu-actions .vf-order .vf-line { width: 22px; height: 22px; }
+.vf-footer__line { display: inline-flex; align-items: center; gap: 8px; }
+.vf-footer__line .vf-line { color: var(--vf-line-green); }
+@media (max-width: 640px) { .vf-float { width: 56px; height: 56px; padding: 0; justify-content: center; } }
