@@ -449,14 +449,19 @@
  },
  "vrun_blackblue": {
   "side": "img/side/vrun_blackblue.png",
-  "side_source": "poster:(625, 1762, 1055, 1935)",
-  "side_quality": "poster",
+  "side_source": "file:drive2/vrun_blackblue_1.jpg",
+  "side_quality": "official",
   "gallery": [
    "img/gallery/vrun_blackblue_1.webp",
-   "img/gallery/vrun_blackblue_2.webp"
+   "img/gallery/vrun_blackblue_2.webp",
+   "img/gallery/vrun_blackblue_3.webp",
+   "img/gallery/vrun_blackblue_4.webp",
+   "img/gallery/vrun_blackblue_5.webp",
+   "img/gallery/vrun_blackblue_6.webp",
+   "img/gallery/vrun_blackblue_7.webp"
   ],
   "worn": 1,
-  "notes": "Side cut from the SEP 2026 category poster; pair shot from Drive folder 'V-Run_Black_Blue'."
+  "notes": "Pack shots supplied by Barefoot Inc (Drive folder 'V-Run_Black_Blue')."
  },
  "vrun_blackfig": {
   "side": "img/side/vrun_blackfig.png",

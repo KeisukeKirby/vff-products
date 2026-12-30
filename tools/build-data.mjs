@@ -9,7 +9,8 @@
 //
 // Prices: "Vibram_CATEGORY_SEP_2026_new_price" poster first; models not on the
 // poster take the list price given for them (Vi-B X, TieraLite).
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { readFile, writeFile } from 'node:fs/promises';
 import { colourId, slug } from '../shared/stock-core.mjs';
 
@@ -118,6 +119,13 @@ function parsePacking(tsv) {
 const needed = await json('data/colours_needed.json');
 const LEAD_COLOUR = { trailope: 'trailope_deeplake', valpha: 'valpha_limegreenblack', ksoevo: 'ksoevo_deeplakeblack' };
 const legacy = await json('data/legacy_lineup_data.json');
+// Image files are named by position (model_colour_3.webp) and browsers keep them for a week, so a
+// reordered gallery would show old pictures in new slots. A content stamp makes each change a new URL.
+const stamp = (p) => {
+  if (!p) return p;
+  const f = new URL(`public/${p}`, root);
+  return existsSync(f) ? `${p}?v=${createHash('sha1').update(readFileSync(f)).digest('hex').slice(0, 8)}` : p;
+};
 const images = existsSync(new URL('data/images.json', root)) ? await json('data/images.json') : {};
 const stock = (await json('src/data/stock.json')).items;
 // The packing list is only a cross-check (every incoming style must map to a colourway);
@@ -167,9 +175,9 @@ const lineup = MODELS.map((def) => {
         colour: label(c.colour),
         genders,
         // No true side-on packshot yet: show the 3/4 fallback until one arrives.
-        side: img.side || img.fallback || null,
+        side: stamp(img.side || img.fallback || null),
         sideIsFallback: !img.side && !!img.fallback,
-        gallery: img.gallery || [],
+        gallery: (img.gallery || []).map(stamp),
         // The last `worn` gallery photos show the shoe on a foot.
         worn: img.worn || 0,
         // New = a model or colour that first came with the SS27 shipment. The page only

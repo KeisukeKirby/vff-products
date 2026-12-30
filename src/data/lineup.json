@@ -94,10 +94,10 @@
       "M",
       "W"
      ],
-     "side": "img/fallback/tieralite_ivoryblack.png",
+     "side": "img/fallback/tieralite_ivoryblack.png?v=21d73229",
      "sideIsFallback": true,
      "gallery": [
-      "img/gallery/tieralite_ivoryblack_1.webp"
+      "img/gallery/tieralite_ivoryblack_1.webp?v=23271b4d"
      ],
      "worn": 0,
      "isNew": true
@@ -109,10 +109,10 @@
       "M",
       "W"
      ],
-     "side": "img/fallback/tieralite_totalblack.png",
+     "side": "img/fallback/tieralite_totalblack.png?v=2fbe5f93",
      "sideIsFallback": true,
      "gallery": [
-      "img/gallery/tieralite_totalblack_1.webp"
+      "img/gallery/tieralite_totalblack_1.webp?v=a6aaacd0"
      ],
      "worn": 0,
      "isNew": true
@@ -123,10 +123,10 @@
      "genders": [
       "W"
      ],
-     "side": "img/fallback/tieralite_triplebrown.png",
+     "side": "img/fallback/tieralite_triplebrown.png?v=0bc67ee8",
      "sideIsFallback": true,
      "gallery": [
-      "img/gallery/tieralite_triplebrown_1.webp"
+      "img/gallery/tieralite_triplebrown_1.webp?v=33d10f4b"
      ],
      "worn": 0,
      "isNew": true
@@ -211,10 +211,10 @@
      "genders": [
       "W"
      ],
-     "side": "img/fallback/vibx_charcoalblack.png",
+     "side": "img/fallback/vibx_charcoalblack.png?v=db2b9f9e",
      "sideIsFallback": true,
      "gallery": [
-      "img/gallery/vibx_charcoalblack_1.webp"
+      "img/gallery/vibx_charcoalblack_1.webp?v=cfa6264d"
      ],
      "worn": 0,
      "isNew": true
@@ -225,10 +225,10 @@
      "genders": [
       "W"
      ],
-     "side": "img/fallback/vibx_ivoryhoney.png",
+     "side": "img/fallback/vibx_ivoryhoney.png?v=473d0822",
      "sideIsFallback": true,
      "gallery": [
-      "img/gallery/vibx_ivoryhoney_1.webp"
+      "img/gallery/vibx_ivoryhoney_1.webp?v=9a324fad"
      ],
      "worn": 0,
      "isNew": true
@@ -313,16 +313,16 @@
      "genders": [
       "M"
      ],
-     "side": "img/side/vrun_blacklimeblack.png",
+     "side": "img/side/vrun_blacklimeblack.png?v=3da8af9a",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/vrun_blacklimeblack_1.webp",
-      "img/gallery/vrun_blacklimeblack_2.webp",
-      "img/gallery/vrun_blacklimeblack_3.webp",
-      "img/gallery/vrun_blacklimeblack_4.webp",
-      "img/gallery/vrun_blacklimeblack_5.webp",
-      "img/gallery/vrun_blacklimeblack_6.webp",
-      "img/gallery/vrun_blacklimeblack_7.webp"
+      "img/gallery/vrun_blacklimeblack_1.webp?v=2f6f624d",
+      "img/gallery/vrun_blacklimeblack_2.webp?v=b0ad98de",
+      "img/gallery/vrun_blacklimeblack_3.webp?v=d881b1a8",
+      "img/gallery/vrun_blacklimeblack_4.webp?v=56ffb7cb",
+      "img/gallery/vrun_blacklimeblack_5.webp?v=eb54a0da",
+      "img/gallery/vrun_blacklimeblack_6.webp?v=634c3d9a",
+      "img/gallery/vrun_blacklimeblack_7.webp?v=e0f2ce23"
      ],
      "worn": 2,
      "isNew": false
@@ -333,11 +333,16 @@
      "genders": [
       "M"
      ],
-     "side": "img/side/vrun_blackblue.png",
+     "side": "img/side/vrun_blackblue.png?v=0a49fe88",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/vrun_blackblue_1.webp",
-      "img/gallery/vrun_blackblue_2.webp"
+      "img/gallery/vrun_blackblue_1.webp?v=074f8d3b",
+      "img/gallery/vrun_blackblue_2.webp?v=4843f64e",
+      "img/gallery/vrun_blackblue_3.webp?v=684b959f",
+      "img/gallery/vrun_blackblue_4.webp?v=4e5fab40",
+      "img/gallery/vrun_blackblue_5.webp?v=b46f4bce",
+      "img/gallery/vrun_blackblue_6.webp?v=2e8d66f1",
+      "img/gallery/vrun_blackblue_7.webp?v=f651ed2e"
      ],
      "worn": 1,
      "isNew": false
@@ -348,14 +353,14 @@
      "genders": [
       "W"
      ],
-     "side": "img/side/vrun_blackfig.png",
+     "side": "img/side/vrun_blackfig.png?v=8ec6b3c3",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/vrun_blackfig_1.webp",
-      "img/gallery/vrun_blackfig_2.webp",
-      "img/gallery/vrun_blackfig_3.webp",
-      "img/gallery/vrun_blackfig_4.webp",
-      "img/gallery/vrun_blackfig_5.webp"
+      "img/gallery/vrun_blackfig_1.webp?v=0dbf0440",
+      "img/gallery/vrun_blackfig_2.webp?v=82d93085",
+      "img/gallery/vrun_blackfig_3.webp?v=e25a955c",
+      "img/gallery/vrun_blackfig_4.webp?v=17ff4525",
+      "img/gallery/vrun_blackfig_5.webp?v=9d04cfad"
      ],
      "worn": 0,
      "isNew": false
@@ -366,15 +371,15 @@
      "genders": [
       "M"
      ],
-     "side": "img/side/vrun_brownivoryblack.png",
+     "side": "img/side/vrun_brownivoryblack.png?v=6f06e9fe",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/vrun_brownivoryblack_1.webp",
-      "img/gallery/vrun_brownivoryblack_2.webp",
-      "img/gallery/vrun_brownivoryblack_3.webp",
-      "img/gallery/vrun_brownivoryblack_4.webp",
-      "img/gallery/vrun_brownivoryblack_5.webp",
-      "img/gallery/vrun_brownivoryblack_6.webp"
+      "img/gallery/vrun_brownivoryblack_1.webp?v=b47b0c33",
+      "img/gallery/vrun_brownivoryblack_2.webp?v=04d88c85",
+      "img/gallery/vrun_brownivoryblack_3.webp?v=f0f5ee90",
+      "img/gallery/vrun_brownivoryblack_4.webp?v=c23bb34c",
+      "img/gallery/vrun_brownivoryblack_5.webp?v=dedd3528",
+      "img/gallery/vrun_brownivoryblack_6.webp?v=d56f3c0c"
      ],
      "worn": 1,
      "isNew": false
@@ -385,14 +390,14 @@
      "genders": [
       "W"
      ],
-     "side": "img/side/vrun_dustypink.png",
+     "side": "img/side/vrun_dustypink.png?v=4ac9c168",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/vrun_dustypink_1.webp",
-      "img/gallery/vrun_dustypink_2.webp",
-      "img/gallery/vrun_dustypink_3.webp",
-      "img/gallery/vrun_dustypink_4.webp",
-      "img/gallery/vrun_dustypink_5.webp"
+      "img/gallery/vrun_dustypink_1.webp?v=5d06765e",
+      "img/gallery/vrun_dustypink_2.webp?v=81784e81",
+      "img/gallery/vrun_dustypink_3.webp?v=ce0ae685",
+      "img/gallery/vrun_dustypink_4.webp?v=1c59849b",
+      "img/gallery/vrun_dustypink_5.webp?v=eeec5f43"
      ],
      "worn": 0,
      "isNew": false
@@ -403,20 +408,20 @@
      "genders": [
       "M"
      ],
-     "side": "img/side/vrun_figivoryagreen.png",
+     "side": "img/side/vrun_figivoryagreen.png?v=59ef160c",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/vrun_figivoryagreen_1.webp",
-      "img/gallery/vrun_figivoryagreen_2.webp",
-      "img/gallery/vrun_figivoryagreen_3.webp",
-      "img/gallery/vrun_figivoryagreen_4.webp",
-      "img/gallery/vrun_figivoryagreen_5.webp",
-      "img/gallery/vrun_figivoryagreen_6.webp",
-      "img/gallery/vrun_figivoryagreen_7.webp",
-      "img/gallery/vrun_figivoryagreen_8.webp",
-      "img/gallery/vrun_figivoryagreen_9.webp",
-      "img/gallery/vrun_figivoryagreen_10.webp",
-      "img/gallery/vrun_figivoryagreen_11.webp"
+      "img/gallery/vrun_figivoryagreen_1.webp?v=b03e7f1d",
+      "img/gallery/vrun_figivoryagreen_2.webp?v=8ea62320",
+      "img/gallery/vrun_figivoryagreen_3.webp?v=26b17187",
+      "img/gallery/vrun_figivoryagreen_4.webp?v=88aa045d",
+      "img/gallery/vrun_figivoryagreen_5.webp?v=a32c9619",
+      "img/gallery/vrun_figivoryagreen_6.webp?v=c192f12e",
+      "img/gallery/vrun_figivoryagreen_7.webp?v=14c2ddd1",
+      "img/gallery/vrun_figivoryagreen_8.webp?v=2e0cd312",
+      "img/gallery/vrun_figivoryagreen_9.webp?v=4ca93f04",
+      "img/gallery/vrun_figivoryagreen_10.webp?v=6a3a5228",
+      "img/gallery/vrun_figivoryagreen_11.webp?v=cc9c1591"
      ],
      "worn": 6,
      "isNew": false
@@ -427,15 +432,15 @@
      "genders": [
       "M"
      ],
-     "side": "img/side/vrun_totalblack.png",
+     "side": "img/side/vrun_totalblack.png?v=fd37c2b2",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/vrun_totalblack_1.webp",
-      "img/gallery/vrun_totalblack_2.webp",
-      "img/gallery/vrun_totalblack_3.webp",
-      "img/gallery/vrun_totalblack_4.webp",
-      "img/gallery/vrun_totalblack_5.webp",
-      "img/gallery/vrun_totalblack_6.webp"
+      "img/gallery/vrun_totalblack_1.webp?v=8db7ccde",
+      "img/gallery/vrun_totalblack_2.webp?v=a0e10893",
+      "img/gallery/vrun_totalblack_3.webp?v=bec3bfea",
+      "img/gallery/vrun_totalblack_4.webp?v=91021c3c",
+      "img/gallery/vrun_totalblack_5.webp?v=20c3470f",
+      "img/gallery/vrun_totalblack_6.webp?v=71f05271"
      ],
      "worn": 2,
      "isNew": false
@@ -447,17 +452,17 @@
       "M",
       "W"
      ],
-     "side": "img/side/vrun_totalivory.png",
+     "side": "img/side/vrun_totalivory.png?v=1cf328ee",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/vrun_totalivory_1.webp",
-      "img/gallery/vrun_totalivory_2.webp",
-      "img/gallery/vrun_totalivory_3.webp",
-      "img/gallery/vrun_totalivory_4.webp",
-      "img/gallery/vrun_totalivory_5.webp",
-      "img/gallery/vrun_totalivory_6.webp",
-      "img/gallery/vrun_totalivory_7.webp",
-      "img/gallery/vrun_totalivory_8.webp"
+      "img/gallery/vrun_totalivory_1.webp?v=f5d36bb7",
+      "img/gallery/vrun_totalivory_2.webp?v=a33df565",
+      "img/gallery/vrun_totalivory_3.webp?v=dfd09d54",
+      "img/gallery/vrun_totalivory_4.webp?v=345194cc",
+      "img/gallery/vrun_totalivory_5.webp?v=57555aa6",
+      "img/gallery/vrun_totalivory_6.webp?v=163dd8f7",
+      "img/gallery/vrun_totalivory_7.webp?v=b81d70b0",
+      "img/gallery/vrun_totalivory_8.webp?v=46a1d98f"
      ],
      "worn": 3,
      "isNew": false
@@ -542,17 +547,17 @@
      "genders": [
       "M"
      ],
-     "side": "img/side/trailope_deeplake.png",
+     "side": "img/side/trailope_deeplake.png?v=a804aa08",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/trailope_deeplake_1.webp",
-      "img/gallery/trailope_deeplake_2.webp",
-      "img/gallery/trailope_deeplake_3.webp",
-      "img/gallery/trailope_deeplake_4.webp",
-      "img/gallery/trailope_deeplake_5.webp",
-      "img/gallery/trailope_deeplake_6.webp",
-      "img/gallery/trailope_deeplake_7.webp",
-      "img/gallery/trailope_deeplake_8.webp"
+      "img/gallery/trailope_deeplake_1.webp?v=ed9cb063",
+      "img/gallery/trailope_deeplake_2.webp?v=2f7e44b4",
+      "img/gallery/trailope_deeplake_3.webp?v=3e874e62",
+      "img/gallery/trailope_deeplake_4.webp?v=16a72101",
+      "img/gallery/trailope_deeplake_5.webp?v=7316bf6c",
+      "img/gallery/trailope_deeplake_6.webp?v=8b1c9314",
+      "img/gallery/trailope_deeplake_7.webp?v=c7071f03",
+      "img/gallery/trailope_deeplake_8.webp?v=25eebc6f"
      ],
      "worn": 2,
      "isNew": false
@@ -563,14 +568,14 @@
      "genders": [
       "M"
      ],
-     "side": "img/side/trailope_black.png",
+     "side": "img/side/trailope_black.png?v=df62f0d7",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/trailope_black_1.webp",
-      "img/gallery/trailope_black_2.webp",
-      "img/gallery/trailope_black_3.webp",
-      "img/gallery/trailope_black_4.webp",
-      "img/gallery/trailope_black_5.webp"
+      "img/gallery/trailope_black_1.webp?v=a306f00a",
+      "img/gallery/trailope_black_2.webp?v=1562c4b6",
+      "img/gallery/trailope_black_3.webp?v=adff16d1",
+      "img/gallery/trailope_black_4.webp?v=9e22c017",
+      "img/gallery/trailope_black_5.webp?v=2a378f48"
      ],
      "worn": 0,
      "isNew": false
@@ -655,17 +660,17 @@
      "genders": [
       "M"
      ],
-     "side": "img/side/trailopewp_brownblack.png",
+     "side": "img/side/trailopewp_brownblack.png?v=26d6ceaf",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/trailopewp_brownblack_1.webp",
-      "img/gallery/trailopewp_brownblack_2.webp",
-      "img/gallery/trailopewp_brownblack_3.webp",
-      "img/gallery/trailopewp_brownblack_4.webp",
-      "img/gallery/trailopewp_brownblack_5.webp",
-      "img/gallery/trailopewp_brownblack_6.webp",
-      "img/gallery/trailopewp_brownblack_7.webp",
-      "img/gallery/trailopewp_brownblack_8.webp"
+      "img/gallery/trailopewp_brownblack_1.webp?v=5e2de44c",
+      "img/gallery/trailopewp_brownblack_2.webp?v=be5eb533",
+      "img/gallery/trailopewp_brownblack_3.webp?v=524f1534",
+      "img/gallery/trailopewp_brownblack_4.webp?v=5f2b5f6e",
+      "img/gallery/trailopewp_brownblack_5.webp?v=2e7a9ebe",
+      "img/gallery/trailopewp_brownblack_6.webp?v=7b8311fe",
+      "img/gallery/trailopewp_brownblack_7.webp?v=722e7cb9",
+      "img/gallery/trailopewp_brownblack_8.webp?v=dc578060"
      ],
      "worn": 4,
      "isNew": false
@@ -750,18 +755,18 @@
      "genders": [
       "U"
      ],
-     "side": "img/side/scramkey_black.png",
+     "side": "img/side/scramkey_black.png?v=fa96143d",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/scramkey_black_1.webp",
-      "img/gallery/scramkey_black_2.webp",
-      "img/gallery/scramkey_black_3.webp",
-      "img/gallery/scramkey_black_4.webp",
-      "img/gallery/scramkey_black_5.webp",
-      "img/gallery/scramkey_black_6.webp",
-      "img/gallery/scramkey_black_7.webp",
-      "img/gallery/scramkey_black_8.webp",
-      "img/gallery/scramkey_black_9.webp"
+      "img/gallery/scramkey_black_1.webp?v=b553e2c6",
+      "img/gallery/scramkey_black_2.webp?v=5158e34f",
+      "img/gallery/scramkey_black_3.webp?v=db10cab6",
+      "img/gallery/scramkey_black_4.webp?v=40f7c29f",
+      "img/gallery/scramkey_black_5.webp?v=43d19c57",
+      "img/gallery/scramkey_black_6.webp?v=fea4c5ae",
+      "img/gallery/scramkey_black_7.webp?v=0d83741d",
+      "img/gallery/scramkey_black_8.webp?v=402f6431",
+      "img/gallery/scramkey_black_9.webp?v=d21df03a"
      ],
      "worn": 4,
      "isNew": false
@@ -772,14 +777,14 @@
      "genders": [
       "U"
      ],
-     "side": "img/side/scramkey_deeplakeblack.png",
+     "side": "img/side/scramkey_deeplakeblack.png?v=161fcbc1",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/scramkey_deeplakeblack_1.webp",
-      "img/gallery/scramkey_deeplakeblack_2.webp",
-      "img/gallery/scramkey_deeplakeblack_3.webp",
-      "img/gallery/scramkey_deeplakeblack_4.webp",
-      "img/gallery/scramkey_deeplakeblack_5.webp"
+      "img/gallery/scramkey_deeplakeblack_1.webp?v=3b3a0b25",
+      "img/gallery/scramkey_deeplakeblack_2.webp?v=6ab1e3a1",
+      "img/gallery/scramkey_deeplakeblack_3.webp?v=7db2bfcc",
+      "img/gallery/scramkey_deeplakeblack_4.webp?v=e631cbe8",
+      "img/gallery/scramkey_deeplakeblack_5.webp?v=beb62e8d"
      ],
      "worn": 0,
      "isNew": false
@@ -856,15 +861,15 @@
      "genders": [
       "M"
      ],
-     "side": "img/side/vtrek_blackblack.png",
+     "side": "img/side/vtrek_blackblack.png?v=a6306028",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/vtrek_blackblack_1.webp",
-      "img/gallery/vtrek_blackblack_2.webp",
-      "img/gallery/vtrek_blackblack_3.webp",
-      "img/gallery/vtrek_blackblack_4.webp",
-      "img/gallery/vtrek_blackblack_5.webp",
-      "img/gallery/vtrek_blackblack_6.webp"
+      "img/gallery/vtrek_blackblack_1.webp?v=89eba405",
+      "img/gallery/vtrek_blackblack_2.webp?v=56fe0103",
+      "img/gallery/vtrek_blackblack_3.webp?v=a1bce7f5",
+      "img/gallery/vtrek_blackblack_4.webp?v=7e37365b",
+      "img/gallery/vtrek_blackblack_5.webp?v=537b2bc7",
+      "img/gallery/vtrek_blackblack_6.webp?v=b8c53b35"
      ],
      "worn": 1,
      "isNew": false
@@ -875,14 +880,14 @@
      "genders": [
       "M"
      ],
-     "side": "img/side/vtrek_militarydarkgray.png",
+     "side": "img/side/vtrek_militarydarkgray.png?v=d549952d",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/vtrek_militarydarkgray_1.webp",
-      "img/gallery/vtrek_militarydarkgray_2.webp",
-      "img/gallery/vtrek_militarydarkgray_3.webp",
-      "img/gallery/vtrek_militarydarkgray_4.webp",
-      "img/gallery/vtrek_militarydarkgray_5.webp"
+      "img/gallery/vtrek_militarydarkgray_1.webp?v=8d73e9f5",
+      "img/gallery/vtrek_militarydarkgray_2.webp?v=05a18019",
+      "img/gallery/vtrek_militarydarkgray_3.webp?v=9a938c46",
+      "img/gallery/vtrek_militarydarkgray_4.webp?v=131196e7",
+      "img/gallery/vtrek_militarydarkgray_5.webp?v=65fb5fb4"
      ],
      "worn": 0,
      "isNew": false
@@ -967,17 +972,17 @@
      "genders": [
       "M"
      ],
-     "side": "img/side/spidrwalk_brownblack.png",
+     "side": "img/side/spidrwalk_brownblack.png?v=4ecbdcea",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/spidrwalk_brownblack_1.webp",
-      "img/gallery/spidrwalk_brownblack_2.webp",
-      "img/gallery/spidrwalk_brownblack_3.webp",
-      "img/gallery/spidrwalk_brownblack_4.webp",
-      "img/gallery/spidrwalk_brownblack_5.webp",
-      "img/gallery/spidrwalk_brownblack_6.webp",
-      "img/gallery/spidrwalk_brownblack_7.webp",
-      "img/gallery/spidrwalk_brownblack_8.webp"
+      "img/gallery/spidrwalk_brownblack_1.webp?v=63960b14",
+      "img/gallery/spidrwalk_brownblack_2.webp?v=0192df9f",
+      "img/gallery/spidrwalk_brownblack_3.webp?v=44e8d8e4",
+      "img/gallery/spidrwalk_brownblack_4.webp?v=f0398139",
+      "img/gallery/spidrwalk_brownblack_5.webp?v=18ac0aa0",
+      "img/gallery/spidrwalk_brownblack_6.webp?v=6da18063",
+      "img/gallery/spidrwalk_brownblack_7.webp?v=97abc357",
+      "img/gallery/spidrwalk_brownblack_8.webp?v=05812213"
      ],
      "worn": 3,
      "isNew": false
@@ -988,14 +993,14 @@
      "genders": [
       "W"
      ],
-     "side": "img/side/spidrwalk_fuchsia.png",
+     "side": "img/side/spidrwalk_fuchsia.png?v=9c900746",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/spidrwalk_fuchsia_1.webp",
-      "img/gallery/spidrwalk_fuchsia_2.webp",
-      "img/gallery/spidrwalk_fuchsia_3.webp",
-      "img/gallery/spidrwalk_fuchsia_4.webp",
-      "img/gallery/spidrwalk_fuchsia_5.webp"
+      "img/gallery/spidrwalk_fuchsia_1.webp?v=2154a38a",
+      "img/gallery/spidrwalk_fuchsia_2.webp?v=c12c4c12",
+      "img/gallery/spidrwalk_fuchsia_3.webp?v=f2fbb31b",
+      "img/gallery/spidrwalk_fuchsia_4.webp?v=1b7ad01b",
+      "img/gallery/spidrwalk_fuchsia_5.webp?v=99cddcf2"
      ],
      "worn": 0,
      "isNew": false
@@ -1006,16 +1011,16 @@
      "genders": [
       "M"
      ],
-     "side": "img/side/spidrwalk_limegreen.png",
+     "side": "img/side/spidrwalk_limegreen.png?v=f86a4a99",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/spidrwalk_limegreen_1.webp",
-      "img/gallery/spidrwalk_limegreen_2.webp",
-      "img/gallery/spidrwalk_limegreen_3.webp",
-      "img/gallery/spidrwalk_limegreen_4.webp",
-      "img/gallery/spidrwalk_limegreen_5.webp",
-      "img/gallery/spidrwalk_limegreen_6.webp",
-      "img/gallery/spidrwalk_limegreen_7.webp"
+      "img/gallery/spidrwalk_limegreen_1.webp?v=1457b14a",
+      "img/gallery/spidrwalk_limegreen_2.webp?v=6884e4b5",
+      "img/gallery/spidrwalk_limegreen_3.webp?v=361fb578",
+      "img/gallery/spidrwalk_limegreen_4.webp?v=e89bbe31",
+      "img/gallery/spidrwalk_limegreen_5.webp?v=a6680a4a",
+      "img/gallery/spidrwalk_limegreen_6.webp?v=2b133604",
+      "img/gallery/spidrwalk_limegreen_7.webp?v=7640ed77"
      ],
      "worn": 2,
      "isNew": false
@@ -1027,15 +1032,15 @@
       "M",
       "W"
      ],
-     "side": "img/side/spidrwalk_totalblack.png",
+     "side": "img/side/spidrwalk_totalblack.png?v=5eafb764",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/spidrwalk_totalblack_1.webp",
-      "img/gallery/spidrwalk_totalblack_2.webp",
-      "img/gallery/spidrwalk_totalblack_3.webp",
-      "img/gallery/spidrwalk_totalblack_4.webp",
-      "img/gallery/spidrwalk_totalblack_5.webp",
-      "img/gallery/spidrwalk_totalblack_6.webp"
+      "img/gallery/spidrwalk_totalblack_1.webp?v=33aef37a",
+      "img/gallery/spidrwalk_totalblack_2.webp?v=2736e42f",
+      "img/gallery/spidrwalk_totalblack_3.webp?v=96712415",
+      "img/gallery/spidrwalk_totalblack_4.webp?v=f59e5f7e",
+      "img/gallery/spidrwalk_totalblack_5.webp?v=4ff71624",
+      "img/gallery/spidrwalk_totalblack_6.webp?v=04714ef6"
      ],
      "worn": 1,
      "isNew": false
@@ -1121,15 +1126,15 @@
       "M",
       "W"
      ],
-     "side": "img/side/breezandal_black.png",
+     "side": "img/side/breezandal_black.png?v=6e151db2",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/breezandal_black_1.webp",
-      "img/gallery/breezandal_black_2.webp",
-      "img/gallery/breezandal_black_3.webp",
-      "img/gallery/breezandal_black_4.webp",
-      "img/gallery/breezandal_black_5.webp",
-      "img/gallery/breezandal_black_6.webp"
+      "img/gallery/breezandal_black_1.webp?v=e1b621f0",
+      "img/gallery/breezandal_black_2.webp?v=afaccb79",
+      "img/gallery/breezandal_black_3.webp?v=3feb5d7b",
+      "img/gallery/breezandal_black_4.webp?v=2b19672d",
+      "img/gallery/breezandal_black_5.webp?v=fb76d3c0",
+      "img/gallery/breezandal_black_6.webp?v=cdd5a592"
      ],
      "worn": 1,
      "isNew": false
@@ -1140,10 +1145,10 @@
      "genders": [
       "M"
      ],
-     "side": "img/fallback/breezandal_brownblack.png",
+     "side": "img/fallback/breezandal_brownblack.png?v=d034af82",
      "sideIsFallback": true,
      "gallery": [
-      "img/gallery/breezandal_brownblack_1.webp"
+      "img/gallery/breezandal_brownblack_1.webp?v=031ff9be"
      ],
      "worn": 0,
      "isNew": true
@@ -1155,17 +1160,17 @@
       "M",
       "W"
      ],
-     "side": "img/side/breezandal_ivorygreen.png",
+     "side": "img/side/breezandal_ivorygreen.png?v=c3f64419",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/breezandal_ivorygreen_1.webp",
-      "img/gallery/breezandal_ivorygreen_2.webp",
-      "img/gallery/breezandal_ivorygreen_3.webp",
-      "img/gallery/breezandal_ivorygreen_4.webp",
-      "img/gallery/breezandal_ivorygreen_5.webp",
-      "img/gallery/breezandal_ivorygreen_6.webp",
-      "img/gallery/breezandal_ivorygreen_7.webp",
-      "img/gallery/breezandal_ivorygreen_8.webp"
+      "img/gallery/breezandal_ivorygreen_1.webp?v=043f9ed6",
+      "img/gallery/breezandal_ivorygreen_2.webp?v=95e6b371",
+      "img/gallery/breezandal_ivorygreen_3.webp?v=0116597f",
+      "img/gallery/breezandal_ivorygreen_4.webp?v=1c8e3664",
+      "img/gallery/breezandal_ivorygreen_5.webp?v=a33c27d8",
+      "img/gallery/breezandal_ivorygreen_6.webp?v=bde01849",
+      "img/gallery/breezandal_ivorygreen_7.webp?v=76f409bb",
+      "img/gallery/breezandal_ivorygreen_8.webp?v=abb03c13"
      ],
      "worn": 3,
      "isNew": false
@@ -1176,14 +1181,14 @@
      "genders": [
       "M"
      ],
-     "side": "img/side/breezandal_mustardblack.png",
+     "side": "img/side/breezandal_mustardblack.png?v=f89302b9",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/breezandal_mustardblack_1.webp",
-      "img/gallery/breezandal_mustardblack_2.webp",
-      "img/gallery/breezandal_mustardblack_3.webp",
-      "img/gallery/breezandal_mustardblack_4.webp",
-      "img/gallery/breezandal_mustardblack_5.webp"
+      "img/gallery/breezandal_mustardblack_1.webp?v=9ef85f54",
+      "img/gallery/breezandal_mustardblack_2.webp?v=f3a7e504",
+      "img/gallery/breezandal_mustardblack_3.webp?v=49028645",
+      "img/gallery/breezandal_mustardblack_4.webp?v=07866eac",
+      "img/gallery/breezandal_mustardblack_5.webp?v=1025b3ad"
      ],
      "worn": 0,
      "isNew": false
@@ -1260,14 +1265,14 @@
      "genders": [
       "M"
      ],
-     "side": "img/side/valpha_limegreenblack.png",
+     "side": "img/side/valpha_limegreenblack.png?v=b59fd015",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/valpha_limegreenblack_1.webp",
-      "img/gallery/valpha_limegreenblack_2.webp",
-      "img/gallery/valpha_limegreenblack_3.webp",
-      "img/gallery/valpha_limegreenblack_4.webp",
-      "img/gallery/valpha_limegreenblack_5.webp"
+      "img/gallery/valpha_limegreenblack_1.webp?v=1aea6d2f",
+      "img/gallery/valpha_limegreenblack_2.webp?v=d03401cb",
+      "img/gallery/valpha_limegreenblack_3.webp?v=1f834564",
+      "img/gallery/valpha_limegreenblack_4.webp?v=1f036000",
+      "img/gallery/valpha_limegreenblack_5.webp?v=9d8cf397"
      ],
      "worn": 0,
      "isNew": false
@@ -1278,15 +1283,15 @@
      "genders": [
       "M"
      ],
-     "side": "img/side/valpha_black.png",
+     "side": "img/side/valpha_black.png?v=525e0b64",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/valpha_black_1.webp",
-      "img/gallery/valpha_black_2.webp",
-      "img/gallery/valpha_black_3.webp",
-      "img/gallery/valpha_black_4.webp",
-      "img/gallery/valpha_black_5.webp",
-      "img/gallery/valpha_black_6.webp"
+      "img/gallery/valpha_black_1.webp?v=57c1cc85",
+      "img/gallery/valpha_black_2.webp?v=b2a247e3",
+      "img/gallery/valpha_black_3.webp?v=ab0f5756",
+      "img/gallery/valpha_black_4.webp?v=34cbcbec",
+      "img/gallery/valpha_black_5.webp?v=5a2522a2",
+      "img/gallery/valpha_black_6.webp?v=2e045307"
      ],
      "worn": 1,
      "isNew": false
@@ -1298,14 +1303,14 @@
       "M",
       "W"
      ],
-     "side": "img/side/valpha_deeplake.png",
+     "side": "img/side/valpha_deeplake.png?v=42c87829",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/valpha_deeplake_1.webp",
-      "img/gallery/valpha_deeplake_2.webp",
-      "img/gallery/valpha_deeplake_3.webp",
-      "img/gallery/valpha_deeplake_4.webp",
-      "img/gallery/valpha_deeplake_5.webp"
+      "img/gallery/valpha_deeplake_1.webp?v=bf995024",
+      "img/gallery/valpha_deeplake_2.webp?v=46cd7f75",
+      "img/gallery/valpha_deeplake_3.webp?v=0772ee85",
+      "img/gallery/valpha_deeplake_4.webp?v=bfa43b1b",
+      "img/gallery/valpha_deeplake_5.webp?v=524d88ff"
      ],
      "worn": 0,
      "isNew": false
@@ -1382,14 +1387,14 @@
      "genders": [
       "M"
      ],
-     "side": "img/side/groundsplayls_blacklime.png",
+     "side": "img/side/groundsplayls_blacklime.png?v=6f0404a2",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/groundsplayls_blacklime_1.webp",
-      "img/gallery/groundsplayls_blacklime_2.webp",
-      "img/gallery/groundsplayls_blacklime_3.webp",
-      "img/gallery/groundsplayls_blacklime_4.webp",
-      "img/gallery/groundsplayls_blacklime_5.webp"
+      "img/gallery/groundsplayls_blacklime_1.webp?v=16be02ab",
+      "img/gallery/groundsplayls_blacklime_2.webp?v=b59a6cf3",
+      "img/gallery/groundsplayls_blacklime_3.webp?v=c466b30c",
+      "img/gallery/groundsplayls_blacklime_4.webp?v=ba4cbb8e",
+      "img/gallery/groundsplayls_blacklime_5.webp?v=131d83c0"
      ],
      "worn": 0,
      "isNew": false
@@ -1401,16 +1406,16 @@
       "M",
       "W"
      ],
-     "side": "img/side/groundsplayls_ivorydeeplake.png",
+     "side": "img/side/groundsplayls_ivorydeeplake.png?v=06811028",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/groundsplayls_ivorydeeplake_1.webp",
-      "img/gallery/groundsplayls_ivorydeeplake_2.webp",
-      "img/gallery/groundsplayls_ivorydeeplake_3.webp",
-      "img/gallery/groundsplayls_ivorydeeplake_4.webp",
-      "img/gallery/groundsplayls_ivorydeeplake_5.webp",
-      "img/gallery/groundsplayls_ivorydeeplake_6.webp",
-      "img/gallery/groundsplayls_ivorydeeplake_7.webp"
+      "img/gallery/groundsplayls_ivorydeeplake_1.webp?v=af6925ea",
+      "img/gallery/groundsplayls_ivorydeeplake_2.webp?v=0ae80c1c",
+      "img/gallery/groundsplayls_ivorydeeplake_3.webp?v=30d0d6b0",
+      "img/gallery/groundsplayls_ivorydeeplake_4.webp?v=ed488a3f",
+      "img/gallery/groundsplayls_ivorydeeplake_5.webp?v=7bbca1b1",
+      "img/gallery/groundsplayls_ivorydeeplake_6.webp?v=e8901cb6",
+      "img/gallery/groundsplayls_ivorydeeplake_7.webp?v=d41f8482"
      ],
      "worn": 2,
      "isNew": false
@@ -1421,10 +1426,10 @@
      "genders": [
       "M"
      ],
-     "side": "img/fallback/groundsplayls_ivoryorange.png",
+     "side": "img/fallback/groundsplayls_ivoryorange.png?v=141ddcf0",
      "sideIsFallback": true,
      "gallery": [
-      "img/gallery/groundsplayls_ivoryorange_1.webp"
+      "img/gallery/groundsplayls_ivoryorange_1.webp?v=7fca03e5"
      ],
      "worn": 0,
      "isNew": true
@@ -1435,10 +1440,10 @@
      "genders": [
       "W"
      ],
-     "side": "img/fallback/groundsplayls_ivorypurple.png",
+     "side": "img/fallback/groundsplayls_ivorypurple.png?v=1918a0f8",
      "sideIsFallback": true,
      "gallery": [
-      "img/gallery/groundsplayls_ivorypurple_1.webp"
+      "img/gallery/groundsplayls_ivorypurple_1.webp?v=aebe0a1a"
      ],
      "worn": 0,
      "isNew": true
@@ -1450,14 +1455,14 @@
       "M",
       "W"
      ],
-     "side": "img/side/groundsplayls_totalblack.png",
+     "side": "img/side/groundsplayls_totalblack.png?v=9ba97954",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/groundsplayls_totalblack_1.webp",
-      "img/gallery/groundsplayls_totalblack_2.webp",
-      "img/gallery/groundsplayls_totalblack_3.webp",
-      "img/gallery/groundsplayls_totalblack_4.webp",
-      "img/gallery/groundsplayls_totalblack_5.webp"
+      "img/gallery/groundsplayls_totalblack_1.webp?v=b691cc37",
+      "img/gallery/groundsplayls_totalblack_2.webp?v=b96b0f0d",
+      "img/gallery/groundsplayls_totalblack_3.webp?v=7d4ef8e2",
+      "img/gallery/groundsplayls_totalblack_4.webp?v=96b93454",
+      "img/gallery/groundsplayls_totalblack_5.webp?v=f38ed874"
      ],
      "worn": 0,
      "isNew": false
@@ -1542,13 +1547,13 @@
      "genders": [
       "M"
      ],
-     "side": "img/side/groundsplay_black.png",
+     "side": "img/side/groundsplay_black.png?v=909da043",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/groundsplay_black_1.webp",
-      "img/gallery/groundsplay_black_2.webp",
-      "img/gallery/groundsplay_black_3.webp",
-      "img/gallery/groundsplay_black_4.webp"
+      "img/gallery/groundsplay_black_1.webp?v=ba0bb39f",
+      "img/gallery/groundsplay_black_2.webp?v=d9352c64",
+      "img/gallery/groundsplay_black_3.webp?v=4e421a7e",
+      "img/gallery/groundsplay_black_4.webp?v=c1d59a26"
      ],
      "worn": 0,
      "isNew": false
@@ -1634,14 +1639,14 @@
       "M",
       "W"
      ],
-     "side": "img/side/ksoevo_deeplakeblack.png",
+     "side": "img/side/ksoevo_deeplakeblack.png?v=4fc1640f",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/ksoevo_deeplakeblack_1.webp",
-      "img/gallery/ksoevo_deeplakeblack_2.webp",
-      "img/gallery/ksoevo_deeplakeblack_3.webp",
-      "img/gallery/ksoevo_deeplakeblack_4.webp",
-      "img/gallery/ksoevo_deeplakeblack_5.webp"
+      "img/gallery/ksoevo_deeplakeblack_1.webp?v=b1e0a150",
+      "img/gallery/ksoevo_deeplakeblack_2.webp?v=20dc525a",
+      "img/gallery/ksoevo_deeplakeblack_3.webp?v=5fb573b1",
+      "img/gallery/ksoevo_deeplakeblack_4.webp?v=f0c426f3",
+      "img/gallery/ksoevo_deeplakeblack_5.webp?v=4a00f946"
      ],
      "worn": 0,
      "isNew": false
@@ -1653,16 +1658,16 @@
       "M",
       "W"
      ],
-     "side": "img/side/ksoevo_black.png",
+     "side": "img/side/ksoevo_black.png?v=a65afaf3",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/ksoevo_black_1.webp",
-      "img/gallery/ksoevo_black_2.webp",
-      "img/gallery/ksoevo_black_3.webp",
-      "img/gallery/ksoevo_black_4.webp",
-      "img/gallery/ksoevo_black_5.webp",
-      "img/gallery/ksoevo_black_6.webp",
-      "img/gallery/ksoevo_black_7.webp"
+      "img/gallery/ksoevo_black_1.webp?v=1b159e25",
+      "img/gallery/ksoevo_black_2.webp?v=3d9de211",
+      "img/gallery/ksoevo_black_3.webp?v=02c91672",
+      "img/gallery/ksoevo_black_4.webp?v=5a5dffdd",
+      "img/gallery/ksoevo_black_5.webp?v=75bdb413",
+      "img/gallery/ksoevo_black_6.webp?v=1f9bbc18",
+      "img/gallery/ksoevo_black_7.webp?v=84377f85"
      ],
      "worn": 3,
      "isNew": false
@@ -1674,14 +1679,14 @@
       "M",
       "W"
      ],
-     "side": "img/side/ksoevo_figagreen.png",
+     "side": "img/side/ksoevo_figagreen.png?v=b9356813",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/ksoevo_figagreen_1.webp",
-      "img/gallery/ksoevo_figagreen_2.webp",
-      "img/gallery/ksoevo_figagreen_3.webp",
-      "img/gallery/ksoevo_figagreen_4.webp",
-      "img/gallery/ksoevo_figagreen_5.webp"
+      "img/gallery/ksoevo_figagreen_1.webp?v=16cadfcf",
+      "img/gallery/ksoevo_figagreen_2.webp?v=fdea36c4",
+      "img/gallery/ksoevo_figagreen_3.webp?v=2616dc38",
+      "img/gallery/ksoevo_figagreen_4.webp?v=d243acd6",
+      "img/gallery/ksoevo_figagreen_5.webp?v=a4bdb890"
      ],
      "worn": 0,
      "isNew": false
@@ -1759,13 +1764,13 @@
       "M",
       "W"
      ],
-     "side": "img/side/vtrain20_blackblack.png",
+     "side": "img/side/vtrain20_blackblack.png?v=ab613e74",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/vtrain20_blackblack_1.webp",
-      "img/gallery/vtrain20_blackblack_2.webp",
-      "img/gallery/vtrain20_blackblack_3.webp",
-      "img/gallery/vtrain20_blackblack_4.webp"
+      "img/gallery/vtrain20_blackblack_1.webp?v=9488bf6e",
+      "img/gallery/vtrain20_blackblack_2.webp?v=03ee430a",
+      "img/gallery/vtrain20_blackblack_3.webp?v=25f520a3",
+      "img/gallery/vtrain20_blackblack_4.webp?v=dbdbd2a5"
      ],
      "worn": 0,
      "isNew": false
@@ -1850,15 +1855,15 @@
      "genders": [
       "W"
      ],
-     "side": "img/side/vsoul_babyblue.png",
+     "side": "img/side/vsoul_babyblue.png?v=c31b8099",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/vsoul_babyblue_1.webp",
-      "img/gallery/vsoul_babyblue_2.webp",
-      "img/gallery/vsoul_babyblue_3.webp",
-      "img/gallery/vsoul_babyblue_4.webp",
-      "img/gallery/vsoul_babyblue_5.webp",
-      "img/gallery/vsoul_babyblue_6.webp"
+      "img/gallery/vsoul_babyblue_1.webp?v=1a304055",
+      "img/gallery/vsoul_babyblue_2.webp?v=1bec881b",
+      "img/gallery/vsoul_babyblue_3.webp?v=724d4163",
+      "img/gallery/vsoul_babyblue_4.webp?v=c7b31928",
+      "img/gallery/vsoul_babyblue_5.webp?v=e7c0a208",
+      "img/gallery/vsoul_babyblue_6.webp?v=caae535d"
      ],
      "worn": 1,
      "isNew": false
@@ -1869,17 +1874,17 @@
      "genders": [
       "W"
      ],
-     "side": "img/side/vsoul_black.png",
+     "side": "img/side/vsoul_black.png?v=64d049e2",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/vsoul_black_1.webp",
-      "img/gallery/vsoul_black_2.webp",
-      "img/gallery/vsoul_black_3.webp",
-      "img/gallery/vsoul_black_4.webp",
-      "img/gallery/vsoul_black_5.webp",
-      "img/gallery/vsoul_black_6.webp",
-      "img/gallery/vsoul_black_7.webp",
-      "img/gallery/vsoul_black_8.webp"
+      "img/gallery/vsoul_black_1.webp?v=a5822143",
+      "img/gallery/vsoul_black_2.webp?v=465b2464",
+      "img/gallery/vsoul_black_3.webp?v=1efa38e5",
+      "img/gallery/vsoul_black_4.webp?v=53cdeb3b",
+      "img/gallery/vsoul_black_5.webp?v=ff00b648",
+      "img/gallery/vsoul_black_6.webp?v=88baacf4",
+      "img/gallery/vsoul_black_7.webp?v=ebf906a2",
+      "img/gallery/vsoul_black_8.webp?v=0719fec0"
      ],
      "worn": 3,
      "isNew": false
@@ -1890,13 +1895,13 @@
      "genders": [
       "W"
      ],
-     "side": "img/side/vsoul_fuchsia.png",
+     "side": "img/side/vsoul_fuchsia.png?v=e3592fae",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/vsoul_fuchsia_1.webp",
-      "img/gallery/vsoul_fuchsia_2.webp",
-      "img/gallery/vsoul_fuchsia_3.webp",
-      "img/gallery/vsoul_fuchsia_4.webp"
+      "img/gallery/vsoul_fuchsia_1.webp?v=42468557",
+      "img/gallery/vsoul_fuchsia_2.webp?v=c577ccb4",
+      "img/gallery/vsoul_fuchsia_3.webp?v=ed2edcc6",
+      "img/gallery/vsoul_fuchsia_4.webp?v=50e01404"
      ],
      "worn": 0,
      "isNew": false
@@ -1907,10 +1912,10 @@
      "genders": [
       "W"
      ],
-     "side": "img/fallback/vsoul_ivorybasil.png",
+     "side": "img/fallback/vsoul_ivorybasil.png?v=6ce83fac",
      "sideIsFallback": true,
      "gallery": [
-      "img/gallery/vsoul_ivorybasil_1.webp"
+      "img/gallery/vsoul_ivorybasil_1.webp?v=dca2c998"
      ],
      "worn": 0,
      "isNew": true
@@ -1921,16 +1926,16 @@
      "genders": [
       "W"
      ],
-     "side": "img/side/vsoul_limegreen.png",
+     "side": "img/side/vsoul_limegreen.png?v=6362c16e",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/vsoul_limegreen_1.webp",
-      "img/gallery/vsoul_limegreen_2.webp",
-      "img/gallery/vsoul_limegreen_3.webp",
-      "img/gallery/vsoul_limegreen_4.webp",
-      "img/gallery/vsoul_limegreen_5.webp",
-      "img/gallery/vsoul_limegreen_6.webp",
-      "img/gallery/vsoul_limegreen_7.webp"
+      "img/gallery/vsoul_limegreen_1.webp?v=433ee46d",
+      "img/gallery/vsoul_limegreen_2.webp?v=934a1357",
+      "img/gallery/vsoul_limegreen_3.webp?v=10a333af",
+      "img/gallery/vsoul_limegreen_4.webp?v=a6648488",
+      "img/gallery/vsoul_limegreen_5.webp?v=7de0b9ba",
+      "img/gallery/vsoul_limegreen_6.webp?v=4032b77d",
+      "img/gallery/vsoul_limegreen_7.webp?v=6213c52d"
      ],
      "worn": 3,
      "isNew": false
@@ -1941,13 +1946,13 @@
      "genders": [
       "W"
      ],
-     "side": "img/side/vsoul_nude.png",
+     "side": "img/side/vsoul_nude.png?v=e8937dbb",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/vsoul_nude_1.webp",
-      "img/gallery/vsoul_nude_2.webp",
-      "img/gallery/vsoul_nude_3.webp",
-      "img/gallery/vsoul_nude_4.webp"
+      "img/gallery/vsoul_nude_1.webp?v=25a24edf",
+      "img/gallery/vsoul_nude_2.webp?v=4d9e49b9",
+      "img/gallery/vsoul_nude_3.webp?v=f36e074f",
+      "img/gallery/vsoul_nude_4.webp?v=93a87278"
      ],
      "worn": 0,
      "isNew": false
@@ -1958,16 +1963,16 @@
      "genders": [
       "W"
      ],
-     "side": "img/side/vsoul_purple.png",
+     "side": "img/side/vsoul_purple.png?v=ebdc377e",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/vsoul_purple_1.webp",
-      "img/gallery/vsoul_purple_2.webp",
-      "img/gallery/vsoul_purple_3.webp",
-      "img/gallery/vsoul_purple_4.webp",
-      "img/gallery/vsoul_purple_5.webp",
-      "img/gallery/vsoul_purple_6.webp",
-      "img/gallery/vsoul_purple_7.webp"
+      "img/gallery/vsoul_purple_1.webp?v=d4fe6bda",
+      "img/gallery/vsoul_purple_2.webp?v=e8bcae39",
+      "img/gallery/vsoul_purple_3.webp?v=d781520f",
+      "img/gallery/vsoul_purple_4.webp?v=4818256c",
+      "img/gallery/vsoul_purple_5.webp?v=b6d466c1",
+      "img/gallery/vsoul_purple_6.webp?v=ff06f5ba",
+      "img/gallery/vsoul_purple_7.webp?v=7ebe991e"
      ],
      "worn": 2,
      "isNew": false
@@ -1978,16 +1983,16 @@
      "genders": [
       "W"
      ],
-     "side": "img/side/vsoul_silver.png",
+     "side": "img/side/vsoul_silver.png?v=81f5c60b",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/vsoul_silver_1.webp",
-      "img/gallery/vsoul_silver_2.webp",
-      "img/gallery/vsoul_silver_3.webp",
-      "img/gallery/vsoul_silver_4.webp",
-      "img/gallery/vsoul_silver_5.webp",
-      "img/gallery/vsoul_silver_6.webp",
-      "img/gallery/vsoul_silver_7.webp"
+      "img/gallery/vsoul_silver_1.webp?v=0b54e72c",
+      "img/gallery/vsoul_silver_2.webp?v=6e7d4f48",
+      "img/gallery/vsoul_silver_3.webp?v=d17aad4d",
+      "img/gallery/vsoul_silver_4.webp?v=32a7ecc8",
+      "img/gallery/vsoul_silver_5.webp?v=b1a64003",
+      "img/gallery/vsoul_silver_6.webp?v=c4fcd252",
+      "img/gallery/vsoul_silver_7.webp?v=ec57ffbd"
      ],
      "worn": 3,
      "isNew": false
@@ -2072,10 +2077,10 @@
      "genders": [
       "M"
      ],
-     "side": "img/fallback/graspifier_basilivory.png",
+     "side": "img/fallback/graspifier_basilivory.png?v=2e2d956d",
      "sideIsFallback": true,
      "gallery": [
-      "img/gallery/graspifier_basilivory_1.webp"
+      "img/gallery/graspifier_basilivory_1.webp?v=cd923569"
      ],
      "worn": 0,
      "isNew": true
@@ -2086,17 +2091,17 @@
      "genders": [
       "W"
      ],
-     "side": "img/side/graspifier_ivoryfuchsia.png",
+     "side": "img/side/graspifier_ivoryfuchsia.png?v=df948997",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/graspifier_ivoryfuchsia_1.webp",
-      "img/gallery/graspifier_ivoryfuchsia_2.webp",
-      "img/gallery/graspifier_ivoryfuchsia_3.webp",
-      "img/gallery/graspifier_ivoryfuchsia_4.webp",
-      "img/gallery/graspifier_ivoryfuchsia_5.webp",
-      "img/gallery/graspifier_ivoryfuchsia_6.webp",
-      "img/gallery/graspifier_ivoryfuchsia_7.webp",
-      "img/gallery/graspifier_ivoryfuchsia_8.webp"
+      "img/gallery/graspifier_ivoryfuchsia_1.webp?v=3bd2793f",
+      "img/gallery/graspifier_ivoryfuchsia_2.webp?v=88020cff",
+      "img/gallery/graspifier_ivoryfuchsia_3.webp?v=efd0408d",
+      "img/gallery/graspifier_ivoryfuchsia_4.webp?v=7559b463",
+      "img/gallery/graspifier_ivoryfuchsia_5.webp?v=d25ee3f5",
+      "img/gallery/graspifier_ivoryfuchsia_6.webp?v=3792314c",
+      "img/gallery/graspifier_ivoryfuchsia_7.webp?v=010370ef",
+      "img/gallery/graspifier_ivoryfuchsia_8.webp?v=0b972031"
      ],
      "worn": 3,
      "isNew": false
@@ -2108,13 +2113,13 @@
       "M",
       "W"
      ],
-     "side": "img/side/graspifier_totalblack.png",
+     "side": "img/side/graspifier_totalblack.png?v=0cd1cbd6",
      "sideIsFallback": false,
      "gallery": [
-      "img/gallery/graspifier_totalblack_1.webp",
-      "img/gallery/graspifier_totalblack_2.webp",
-      "img/gallery/graspifier_totalblack_3.webp",
-      "img/gallery/graspifier_totalblack_4.webp"
+      "img/gallery/graspifier_totalblack_1.webp?v=56fafb67",
+      "img/gallery/graspifier_totalblack_2.webp?v=2bc5a92e",
+      "img/gallery/graspifier_totalblack_3.webp?v=4c57ebdd",
+      "img/gallery/graspifier_totalblack_4.webp?v=945cce5f"
      ],
      "worn": 0,
      "isNew": false
