@@ -176,7 +176,7 @@ WORN = {
     "vrun_blacklimeblack": [(_W, 26), (_W, 36)],
     "vrun_blackblue": [(_W, 44)],
     "vrun_figivoryagreen": [(_S, 55), (_X, "s211"), (_S, 58), (_S, 60), (_X, "s216"), (_X, "s217")],  # Marketing rows 210/213/215 are the same photos as S55/S58/S60
-    "vrun_totalblack": [(_S, 43), (_S, 32)],
+    "vrun_totalblack": [(_S, 43)],  # S32 is the same photo as the official worn shot
     "vrun_totalivory": [(_S, 23), (_S, 24), (_S, 25)],
     "trailope_deeplake": [(_W, 35), (_W, 34)],  # Marketing row 333 is the same photo as W35
     "trailopewp_brownblack": [(_L, 51), (_L, 50), (_L, 57)],
@@ -187,8 +187,8 @@ WORN = {
     "breezandal_black": [(_W, 43)],
     "breezandal_ivorygreen": [(_W, 21), (_W, 19), (_W, 24)],
     "valpha_black": [(_W, 14)],
-    "groundsplayls_ivorydeeplake": [(_V, 124), (_V, 122), (_G, 81)],
-    "vsoul_babyblue": [(_W, 50), (_W, 51)],
+    "groundsplayls_ivorydeeplake": [(_V, 124)],  # V122 = the official worn shot, G81 = V124
+    "vsoul_babyblue": [(_W, 50)],  # W51 is a tighter crop of W50
     "vsoul_black": [(_W, 15), (_W, 12), (_G, 100)],
     "vsoul_limegreen": [(_S, 19), (_S, 18), (_S, 17)],
     "vsoul_silver": [(_D, 179), (_D, 178), (_W, 11)],
