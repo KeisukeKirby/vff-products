@@ -3,7 +3,7 @@ import { track } from '@vercel/analytics';
 import Modal from './Modal';
 import { CONTACT } from '../data/stores';
 import { useLang } from '../lib/i18n';
-import { NOT_SURE, ON_PHONE, askMessage, fmt, lineCopy, lineMessageUrl, lineUrl, orderMessage } from '../lib/order';
+import { NOT_SURE, ON_PHONE, askMessage, lineCopy, lineMessageUrl, lineUrl, orderMessage } from '../lib/order';
 import QrCode from './QrCode';
 import { lineKey, useOrder } from '../lib/orderStore';
 import { ICON, LineGlyph } from './Lineup';
@@ -15,23 +15,22 @@ const NEXT_ICON = [
     <path d="m16 22 6 6 11-11" />
   </svg>,
   <svg key="b" viewBox="0 0 48 48" aria-hidden="true">
-    <rect x="5" y="11" width="38" height="26" rx="3" />
-    <path d="M5 19h38M11 29h9M30 29h7" />
+    <path d="M40 10H8a3 3 0 0 0-3 3v19a3 3 0 0 0 3 3h18l9 7v-7h5a3 3 0 0 0 3-3V13a3 3 0 0 0-3-3z" />
+    <path d="M14 19h20M14 26h12" />
   </svg>,
   <svg key="c" viewBox="0 0 48 48" aria-hidden="true">
-    <path d="M4 13h24v20H4zM28 20h9l7 7v6H28z" />
-    <circle cx="13" cy="35" r="4" />
-    <circle cx="35" cy="35" r="4" />
+    <path d="M7 18.5 10 9h28l3 9.5a5.2 5.2 0 0 1-9.800 2.200 5.400 5.400 0 0 1-10.200 0 5.400 5.400 0 0 1-10.200 0A5.200 5.200 0 0 1 7 18.500z" />
+    <path d="M10 24v15h28V24M19 39v-9h10v9" />
   </svg>,
 ];
 
 const gLabel = (t, g) => (g === 'M' ? t.men : g === 'W' ? t.women : t.unisex);
 
-/** The order sheet: review the pairs, choose delivery or pickup, open LINE. */
+/** The inquiry sheet: review the pairs, say what the question is about, open LINE. */
 export function OrderSheet() {
   const { t, lang } = useLang();
   const { items, remove, clear, open, setOpen } = useOrder();
-  const [receive, setReceive] = useState('undecided');
+  const [topic, setTopic] = useState('stock');
   const [copied, setCopied] = useState(false);
   const [help, setHelp] = useState(false);
   const helpRef = useRef(null);
@@ -61,13 +60,11 @@ export function OrderSheet() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open]);
 
-  // Pickup only makes sense when every pair is (or will be) at the store.
-  const total = items.reduce((a, it) => a + it.price, 0);
-  const text = orderMessage(items, { receive, lang });
+  const text = orderMessage(items, { topic, lang });
   const toLine = (again) => {
     wentToLine.current = true;
     lineCopy(text, lang);
-    track(again ? 'line_send_again' : 'line_send', { pairs: items.length, total, receive });
+    track(again ? 'line_send_again' : 'line_send', { pairs: items.length, topic });
   };
   const copy = async () => {
     try {
@@ -106,7 +103,6 @@ export function OrderSheet() {
                   </ul>
                 </div>
                 <div className="vf-sheet__price">
-                  <b>฿{fmt(it.price)}</b>
                   <button type="button" className="iq-remove" onClick={() => remove(lineKey(it))}>
                     {t.oRemove}
                   </button>
@@ -118,23 +114,11 @@ export function OrderSheet() {
 
         <p className="iq-label">{t.oReceive}</p>
         <div className="iq-chips" role="group" aria-label={t.oReceive}>
-          {[
-            ['delivery', t.oDelivery],
-            ['pickup', t.oPickup],
-            ['undecided', t.oUndecided],
-            ['ask', t.oAskFirst],
-          ].map(([v, label]) => (
-            <button key={v} type="button" aria-pressed={receive === v} onClick={() => setReceive(v)}>
+          {Object.entries(t.oTopic).map(([v, label]) => (
+            <button key={v} type="button" aria-pressed={topic === v} onClick={() => setTopic(v)}>
               {label}
             </button>
           ))}
-        </div>
-
-        <div className="vf-total">
-          <span>
-            {t.oTotal} · {t.oPairs(items.length)} · {t.vat}
-          </span>
-          <b>฿{fmt(total)}</b>
         </div>
 
         {sent === 'ask' && (
@@ -180,7 +164,7 @@ export function OrderSheet() {
           onClick={() => toLine(false)}
         >
           <LineGlyph />
-          {!ON_PHONE ? t.oSendPc : receive === 'ask' ? t.oSendAsk : t.oSend}
+          {!ON_PHONE ? t.oSendPc : t.oSend}
         </a>
         {ON_PHONE && <p className="vf-sendhint">{t.oSendHint}</p>}
 
@@ -243,16 +227,14 @@ export function OrderSheet() {
 }
 
 /**
- * Bottom-right LINE button. With an empty order it opens a chat with a short
- * question already typed; once pairs are added it becomes the order bar with
- * the pair count and total, and opens the order sheet.
+ * Bottom-right LINE button. With nothing picked it opens a chat with a short
+ * question already typed; once pairs are picked it becomes a bar with the
+ * number of pairs (no amount), and opens the inquiry sheet.
  */
 export default function OrderBar() {
   const { t, lang } = useLang();
   const { items, open, setOpen } = useOrder();
   const ref = useRef(null);
-  const total = items.reduce((a, it) => a + it.price, 0);
-
   // A small bump whenever a pair is added, so the bar is noticed.
   useEffect(() => {
     const el = ref.current;
@@ -268,8 +250,7 @@ export default function OrderBar() {
         !open && (
           <button type="button" ref={ref} className="vf-bar" onClick={() => setOpen(true)}>
             <span className="vf-bar__sum">
-              <b>{t.oPairs(items.length)}</b>
-              <span>฿{fmt(total)}</span>
+              <span>{t.oSelected(items.length)}</span>
             </span>
             <span className="vf-bar__cta">
               <LineGlyph />

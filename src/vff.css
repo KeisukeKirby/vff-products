@@ -564,3 +564,9 @@ html:lang(ja) body { line-height: 1.6; }
 .lu-actions .vf-order { flex: 1.35 1 0; white-space: nowrap; font-size: 13px; }
 .lu-cath b { min-width: 0; }
 @media (max-width: 340px) { .lu-cath i { display: none; } }
+
+/* ---------- 2026-12-30 (5): asking, not ordering ---------- */
+.vf-bar__sum span { font-family: var(--font-body); font-size: 15px; font-weight: 600; }
+.lu-foot .vf-legend__time { display: block; width: auto; margin: 6px 0 0; }
+/* the page keeps the place itself when Men's / Women's changes (Lineup.jsx keepPlace) */
+html, body { overflow-anchor: none; }

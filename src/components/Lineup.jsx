@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { track } from '@vercel/analytics';
 import DATA from '../data/lineup.json';
 import { useLang } from '../lib/i18n';
@@ -16,6 +16,9 @@ import './Lineup.css';
 const CATS = ['running', 'outdoor', 'training', 'lifestyle'];
 // A model can sit in more than one category (V-Soul: Training and Lifestyle).
 const inCat = (m, cat) => (m.cats || [m.cat]).includes(cat);
+// The model a category opens with, where the owner chose one.
+const LEAD = { lifestyle: 'vsoul' };
+const byLead = (cat) => (a, b) => (b.m.id === LEAD[cat]) - (a.m.id === LEAD[cat]) || hasWorn(b.items) - hasWorn(a.items);
 const GENDER_ROWS = ['M', 'W', 'U'];
 
 const gLabel = (t, g) => (g === 'M' ? t.men : g === 'W' ? t.women : t.unisex);
@@ -236,7 +239,7 @@ function Card({ m, rows, item, size, onSelect, onSize, onOpen, t, lang }) {
   const [nudge, setNudge] = useState(false);
   const copy = m.copy[lang];
   return (
-    <article className="lu-card">
+    <article className="lu-card" data-m={m.id}>
       <button className="lu-photo" onClick={onOpen} aria-label={`${m.name} — ${t.details}`}>
         <Img src={item.cw.side} alt={`${m.name} ${item.cw.colour}`} t={t} />
         {item.cw.isNew && <span className="vf-badge">{t.badgeNew}</span>}
@@ -560,6 +563,7 @@ export default function Lineup() {
     setBackTo(null);
   };
   const listRef = useRef(null);
+  const place = useRef(null); // what to keep in place across a Men's / Women's change
 
   // Header plus whatever is pinned under it: on computers the type tiles and
   // the filter bar, on phones the filter bar and the row of types below it.
@@ -654,8 +658,8 @@ export default function Lineup() {
         .filter((x) => inCat(x.m, cat))
         .map((x) => ({ m: x.m, items: x.items.filter((it) => keep(x.m, it)) }))
         .filter((x) => x.items.length)
-        // Models that have photos of the shoe being worn come first.
-        .sort((a, b) => hasWorn(b.items) - hasWorn(a.items)),
+        // The category's lead model, then models that have photos of the shoe being worn.
+        .sort(byLead(cat)),
     })).filter((x) => x.list.length);
   }, [models, g, ch, q, t]);
 
@@ -683,6 +687,42 @@ export default function Lineup() {
       if (top < barBottom) window.scrollTo({ top: top + window.scrollY - barBottom - 8, behavior: 'smooth' });
     });
 
+  // Men's / Women's changes the list in place: the model being looked at stays
+  // where it is on screen. If that model has no pairs for the choice, its
+  // category does; if the category is gone too, the list starts under the bar.
+  const keepPlace = (v) => {
+    const line = pinned();
+    const list = listRef.current;
+    if (!list || list.getBoundingClientRect().top >= line) {
+      setG(v);
+      return;
+    }
+    // The model being looked at: the first card that reaches a good way below the pinned bar.
+    const mark = line + (window.innerHeight - line) * 0.35;
+    const cards = [...list.querySelectorAll('.lu-card')];
+    const at = cards.findIndex((c) => c.getBoundingClientRect().bottom > mark);
+    const top = at < 0 ? null : cards[at].getBoundingClientRect().top;
+    // It, then the models after it, in case it has no pairs for the new choice.
+    const next = at < 0 ? [] : cards.slice(at).map((c) => [c.closest('.lu-cat').id, c.dataset.m]);
+    place.current = { next, top, line };
+    setG(v);
+  };
+  // Runs with the new list in the page and before it is painted, so nothing is seen to move.
+  useLayoutEffect(() => {
+    const p = place.current;
+    place.current = null;
+    const list = listRef.current;
+    if (!p || !list) return;
+    for (const [cat, m] of p.next) {
+      const el = document.querySelector(`#${cat} .lu-card[data-m="${m}"]`);
+      if (el) {
+        window.scrollBy({ top: el.getBoundingClientRect().top - p.top, behavior: 'instant' });
+        return;
+      }
+    }
+    window.scrollBy({ top: list.getBoundingClientRect().top - p.line - 12, behavior: 'instant' });
+  }, [g]);
+
   // The categories at the top of the page follow Men's / Women's: their photo,
   // their count and whether they are there at all. Stock filter and search do not change them.
   const index = useMemo(
@@ -693,7 +733,7 @@ export default function Lineup() {
           .filter((x) => inCat(x.m, cat))
           .map((x) => ({ m: x.m, items: x.items.filter((it) => gMatch(it.g, g)) }))
           .filter((x) => x.items.length)
-          .sort((a, b) => hasWorn(b.items) - hasWorn(a.items)),
+          .sort(byLead(cat)),
       })).filter((x) => x.list.length),
     [models, g],
   );
@@ -766,10 +806,7 @@ export default function Lineup() {
               <button
                 key={v}
                 aria-pressed={g === v}
-                onClick={() => {
-                  setG(v);
-                  refocus();
-                }}
+                onClick={() => keepPlace(v)}
               >
                 {label}
               </button>
@@ -820,9 +857,6 @@ export default function Lineup() {
             {ICON.online}
             <span>{t.ch.online}</span>
           </li>
-          <li className="vf-legend__time">
-            {t.stUpdated}: {updated}
-          </li>
         </ul>
 
         <div ref={listRef}>
@@ -864,7 +898,12 @@ export default function Lineup() {
           )}
         </div>
 
-        <p className="lu-foot">{t.foot}</p>
+        <p className="lu-foot">
+          {t.foot}
+          <span className="vf-legend__time">
+            {t.stUpdated}: {updated}
+          </span>
+        </p>
       </div>
 
       {open &&

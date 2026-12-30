@@ -1,7 +1,7 @@
 import { CONTACT } from '../data/stores';
 
-// LINE order: the customer builds the order on the page and we open the
-// official account's chat with the whole message already typed in.
+// LINE inquiry: the customer picks pairs on the page and we open the official
+// account's chat with the question already typed in. The page does not take orders.
 // https://developers.line.biz/en/docs/messaging-api/using-line-url-scheme/#sending-text-messages
 
 export const fmt = (n) => n.toLocaleString('en-US');
@@ -12,8 +12,8 @@ export const NOT_SURE = 'ns';
 // The message stays in English so every staff member can read it; the first
 // line is in the customer's language so staff know which language to reply in.
 const HELLO = {
-  en: 'Hello, I would like to order:',
-  th: 'สวัสดีค่ะ/ครับ ต้องการสั่งซื้อสินค้าตามนี้',
+  en: 'Hello, I would like to ask about:',
+  th: 'สวัสดีค่ะ/ครับ ขอสอบถามสินค้าตามนี้',
 };
 const ASK = {
   en: 'Hello, I have a question about',
@@ -28,33 +28,23 @@ const CHANNEL = {
   sd: 'Siam Discovery',
   online: 'Online',
 };
-export const RECEIVE = {
+export const TOPIC = {
+  stock: 'Stock and size',
+  tryon: 'Trying on at a store',
   delivery: 'Delivery',
-  pickup: 'Pick up at a store',
-  undecided: 'To decide in chat',
-  ask: 'I have a question first',
-};
-// For customers who want to ask before ordering: staff see at once it is not an order yet.
-const HELLO_ASK = {
-  en: 'Hello, I have a question before ordering:',
-  th: 'สวัสดีค่ะ/ครับ ขอสอบถามก่อนสั่งซื้อสินค้าตามนี้',
+  other: 'Something else',
 };
 
-export function orderMessage(items, { receive = 'undecided', lang = 'en' } = {}) {
-  const ask = receive === 'ask';
-  const hello = ask ? HELLO_ASK : HELLO;
-  const lines = [`[${ask ? 'QUESTION' : 'ORDER'}] Vibram FiveFingers`, hello[lang] || hello.en, ''];
+export function orderMessage(items, { topic = 'stock', lang = 'en' } = {}) {
+  const lines = ['[INQUIRY] Vibram FiveFingers', HELLO[lang] || HELLO.en, ''];
   items.forEach((it, i) => {
     if (i) lines.push('');
     lines.push(`${i + 1}) ${it.model} - ${it.colour}`);
-    lines.push(`   ${G[it.g]} ${it.size === NOT_SURE ? 'size: not sure, please advise' : `EU ${it.size}`} / THB ${fmt(it.price)}`);
+    lines.push(`   ${G[it.g]} ${it.size === NOT_SURE ? 'size: not sure, please advise' : `EU ${it.size}`}`);
     if (it.channels?.length) lines.push(`   Stock: ${it.channels.map((c) => CHANNEL[c]).join(', ')}`);
   });
-  const total = items.reduce((a, it) => a + it.price, 0);
   lines.push('');
-  lines.push(`Total: THB ${fmt(total)} (${items.length} pair${items.length === 1 ? '' : 's'}, VAT included)`);
-  lines.push('');
-  lines.push(`Receive: ${RECEIVE[receive]}`);
+  lines.push(`Asking about: ${TOPIC[topic]}`);
   lines.push('(sent from the product page)');
   return lines.join('\n');
 }
