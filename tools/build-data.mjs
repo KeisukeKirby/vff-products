@@ -51,13 +51,13 @@ const MODELS = [
   { name: 'Scramkey', cat: 'outdoor', use: 'trek' },
   { name: 'V-Trek', cat: 'outdoor', use: 'trek' },
   { name: 'Spidrwalk', cat: 'outdoor', use: 'water' },
-  { name: 'Breezandal', cat: 'outdoor', use: 'casual' },
-  { name: 'V-Alpha', cat: 'outdoor', use: 'casual' },
+  { name: 'Breezandal', cat: 'outdoor', also: ['lifestyle'], use: 'casual' },
+  { name: 'V-Alpha', cat: 'outdoor', also: ['lifestyle'], use: 'casual' },
   { name: 'Groundsplay LS', cat: 'training', use: 'gym' },
   { name: 'Groundsplay', cat: 'training', use: 'gym' },
   { name: 'KSO EVO', cat: 'training', use: 'gym' },
   { name: 'V-Train 2.0', cat: 'training', use: 'gym' },
-  // V-Soul is listed under both Training and Lifestyle.
+  // `also`: a model listed under a second category as well.
   { name: 'V-Soul', cat: 'training', also: ['lifestyle'], use: 'studio' },
   { name: 'Graspifier', cat: 'training', use: 'studio' },
 ];

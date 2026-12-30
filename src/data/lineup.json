@@ -1076,7 +1076,8 @@
    "name": "Breezandal",
    "cat": "outdoor",
    "cats": [
-    "outdoor"
+    "outdoor",
+    "lifestyle"
    ],
    "use": "casual",
    "price": 5980,
@@ -1227,7 +1228,8 @@
    "name": "V-Alpha",
    "cat": "outdoor",
    "cats": [
-    "outdoor"
+    "outdoor",
+    "lifestyle"
    ],
    "use": "casual",
    "price": 5980,
