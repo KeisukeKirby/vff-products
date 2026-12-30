@@ -3,7 +3,7 @@ import { track } from '@vercel/analytics';
 import DATA from '../data/lineup.json';
 import { useLang } from '../lib/i18n';
 import { HEADER_OFFSET } from '../lib/nav';
-import { NOT_SURE, askMessage, fmt, lineCopy, lineUrl } from '../lib/order';
+import { NOT_SURE, fmt } from '../lib/order';
 import { useOrder } from '../lib/orderStore';
 import { CH, STORE_CH, availability, channelsOf, inStore, useStock } from '../lib/stock';
 import Modal from './Modal';
@@ -452,18 +452,6 @@ function Detail({ m, rows, item, size, onSelect, onSize, onClose, onChart, t, la
               <button type="button" onClick={onChart}>
                 {t.sizeGuide}
               </button>
-              <a
-                href={lineUrl(askMessage({ model: m.name, colour: cw.colour, g: item.g, lang }))}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => {
-                  lineCopy(askMessage({ model: m.name, colour: cw.colour, g: item.g, lang }), lang);
-                  track('line_ask', { model: m.name, from: 'detail' });
-                }}
-              >
-                <LineGlyph />
-                {t.askModel}
-              </a>
             </div>
           </div>
 
