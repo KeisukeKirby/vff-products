@@ -178,7 +178,7 @@ WORN = {
     "vrun_figivoryagreen": [(_S, 55), (_S, 58), (_S, 60), (_X, "s216")],
     "vrun_totalblack": [(_S, 43), (_S, 32)],
     "vrun_totalivory": [(_S, 23), (_S, 24), (_S, 25)],
-    "trailope_deeplake": [(_X, "s333"), (_W, 35), (_W, 34)],
+    "trailope_deeplake": [(_W, 35), (_W, 34)],  # Marketing row 333 is the same photo as W35
     "trailopewp_brownblack": [(_L, 51), (_L, 50), (_L, 57)],
     "scramkey_black": [(_V, 297), (_X, "s300"), (_W, 17), (_W, 16)],
     "vtrek_blackblack": [(_W, 13)],
