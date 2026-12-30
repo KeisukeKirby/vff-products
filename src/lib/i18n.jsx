@@ -179,7 +179,7 @@ const STR = {
         'Yes. Tap a size to see which of our Bangkok stores has it on the shelf: K Village, Paradise Park, Central Chidlom, Central Ladprao or Siam Discovery. Our staff will help you with the fit.',
       ],
       [
-        'New to FiveFingers?',
+        'How to start barefoot shoes?',
         'Start with short walks and build up gradually as your feet get used to moving freely. Tell us on LINE what you want to use them for and we will point you to a model.',
       ],
     ],
@@ -352,7 +352,7 @@ const STR = {
         'ได้ แตะที่ไซซ์เพื่อดูว่ามีที่สาขาไหนในกรุงเทพฯ: K Village, Paradise Park, Central Chidlom, Central Ladprao หรือ Siam Discovery พนักงานจะช่วยดูเรื่องความพอดีให้',
       ],
       [
-        'เพิ่งเริ่มใส่ FiveFingers?',
+        'เริ่มใส่รองเท้าแบร์ฟุตอย่างไร?',
         'เริ่มจากการเดินระยะสั้นๆ แล้วค่อยๆ เพิ่ม ให้เท้าคุ้นกับการเคลื่อนไหวอย่างอิสระ บอกเราทาง LINE ว่าต้องการใช้ทำอะไร เราจะแนะนำรุ่นให้',
       ],
     ],

@@ -499,3 +499,19 @@ html:lang(ja) body { line-height: 1.6; }
   .vf-idx__cat i { grid-row: 4; grid-column: 2; align-self: start; justify-self: start; }
 }
 @media (min-width: 761px) { .vf-how__art { aspect-ratio: 16 / 9; padding: 5% 12%; gap: 7%; } .vf-how__art img { width: 56%; } .vf-how__steps li + li::before { top: calc((100% - 60px) / 2); } }
+
+/* ---------- 2026-12-30 (2): menu always in the header, no burger; gender filter up front ---------- */
+@media (max-width: 1023px) {
+  .header__inner { height: auto; flex-wrap: wrap; row-gap: 0; padding-top: 10px; }
+  .header__nav { display: flex; order: 3; flex: 1 1 100%; margin: 4px 0 0; gap: 14px; justify-content: space-between; overflow-x: auto; scrollbar-width: none; }
+  .header__nav::-webkit-scrollbar { display: none; }
+  .header__nav a { font-size: 13px; padding-block: 8px 6px; }
+}
+.vf-idx { padding-bottom: 6px; }
+.lu-seg--g button { font-size: 14.5px; font-weight: 600; padding: 7px 18px; color: var(--lu-ink); }
+@media (max-width: 640px) {
+  .lu-bar { flex-wrap: wrap; }
+  .lu-bar .lu-seg--g { flex: 1 1 0; display: flex; }
+  .lu-bar .lu-seg--g button { flex: 1 1 0; padding: 9px 6px; font-size: 15px; text-align: center; }
+  .lu-bar .vf-fbtn { min-height: 44px; }
+}

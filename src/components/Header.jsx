@@ -17,7 +17,6 @@ function LangSwitch() {
 
 export default function Header() {
   const { t } = useLang();
-  const [open, setOpen] = useState(false);
   const [active, setActive] = useState('');
 
   useEffect(() => {
@@ -35,15 +34,7 @@ export default function Header() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  useEffect(() => {
-    document.body.style.overflow = open ? 'hidden' : '';
-    return () => {
-      document.body.style.overflow = '';
-    };
-  }, [open]);
-
   const go = (e, id) => {
-    setOpen(false);
     scrollToId(e, id);
   };
 
@@ -74,30 +65,10 @@ export default function Header() {
 
           <div className="header__actions">
             <LangSwitch />
-            <button
-              className={`burger${open ? ' is-open' : ''}`}
-              onClick={() => setOpen((v) => !v)}
-              aria-label={open ? 'Close menu' : 'Open menu'}
-              aria-expanded={open}
-            >
-              <span />
-              <span />
-              <span />
-            </button>
           </div>
         </div>
       </header>
 
-      <div className={`drawer${open ? ' is-open' : ''}`}>
-        <nav aria-label="Mobile">
-          {NAV.map(({ id, key }) => (
-            <a key={id} href={`#${id}`} onClick={(e) => go(e, id)}>
-              {t[key]}
-            </a>
-          ))}
-        </nav>
-        <LangSwitch />
-      </div>
     </>
   );
 }

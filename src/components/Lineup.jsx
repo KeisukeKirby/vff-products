@@ -230,11 +230,11 @@ export const LineGlyph = () => (
   </svg>
 );
 
-function Card({ m, rows, item, size, onSelect, onSize, onOpen, flash, t, lang }) {
+function Card({ m, rows, item, size, onSelect, onSize, onOpen, t, lang }) {
   const [nudge, setNudge] = useState(false);
   const copy = m.copy[lang];
   return (
-    <article className={`lu-card${flash ? ' is-flash' : ''}`} id={`m-${m.id}`}>
+    <article className="lu-card">
       <button className="lu-photo" onClick={onOpen} aria-label={`${m.name} — ${t.details}`}>
         <Img src={item.cw.side} alt={`${m.name} ${item.cw.colour}`} t={t} />
         {item.cw.isNew && <span className="vf-badge">{t.badgeNew}</span>}
@@ -543,7 +543,6 @@ export default function Lineup() {
   const stock = useStock();
   const [g, setG] = useState('all');
   const [ch, setCh] = useState('all');
-  const [type, setType] = useState('all');
   const [q, setQ] = useState('');
   const [sel, setSel] = useState({}); // model id -> { id: colourway, g }
   const [size, setSize] = useState({}); // model id -> EU size
@@ -551,7 +550,6 @@ export default function Lineup() {
   const [chart, setChart] = useState(false);
   const [backTo, setBackTo] = useState(null);
   const [more, setMore] = useState(false); // phone: stock filter and search, behind the Filter button
-  const [flash, setFlash] = useState(null);
   const closeChart = () => {
     setChart(false);
     if (backTo) setOpenId(backTo);
@@ -604,7 +602,7 @@ export default function Lineup() {
       const hay = `${m.name} ${it.cw.colour} ${t.use[m.use]} ${t.cat[m.cat]} ${gLabel(t, it.g)}`.toLowerCase();
       return words.every((w) => hay.includes(w));
     };
-    return CATS.filter((cat) => type === 'all' || cat === type).map((cat) => ({
+    return CATS.map((cat) => ({
       cat,
       list: models
         .filter((x) => x.m.cat === cat)
@@ -613,7 +611,7 @@ export default function Lineup() {
         // Models that have photos of the shoe being worn come first.
         .sort((a, b) => hasWorn(b.items) - hasWorn(a.items)),
     })).filter((x) => x.list.length);
-  }, [models, g, ch, type, q, t]);
+  }, [models, g, ch, q, t]);
 
   usePeek(listRef, [groups]);
 
@@ -649,10 +647,9 @@ export default function Lineup() {
     [models],
   );
   // Jumping from the index clears the filters first, so the target is on the page.
-  const jump = (id, modelId) => {
+  const jump = (id) => {
     setG('all');
     setCh('all');
-    setType('all');
     setQ('');
     track('index_jump', { to: id });
     requestAnimationFrame(() =>
@@ -663,10 +660,6 @@ export default function Lineup() {
         const header = document.querySelector('.header');
         const off = (header ? header.offsetHeight : HEADER_OFFSET) + (bar ? bar.offsetHeight : 0) + 12;
         window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - off, behavior: 'smooth' });
-        if (modelId) {
-          setFlash(modelId);
-          setTimeout(() => setFlash((f) => (f === modelId ? null : f)), 2200);
-        }
       }),
     );
   };
@@ -687,8 +680,6 @@ export default function Lineup() {
     ['M', t.men],
     ['W', t.women],
   ];
-  // Only the types that have something in stock right now.
-  const TYPES = [['all', t.fAllTypes], ...CATS.filter((c) => models.some((x) => x.m.cat === c)).map((c) => [c, t.cat[c]])];
   const CHANNELS = [
     ['all', t.fAll, null],
     ['kv', t.fStore, ICON.kv],
@@ -719,21 +710,6 @@ export default function Lineup() {
               </button>
             ))}
           </div>
-          {index.map(({ cat, list }) => (
-            <div className="vf-idx__row" key={cat}>
-              <h3>{t.cat[cat]}</h3>
-              <div className="vf-idx__models">
-                {list.map(({ m, items }) => (
-                  <button key={m.id} type="button" onClick={() => jump(`m-${m.id}`, m.id)}>
-                    <span>
-                      <Img src={items[0].cw.side} t={t} />
-                    </span>
-                    <b>{m.name}</b>
-                  </button>
-                ))}
-              </div>
-            </div>
-          ))}
         </nav>
 
         <div className={`lu-bar${more ? ' is-more' : ''}`} role="toolbar">
@@ -769,20 +745,6 @@ export default function Lineup() {
                 }}
               >
                 {icon}
-                {label}
-              </button>
-            ))}
-          </div>
-          <div className="lu-seg lu-seg--type">
-            {TYPES.map(([v, label]) => (
-              <button
-                key={v}
-                aria-pressed={type === v}
-                onClick={() => {
-                  setType(v);
-                  refocus();
-                }}
-              >
                 {label}
               </button>
             ))}
@@ -827,7 +789,6 @@ export default function Lineup() {
                         size={sizeOf(m, item)}
                         // A colour only changes the card; the details open from the photo or the buttons.
                         onSelect={(it) => select(m, it)}
-                        flash={flash === m.id}
                         onSize={(s) => chooseSize(m, s)}
                         onOpen={() => {
                           setOpenId(m.id);

@@ -22,6 +22,7 @@ export function scrollToId(e, id) {
   }
   const el = document.getElementById(id);
   if (!el) return;
-  const y = el.getBoundingClientRect().top + window.scrollY - HEADER_OFFSET;
+  const header = document.querySelector('.header');
+  const y = el.getBoundingClientRect().top + window.scrollY - (header ? header.offsetHeight + 8 : HEADER_OFFSET);
   window.scrollTo({ top: y, behavior: 'smooth' });
 }
