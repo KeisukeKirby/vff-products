@@ -515,3 +515,23 @@ html:lang(ja) body { line-height: 1.6; }
   .lu-bar .lu-seg--g button { flex: 1 1 0; padding: 9px 6px; font-size: 15px; text-align: center; }
   .lu-bar .vf-fbtn { min-height: 44px; }
 }
+
+/* ---------- 2026-12-30 (3): what stays pinned ---------- */
+/* computers: the type tiles and the filter bar stay under the header together */
+.vf-stick { display: contents; }
+.vf-types { display: none; }
+.vf-idx__cat[aria-current='true'] { border-color: var(--lu-ink); box-shadow: 0 0 0 1px var(--lu-ink); }
+@media (min-width: 641px) {
+  .vf-stick { display: block; position: sticky; top: var(--vf-hdr, 92px); z-index: 5; background: var(--lu-bg); padding-top: 10px; }
+  .vf-stick .lu-bar { position: static; margin-top: 10px; border-top: 0; }
+  .vf-idx { padding-bottom: 0; }
+  .vf-idx__top { margin-bottom: 2px; }
+  .vf-idx__catimg { aspect-ratio: auto; height: 84px; }
+}
+/* phones: once the bar is pinned, the types appear as a row of words under it */
+@media (max-width: 640px) {
+  .lu-bar.is-stuck .vf-types { position: absolute; left: 0; right: 0; top: 100%; display: flex; gap: 2px; padding: 4px 3px; background: var(--lu-sunk); border-bottom: 1px solid var(--lu-line); box-shadow: 0 6px 12px rgba(20, 30, 22, .08); }
+  .vf-types button { flex: 1 1 0; border: 0; background: transparent; padding: 8px 4px; border-radius: 6px; font-size: 13.5px; color: var(--lu-muted); cursor: pointer; white-space: nowrap; }
+  .vf-types button[aria-pressed='true'] { background: var(--lu-ink); color: #fff; font-weight: 600; }
+  .lu-bar { margin-top: 12px; }
+}

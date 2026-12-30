@@ -549,6 +549,8 @@ export default function Lineup() {
   const [openId, setOpenId] = useState(null);
   const [chart, setChart] = useState(false);
   const [backTo, setBackTo] = useState(null);
+  const [stuck, setStuck] = useState(false); // the filter bar has reached the header
+  const [here, setHere] = useState(null); // type whose models are on screen
   const [more, setMore] = useState(false); // phone: stock filter and search, behind the Filter button
   const closeChart = () => {
     setChart(false);
@@ -556,6 +558,48 @@ export default function Lineup() {
     setBackTo(null);
   };
   const listRef = useRef(null);
+
+  // Header plus whatever is pinned under it: on computers the type tiles and
+  // the filter bar, on phones the filter bar and the row of types below it.
+  const pinned = () => {
+    const header = document.querySelector('.header');
+    const wrap = document.querySelector('.vf-stick');
+    const bar = document.querySelector('.lu-bar');
+    const h = header ? header.offsetHeight : HEADER_OFFSET;
+    if (wrap && getComputedStyle(wrap).position === 'sticky') return h + wrap.offsetHeight;
+    return h + (bar ? bar.offsetHeight : 0) + 46;
+  };
+
+  // Which type is on screen, and whether the bar is pinned yet.
+  useEffect(() => {
+    let raf = 0;
+    const read = () => {
+      raf = 0;
+      const header = document.querySelector('.header');
+      const h = header ? header.offsetHeight : HEADER_OFFSET;
+      const bar = document.querySelector('.lu-bar');
+      setStuck(!!bar && Math.floor(bar.getBoundingClientRect().top) <= h);
+      const line = pinned() + 60;
+      let cur = null;
+      for (const c of CATS) {
+        const el = document.getElementById(`lineup-${c}`);
+        if (el && el.getBoundingClientRect().top <= line) cur = c;
+      }
+      const list = listRef.current;
+      setHere(list && list.getBoundingClientRect().bottom > line ? cur : null);
+    };
+    const on = () => {
+      if (!raf) raf = requestAnimationFrame(read);
+    };
+    read();
+    window.addEventListener('scroll', on, { passive: true });
+    window.addEventListener('resize', on);
+    return () => {
+      window.removeEventListener('scroll', on);
+      window.removeEventListener('resize', on);
+      cancelAnimationFrame(raf);
+    };
+  }, []);
 
   // The filter bar sticks right under the header, whatever height the header has.
   useEffect(() => {
@@ -632,7 +676,7 @@ export default function Lineup() {
       const list = listRef.current;
       const bar = document.querySelector('.lu-bar');
       if (!list || !bar) return;
-      const barBottom = bar.getBoundingClientRect().bottom;
+      const barBottom = pinned();
       const top = list.getBoundingClientRect().top;
       if (top < barBottom) window.scrollTo({ top: top + window.scrollY - barBottom - 8, behavior: 'smooth' });
     });
@@ -656,10 +700,7 @@ export default function Lineup() {
       requestAnimationFrame(() => {
         const el = document.getElementById(id);
         if (!el) return;
-        const bar = document.querySelector('.lu-bar');
-        const header = document.querySelector('.header');
-        const off = (header ? header.offsetHeight : HEADER_OFFSET) + (bar ? bar.offsetHeight : 0) + 12;
-        window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - off, behavior: 'smooth' });
+        window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - pinned() - 12, behavior: 'smooth' });
       }),
     );
   };
@@ -698,9 +739,11 @@ export default function Lineup() {
               {stats.m} {t.stModels} · {stats.c} {t.stColours} · ฿{fmt(stats.lo)}–{fmt(stats.hi)}
             </p>
           </div>
+        </nav>
+        <div className="vf-stick">
           <div className="vf-idx__cats">
             {index.map(({ cat, list }) => (
-              <button key={cat} type="button" className="vf-idx__cat" onClick={() => jump(`lineup-${cat}`)}>
+              <button key={cat} type="button" className="vf-idx__cat" aria-current={here === cat ? 'true' : undefined} onClick={() => jump(`lineup-${cat}`)}>
                 <span className="vf-idx__catimg">
                   <Img src={list[0].items[0].cw.side} t={t} eager />
                 </span>
@@ -710,9 +753,8 @@ export default function Lineup() {
               </button>
             ))}
           </div>
-        </nav>
 
-        <div className={`lu-bar${more ? ' is-more' : ''}`} role="toolbar">
+        <div className={`lu-bar${stuck ? ' is-stuck' : ''}${more ? ' is-more' : ''}`} role="toolbar">
           <div className="lu-seg lu-seg--g">
             {GENDERS.map(([v, label]) => (
               <button
@@ -753,6 +795,14 @@ export default function Lineup() {
             <input type="search" value={q} placeholder={t.search} aria-label={t.search} onChange={(e) => setQ(e.target.value)} />
           </label>
           <span className="lu-count">{t.count(nM, nC)}</span>
+          <div className="vf-types">
+            {index.map(({ cat }) => (
+              <button key={cat} type="button" aria-pressed={here === cat} onClick={() => jump(`lineup-${cat}`)}>
+                {t.cat[cat]}
+              </button>
+            ))}
+          </div>
+        </div>
         </div>
 
         <ul className="vf-legend" aria-label={t.availability}>
