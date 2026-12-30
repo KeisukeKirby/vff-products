@@ -3,7 +3,7 @@ import { track } from '@vercel/analytics';
 import Modal from './Modal';
 import { CONTACT } from '../data/stores';
 import { useLang } from '../lib/i18n';
-import { NOT_SURE, ON_PHONE, askMessage, lineCopy, lineMessageUrl, lineUrl, orderMessage } from '../lib/order';
+import { NOT_SURE, ON_PHONE, askMessage, fmt, lineCopy, lineMessageUrl, lineUrl, orderMessage } from '../lib/order';
 import QrCode from './QrCode';
 import { lineKey, useOrder } from '../lib/orderStore';
 import { ICON, LineGlyph } from './Lineup';
@@ -103,6 +103,7 @@ export function OrderSheet() {
                   </ul>
                 </div>
                 <div className="vf-sheet__price">
+                  <b>฿{fmt(it.price)}</b>
                   <button type="button" className="iq-remove" onClick={() => remove(lineKey(it))}>
                     {t.oRemove}
                   </button>
