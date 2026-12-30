@@ -535,3 +535,32 @@ html:lang(ja) body { line-height: 1.6; }
   .vf-types button[aria-pressed='true'] { background: var(--lu-ink); color: #fff; font-weight: 600; }
   .lu-bar { margin-top: 12px; }
 }
+
+/* ---------- 2026-12-30 (4): the page is a catalogue by category ---------- */
+/* where a category starts: a black band across the page, not a line of text */
+.lu-cat { margin-top: 56px; }
+.lu-cat:first-child { margin-top: 26px; }
+.lu-cath { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 14px; margin: 0 0 16px; padding: 16px 20px; border-radius: 10px; background: var(--lu-ink); color: #fff; }
+.lu-cath b { grid-column: 1; font-size: 40px; font-weight: 700; line-height: 1; letter-spacing: .05em; }
+.lu-cath small { grid-column: 1; font-size: 13.5px; color: rgba(255, 255, 255, .72); }
+.lu-cath i { grid-column: 2; grid-row: 1 / span 2; padding: 4px 12px; border: 1px solid rgba(255, 255, 255, .45); border-radius: 999px; font-family: var(--font-body); font-style: normal; font-size: 12.5px; font-weight: 600; letter-spacing: 0; text-transform: none; white-space: nowrap; }
+@media (max-width: 640px) {
+  .lu-cat { margin-top: 44px; }
+  .lu-cath { padding: 14px 16px; }
+  .lu-cath b { font-size: 34px; }
+  /* four categories across */
+  .vf-idx__cats { gap: 5px; }
+  .vf-idx__cat b { padding: 0 6px; font-size: 14.5px; letter-spacing: .01em; }
+  .vf-idx__cat i { margin: 4px 6px 0; padding: 1px 6px; font-size: 10.5px; }
+  .vf-idx__cat i::after { content: none; }
+  .vf-types button { font-size: 13px; padding: 8px 2px; }
+}
+/* the LINE order is there for those who want it, without leading the card */
+.lu-actions .lu-more { order: 1; flex: 1 1 0; background: var(--lu-ink); color: #fff; font-weight: 600; font-size: 14px; }
+.lu-actions .vf-order { order: 2; flex: 1 1 0; background: #fff; color: var(--vf-line-green-dark) !important; border-color: var(--lu-line); font-weight: 600; font-size: 13.5px; padding-inline: 10px; }
+.lu-actions .vf-order:hover { background: #fff; border-color: var(--vf-line-green); }
+.lu-actions .vf-order.is-added { border-color: var(--vf-line-green); }
+@media (hover: none) and (pointer: coarse) { .vf-order:not(.is-added) { animation: none; } }
+.lu-actions .vf-order { flex: 1.35 1 0; white-space: nowrap; font-size: 13px; }
+.lu-cath b { min-width: 0; }
+@media (max-width: 340px) { .lu-cath i { display: none; } }

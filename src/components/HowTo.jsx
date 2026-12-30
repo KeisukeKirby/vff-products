@@ -55,11 +55,12 @@ const ART = [
 ];
 
 /** "Order in three steps", then the size guide: the two things a first-time buyer needs. */
-export default function HowTo() {
+export default function HowTo({ part }) {
   const { t, lang } = useLang();
   const [chart, setChart] = useState(false);
   return (
     <>
+      {part === 'how' && (
       <section className="section vf-how" id="how">
         <div className="container">
           <h2 className="h-section">{t.howTitle}</h2>
@@ -77,7 +78,9 @@ export default function HowTo() {
           </ol>
         </div>
       </section>
+      )}
 
+      {part === 'size' && (
       <section className="section vf-size" id="size">
         <div className="container vf-size__grid">
           <div>
@@ -107,6 +110,7 @@ export default function HowTo() {
           </button>
         </div>
       </section>
+      )}
 
       <Modal open={chart} onClose={() => setChart(false)} label={t.sizeGuide} wide image>
         <img className="modal__image" src="/img/size-chart.jpg" alt={t.sizeGuide} />

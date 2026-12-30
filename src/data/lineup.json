@@ -4,13 +4,16 @@
   "running",
   "outdoor",
   "training",
-  "walking"
+  "lifestyle"
  ],
  "models": [
   {
    "id": "tieralite",
    "name": "TieraLite",
-   "cat": "walking",
+   "cat": "lifestyle",
+   "cats": [
+    "lifestyle"
+   ],
    "use": "walk",
    "price": 6400,
    "isNew": true,
@@ -136,7 +139,10 @@
   {
    "id": "vibx",
    "name": "Vi-B X",
-   "cat": "walking",
+   "cat": "lifestyle",
+   "cats": [
+    "lifestyle"
+   ],
    "use": "walk",
    "price": 5400,
    "isNew": true,
@@ -239,6 +245,9 @@
    "id": "vrun",
    "name": "V-Run",
    "cat": "running",
+   "cats": [
+    "running"
+   ],
    "use": "road",
    "price": 6280,
    "isNew": false,
@@ -473,6 +482,9 @@
    "id": "trailope",
    "name": "Trailope",
    "cat": "running",
+   "cats": [
+    "running"
+   ],
    "use": "trail",
    "price": 6400,
    "isNew": false,
@@ -586,6 +598,9 @@
    "id": "trailopewp",
    "name": "Trailope WP",
    "cat": "running",
+   "cats": [
+    "running"
+   ],
    "use": "trail",
    "price": 7980,
    "isNew": false,
@@ -681,6 +696,9 @@
    "id": "scramkey",
    "name": "Scramkey",
    "cat": "outdoor",
+   "cats": [
+    "outdoor"
+   ],
    "use": "trek",
    "price": 6400,
    "isNew": false,
@@ -795,6 +813,9 @@
    "id": "vtrek",
    "name": "V-Trek",
    "cat": "outdoor",
+   "cats": [
+    "outdoor"
+   ],
    "use": "trek",
    "price": 5980,
    "isNew": false,
@@ -898,6 +919,9 @@
    "id": "spidrwalk",
    "name": "Spidrwalk",
    "cat": "outdoor",
+   "cats": [
+    "outdoor"
+   ],
    "use": "water",
    "price": 5980,
    "isNew": false,
@@ -1051,6 +1075,9 @@
    "id": "breezandal",
    "name": "Breezandal",
    "cat": "outdoor",
+   "cats": [
+    "outdoor"
+   ],
    "use": "casual",
    "price": 5980,
    "isNew": false,
@@ -1199,6 +1226,9 @@
    "id": "valpha",
    "name": "V-Alpha",
    "cat": "outdoor",
+   "cats": [
+    "outdoor"
+   ],
    "use": "casual",
    "price": 5980,
    "isNew": false,
@@ -1321,6 +1351,9 @@
    "id": "groundsplayls",
    "name": "Groundsplay LS",
    "cat": "training",
+   "cats": [
+    "training"
+   ],
    "use": "gym",
    "price": 5980,
    "isNew": false,
@@ -1473,6 +1506,9 @@
    "id": "groundsplay",
    "name": "Groundsplay",
    "cat": "training",
+   "cats": [
+    "training"
+   ],
    "use": "gym",
    "price": 6200,
    "isNew": false,
@@ -1564,6 +1600,9 @@
    "id": "ksoevo",
    "name": "KSO EVO",
    "cat": "training",
+   "cats": [
+    "training"
+   ],
    "use": "gym",
    "price": 5200,
    "isNew": false,
@@ -1697,6 +1736,9 @@
    "id": "vtrain20",
    "name": "V-Train 2.0",
    "cat": "training",
+   "cats": [
+    "training"
+   ],
    "use": "gym",
    "price": 6200,
    "isNew": false,
@@ -1781,6 +1823,10 @@
    "id": "vsoul",
    "name": "V-Soul",
    "cat": "training",
+   "cats": [
+    "training",
+    "lifestyle"
+   ],
    "use": "studio",
    "price": 5480,
    "isNew": false,
@@ -2003,6 +2049,9 @@
    "id": "graspifier",
    "name": "Graspifier",
    "cat": "training",
+   "cats": [
+    "training"
+   ],
    "use": "studio",
    "price": 4900,
    "isNew": false,

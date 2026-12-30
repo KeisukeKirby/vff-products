@@ -41,10 +41,10 @@ const PRICE = {
 
 // --- how each model is presented -------------------------------------------
 // Category and "made for" line follow the headings of the category poster.
-const CATS = ['new', 'running', 'outdoor', 'training', 'walking'];
+const CATS = ['new', 'running', 'outdoor', 'training', 'lifestyle'];
 const MODELS = [
-  { name: 'TieraLite', cat: 'walking', use: 'walk' },
-  { name: 'Vi-B X', cat: 'walking', use: 'walk' },
+  { name: 'TieraLite', cat: 'lifestyle', use: 'walk' },
+  { name: 'Vi-B X', cat: 'lifestyle', use: 'walk' },
   { name: 'V-Run', cat: 'running', use: 'road' },
   { name: 'Trailope', cat: 'running', use: 'trail' },
   { name: 'Trailope WP', cat: 'running', use: 'trail' },
@@ -57,7 +57,8 @@ const MODELS = [
   { name: 'Groundsplay', cat: 'training', use: 'gym' },
   { name: 'KSO EVO', cat: 'training', use: 'gym' },
   { name: 'V-Train 2.0', cat: 'training', use: 'gym' },
-  { name: 'V-Soul', cat: 'training', use: 'studio' },
+  // V-Soul is listed under both Training and Lifestyle.
+  { name: 'V-Soul', cat: 'training', also: ['lifestyle'], use: 'studio' },
   { name: 'Graspifier', cat: 'training', use: 'studio' },
 ];
 
@@ -194,6 +195,7 @@ const lineup = MODELS.map((def) => {
     id: slug(def.name),
     name: def.name,
     cat: def.cat,
+    cats: [def.cat, ...(def.also || [])],
     use: def.use,
     price: PRICE[def.name],
     isNew: cw.every((c) => c.isNew),

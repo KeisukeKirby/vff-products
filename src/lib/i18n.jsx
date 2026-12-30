@@ -9,7 +9,7 @@ export const LANGS = [
 
 const STR = {
   en: {
-    announce: 'Order on LINE — delivery in Thailand or pick up at our Bangkok stores',
+    announce: 'Try them on at our Bangkok stores',
     navLineup: 'Lineup',
     navHow: 'How to order',
     navSize: 'Size guide',
@@ -17,9 +17,9 @@ const STR = {
     navFaq: 'FAQ',
     heroBadge: 'Official distributor in Thailand',
     heroTitle: 'Find your FiveFingers',
-    heroLead: 'Live stock by size. Order on LINE.',
-    idxTitle: 'Choose by type',
-    idxModels: (n) => `${n} models`,
+    heroLead: 'Every model we carry, by category.',
+    idxTitle: 'Category',
+    idxModels: (n) => `${n} ${n === 1 ? 'model' : 'models'}`,
     filters: 'Filter',
     heroCta: 'See the lineup',
     heroCta2: 'How to order',
@@ -43,13 +43,13 @@ const STR = {
     search: 'Search model or colour',
     count: (m, c) => `${m} models / ${c} colours`,
     empty: 'Nothing matches. Try another filter.',
-    cat: { new: 'New arrivals', running: 'Running', outdoor: 'Outdoor', training: 'Training', walking: 'Walking' },
+    cat: { new: 'New arrivals', running: 'Running', outdoor: 'Outdoor', training: 'Training', lifestyle: 'Lifestyle' },
     catNote: {
       new: 'New models and colours from the latest shipment',
       running: 'Road and trail',
       outdoor: 'Trek, water and everyday outdoor',
       training: 'Gym, studio, yoga and Pilates',
-      walking: 'City and everyday',
+      lifestyle: 'City and everyday',
     },
     use: {
       road: 'Road running',
@@ -187,7 +187,7 @@ const STR = {
     footAdd: 'Add us on LINE',
   },
   th: {
-    announce: 'สั่งซื้อผ่าน LINE — จัดส่งในประเทศไทย หรือรับที่ร้านของเราในกรุงเทพฯ',
+    announce: 'ลองสวมได้ที่ร้านของเราในกรุงเทพฯ',
     navLineup: 'สินค้า',
     navHow: 'วิธีสั่งซื้อ',
     navSize: 'ตารางไซซ์',
@@ -195,8 +195,8 @@ const STR = {
     navFaq: 'คำถามที่พบบ่อย',
     heroBadge: 'ตัวแทนจำหน่ายอย่างเป็นทางการในประเทศไทย',
     heroTitle: 'เลือก FiveFingers ของคุณ',
-    heroLead: 'สต็อกจริงแยกตามไซซ์ สั่งซื้อทาง LINE',
-    idxTitle: 'เลือกตามประเภท',
+    heroLead: 'ทุกรุ่นที่เรามี แยกตามหมวดหมู่',
+    idxTitle: 'หมวดหมู่',
     idxModels: (n) => `${n} รุ่น`,
     filters: 'ตัวกรอง',
     heroCta: 'ดูสินค้า',
@@ -221,13 +221,13 @@ const STR = {
     search: 'ค้นหารุ่นหรือสี',
     count: (m, c) => `${m} รุ่น / ${c} สี`,
     empty: 'ไม่พบสินค้า ลองเปลี่ยนตัวกรอง',
-    cat: { new: 'สินค้าใหม่', running: 'วิ่ง', outdoor: 'เอาท์ดอร์', training: 'เทรนนิ่ง', walking: 'เดิน' },
+    cat: { new: 'สินค้าใหม่', running: 'วิ่ง', outdoor: 'เอาท์ดอร์', training: 'เทรนนิ่ง', lifestyle: 'ไลฟ์สไตล์' },
     catNote: {
       new: 'รุ่นและสีใหม่จากล็อตล่าสุด',
       running: 'วิ่งถนนและวิ่งเทรล',
       outdoor: 'เดินป่า กิจกรรมทางน้ำ และใส่เที่ยว',
       training: 'ยิม สตูดิโอ โยคะ และพิลาทิส',
-      walking: 'เดินในเมืองและใส่ทุกวัน',
+      lifestyle: 'ใส่ในเมืองและใส่ทุกวัน',
     },
     use: {
       road: 'วิ่งถนน',

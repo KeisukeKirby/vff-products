@@ -3,9 +3,9 @@ import { CONTACT, STORES } from '../data/stores';
 // Section ids, in page order. Labels come from lib/i18n (nav* keys).
 export const NAV = [
   { id: 'lineup', key: 'navLineup' },
-  { id: 'how', key: 'navHow' },
   { id: 'size', key: 'navSize' },
   { id: 'visit', key: 'navStore' },
+  { id: 'how', key: 'navHow' },
   { id: 'faq', key: 'navFaq' },
 ];
 

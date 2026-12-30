@@ -13,7 +13,9 @@ import './Lineup.css';
 // per gender, a detail dialog. What is new here is that the card itself takes
 // the order: sizes are tappable and "Order on LINE" opens the order sheet.
 
-const CATS = ['walking', 'running', 'outdoor', 'training'];
+const CATS = ['running', 'outdoor', 'training', 'lifestyle'];
+// A model can sit in more than one category (V-Soul: Training and Lifestyle).
+const inCat = (m, cat) => (m.cats || [m.cat]).includes(cat);
 const GENDER_ROWS = ['M', 'W', 'U'];
 
 const gLabel = (t, g) => (g === 'M' ? t.men : g === 'W' ? t.women : t.unisex);
@@ -649,7 +651,7 @@ export default function Lineup() {
     return CATS.map((cat) => ({
       cat,
       list: models
-        .filter((x) => x.m.cat === cat)
+        .filter((x) => inCat(x.m, cat))
         .map((x) => ({ m: x.m, items: x.items.filter((it) => keep(x.m, it)) }))
         .filter((x) => x.items.length)
         // Models that have photos of the shoe being worn come first.
@@ -681,18 +683,22 @@ export default function Lineup() {
       if (top < barBottom) window.scrollTo({ top: top + window.scrollY - barBottom - 8, behavior: 'smooth' });
     });
 
-  // The index at the top of the page: every type and model in stock, whatever the filters say.
+  // The categories at the top of the page follow Men's / Women's: their photo,
+  // their count and whether they are there at all. Stock filter and search do not change them.
   const index = useMemo(
     () =>
       CATS.map((cat) => ({
         cat,
-        list: models.filter((x) => x.m.cat === cat).sort((a, b) => hasWorn(b.items) - hasWorn(a.items)),
+        list: models
+          .filter((x) => inCat(x.m, cat))
+          .map((x) => ({ m: x.m, items: x.items.filter((it) => gMatch(it.g, g)) }))
+          .filter((x) => x.items.length)
+          .sort((a, b) => hasWorn(b.items) - hasWorn(a.items)),
       })).filter((x) => x.list.length),
-    [models],
+    [models, g],
   );
-  // Jumping from the index clears the filters first, so the target is on the page.
+  // Jumping to a category keeps Men's / Women's and clears the rest, so the target is on the page.
   const jump = (id) => {
-    setG('all');
     setCh('all');
     setQ('');
     track('index_jump', { to: id });
@@ -824,8 +830,9 @@ export default function Lineup() {
             groups.map(({ cat, list }) => (
               <div className="lu-cat" key={cat} id={`lineup-${cat}`}>
                 <h3 className="lu-cath">
-                  {t.cat[cat]}
+                  <b>{t.cat[cat]}</b>
                   <small>{t.catNote[cat]}</small>
+                  <i>{t.idxModels(list.length)}</i>
                 </h3>
                 <div className="lu-grid">
                   {list.map(({ m, items }) => {
