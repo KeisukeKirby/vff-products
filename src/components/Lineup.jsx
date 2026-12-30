@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { track } from '@vercel/analytics';
 import DATA from '../data/lineup.json';
 import { useLang } from '../lib/i18n';
+import { HEADER_OFFSET } from '../lib/nav';
 import { NOT_SURE, askMessage, fmt, lineCopy, lineUrl } from '../lib/order';
 import { useOrder } from '../lib/orderStore';
 import { CH, STORE_CH, availability, channelsOf, inStore, useStock } from '../lib/stock';
@@ -229,11 +230,11 @@ export const LineGlyph = () => (
   </svg>
 );
 
-function Card({ m, rows, item, size, onSelect, onSize, onOpen, t, lang }) {
+function Card({ m, rows, item, size, onSelect, onSize, onOpen, flash, t, lang }) {
   const [nudge, setNudge] = useState(false);
   const copy = m.copy[lang];
   return (
-    <article className="lu-card">
+    <article className={`lu-card${flash ? ' is-flash' : ''}`} id={`m-${m.id}`}>
       <button className="lu-photo" onClick={onOpen} aria-label={`${m.name} — ${t.details}`}>
         <Img src={item.cw.side} alt={`${m.name} ${item.cw.colour}`} t={t} />
         {item.cw.isNew && <span className="vf-badge">{t.badgeNew}</span>}
@@ -371,6 +372,11 @@ function Detail({ m, rows, item, size, onSelect, onSize, onClose, onChart, t, la
       }}
       onClick={(e) => e.target === ref.current && close()}
     >
+      <button type="button" className="vf-x" onClick={close} aria-label={t.close}>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6l12 12M18 6 6 18" />
+        </svg>
+      </button>
       <div className="lu-dlg">
         <div className="lu-gal">
           <button
@@ -410,9 +416,6 @@ function Detail({ m, rows, item, size, onSelect, onSize, onClose, onChart, t, la
         </div>
 
         <div className="lu-info">
-          <button className="lu-close" onClick={close}>
-            {t.close}
-          </button>
           <div>
             <div className="lu-eyebrow">
               {t.cat[m.cat]} · {t.use[m.use]}
@@ -547,12 +550,24 @@ export default function Lineup() {
   const [openId, setOpenId] = useState(null);
   const [chart, setChart] = useState(false);
   const [backTo, setBackTo] = useState(null);
+  const [more, setMore] = useState(false); // phone: stock filter and search, behind the Filter button
+  const [flash, setFlash] = useState(null);
   const closeChart = () => {
     setChart(false);
     if (backTo) setOpenId(backTo);
     setBackTo(null);
   };
   const listRef = useRef(null);
+
+  // The filter bar sticks right under the header, whatever height the header has.
+  useEffect(() => {
+    const header = document.querySelector('.header');
+    if (!header) return undefined;
+    const set = () => document.documentElement.style.setProperty('--vf-hdr', `${Math.round(header.getBoundingClientRect().height)}px`);
+    set();
+    window.addEventListener('resize', set);
+    return () => window.removeEventListener('resize', set);
+  }, []);
 
   // Every colourway with something to sell, per gender, with its stock attached.
   const models = useMemo(
@@ -624,6 +639,38 @@ export default function Lineup() {
       if (top < barBottom) window.scrollTo({ top: top + window.scrollY - barBottom - 8, behavior: 'smooth' });
     });
 
+  // The index at the top of the page: every type and model in stock, whatever the filters say.
+  const index = useMemo(
+    () =>
+      CATS.map((cat) => ({
+        cat,
+        list: models.filter((x) => x.m.cat === cat).sort((a, b) => hasWorn(b.items) - hasWorn(a.items)),
+      })).filter((x) => x.list.length),
+    [models],
+  );
+  // Jumping from the index clears the filters first, so the target is on the page.
+  const jump = (id, modelId) => {
+    setG('all');
+    setCh('all');
+    setType('all');
+    setQ('');
+    track('index_jump', { to: id });
+    requestAnimationFrame(() =>
+      requestAnimationFrame(() => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        const bar = document.querySelector('.lu-bar');
+        const header = document.querySelector('.header');
+        const off = (header ? header.offsetHeight : HEADER_OFFSET) + (bar ? bar.offsetHeight : 0) + 12;
+        window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - off, behavior: 'smooth' });
+        if (modelId) {
+          setFlash(modelId);
+          setTimeout(() => setFlash((f) => (f === modelId ? null : f)), 2200);
+        }
+      }),
+    );
+  };
+
   const nM = groups.reduce((a, x) => a + x.list.length, 0);
   const nC = groups.reduce((a, x) => a + x.list.reduce((b, i) => b + new Set(i.items.map((it) => it.cw.id)).size, 0), 0);
   const open = openId && models.find((x) => x.m.id === openId);
@@ -653,30 +700,44 @@ export default function Lineup() {
   return (
     <section className="section lu" id="lineup">
       <div className="container">
-        <header className="lu-top">
-          <div>
-            <h2 className="h-section">{t.lineupTitle}</h2>
+        <nav className="vf-idx" aria-label={t.idxTitle}>
+          <div className="vf-idx__top">
+            <h2 className="h-section">{t.idxTitle}</h2>
+            <p>
+              {stats.m} {t.stModels} · {stats.c} {t.stColours} · ฿{fmt(stats.lo)}–{fmt(stats.hi)}
+            </p>
           </div>
-          <div className="lu-stats">
-            <div className="lu-stat">
-              <b>{stats.m}</b>
-              <span>{t.stModels}</span>
-            </div>
-            <div className="lu-stat">
-              <b>{stats.c}</b>
-              <span>{t.stColours}</span>
-            </div>
-            <div className="lu-stat">
-              <b>
-                ฿{fmt(stats.lo)}–{fmt(stats.hi)}
-              </b>
-              <span>{t.stPrice}</span>
-            </div>
+          <div className="vf-idx__cats">
+            {index.map(({ cat, list }) => (
+              <button key={cat} type="button" className="vf-idx__cat" onClick={() => jump(`lineup-${cat}`)}>
+                <span className="vf-idx__catimg">
+                  <Img src={list[0].items[0].cw.side} t={t} eager />
+                </span>
+                <b>{t.cat[cat]}</b>
+                <small>{t.catNote[cat]}</small>
+                <i>{t.idxModels(list.length)}</i>
+              </button>
+            ))}
           </div>
-        </header>
+          {index.map(({ cat, list }) => (
+            <div className="vf-idx__row" key={cat}>
+              <h3>{t.cat[cat]}</h3>
+              <div className="vf-idx__models">
+                {list.map(({ m, items }) => (
+                  <button key={m.id} type="button" onClick={() => jump(`m-${m.id}`, m.id)}>
+                    <span>
+                      <Img src={items[0].cw.side} t={t} />
+                    </span>
+                    <b>{m.name}</b>
+                  </button>
+                ))}
+              </div>
+            </div>
+          ))}
+        </nav>
 
-        <div className="lu-bar" role="toolbar">
-          <div className="lu-seg">
+        <div className={`lu-bar${more ? ' is-more' : ''}`} role="toolbar">
+          <div className="lu-seg lu-seg--g">
             {GENDERS.map(([v, label]) => (
               <button
                 key={v}
@@ -690,6 +751,13 @@ export default function Lineup() {
               </button>
             ))}
           </div>
+          <button type="button" className="vf-fbtn" aria-expanded={more} onClick={() => setMore((v) => !v)}>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 7h16M7 12h10M10 17h4" />
+            </svg>
+            {t.filters}
+            {(ch !== 'all' || q) && <i aria-hidden="true" />}
+          </button>
           <div className="lu-seg lu-seg--ch">
             {CHANNELS.map(([v, label, icon]) => (
               <button
@@ -757,12 +825,9 @@ export default function Lineup() {
                         rows={rowsOf(items)}
                         item={item}
                         size={sizeOf(m, item)}
-                        onSelect={(it) => {
-                          // A colour on the card opens the details in that colour.
-                          select(m, it);
-                          setOpenId(m.id);
-                          track('detail_open', { model: m.name, from: 'colour' });
-                        }}
+                        // A colour only changes the card; the details open from the photo or the buttons.
+                        onSelect={(it) => select(m, it)}
+                        flash={flash === m.id}
                         onSize={(s) => chooseSize(m, s)}
                         onOpen={() => {
                           setOpenId(m.id);

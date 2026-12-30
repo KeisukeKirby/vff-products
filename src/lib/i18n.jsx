@@ -17,8 +17,10 @@ const STR = {
     navFaq: 'FAQ',
     heroBadge: 'Official distributor in Thailand',
     heroTitle: 'Find your FiveFingers',
-    heroLead:
-      'Every model we carry, with live stock by size. Pick your pair here and send the order on LINE — our team takes it from there.',
+    heroLead: 'Live stock by size. Order on LINE.',
+    idxTitle: 'Choose by type',
+    idxModels: (n) => `${n} models`,
+    filters: 'Filter',
     heroCta: 'See the lineup',
     heroCta2: 'How to order',
     lineupTitle: 'The lineup',
@@ -136,9 +138,9 @@ const STR = {
     // how to order
     howTitle: 'Order in three steps',
     how: [
-      ['Pick your pair', 'Choose a model, colour and size. Every size shown is in stock right now.'],
-      ['Send it on LINE', 'One tap opens LINE with your order written out. No forms, no account.'],
-      ['We take it from there', 'Our team confirms stock, payment and delivery or pickup in chat.'],
+      ['Pick a size', 'Every size shown is in stock'],
+      ['Tap the green button', 'LINE opens with your order written'],
+      ['We reply in chat', 'Payment, then delivery or pickup'],
     ],
     // size guide
     sizeTitle: 'Find your size',
@@ -177,7 +179,7 @@ const STR = {
         'Yes. Tap a size to see which of our Bangkok stores has it on the shelf: K Village, Paradise Park, Central Chidlom, Central Ladprao or Siam Discovery. Our staff will help you with the fit.',
       ],
       [
-        'I have never worn FiveFingers. Where should I start?',
+        'New to FiveFingers?',
         'Start with short walks and build up gradually as your feet get used to moving freely. Tell us on LINE what you want to use them for and we will point you to a model.',
       ],
     ],
@@ -193,7 +195,10 @@ const STR = {
     navFaq: 'คำถามที่พบบ่อย',
     heroBadge: 'ตัวแทนจำหน่ายอย่างเป็นทางการในประเทศไทย',
     heroTitle: 'เลือก FiveFingers ของคุณ',
-    heroLead: 'ดูทุกรุ่นที่เรามี พร้อมสต็อกจริงแยกตามไซซ์ เลือกคู่ที่ใช่แล้วส่งคำสั่งซื้อทาง LINE ทีมงานดูแลต่อให้ทันที',
+    heroLead: 'สต็อกจริงแยกตามไซซ์ สั่งซื้อทาง LINE',
+    idxTitle: 'เลือกตามประเภท',
+    idxModels: (n) => `${n} รุ่น`,
+    filters: 'ตัวกรอง',
     heroCta: 'ดูสินค้า',
     heroCta2: 'วิธีสั่งซื้อ',
     lineupTitle: 'สินค้าทั้งหมด',
@@ -309,9 +314,9 @@ const STR = {
     floatAsk: 'แชตกับเราทาง LINE',
     howTitle: 'สั่งซื้อง่ายๆ 3 ขั้นตอน',
     how: [
-      ['เลือกคู่ของคุณ', 'เลือกรุ่น สี และไซซ์ ไซซ์ที่แสดงคือไซซ์ที่มีสินค้าอยู่ตอนนี้'],
-      ['ส่งทาง LINE', 'แตะครั้งเดียว LINE จะเปิดพร้อมข้อความสั่งซื้อ ไม่ต้องกรอกฟอร์ม ไม่ต้องสมัครสมาชิก'],
-      ['เราดูแลต่อให้', 'ทีมงานยืนยันสต็อก การชำระเงิน และการจัดส่งหรือรับที่ร้านในแชต'],
+      ['เลือกไซซ์', 'ทุกไซซ์ที่แสดงมีสินค้า'],
+      ['แตะปุ่มสีเขียว', 'LINE เปิดพร้อมข้อความสั่งซื้อ'],
+      ['เราตอบกลับในแชต', 'ชำระเงิน แล้วจัดส่งหรือรับที่ร้าน'],
     ],
     sizeTitle: 'หาไซซ์ของคุณ',
     sizeLead:
@@ -347,7 +352,7 @@ const STR = {
         'ได้ แตะที่ไซซ์เพื่อดูว่ามีที่สาขาไหนในกรุงเทพฯ: K Village, Paradise Park, Central Chidlom, Central Ladprao หรือ Siam Discovery พนักงานจะช่วยดูเรื่องความพอดีให้',
       ],
       [
-        'ไม่เคยใส่ FiveFingers ควรเริ่มอย่างไร?',
+        'เพิ่งเริ่มใส่ FiveFingers?',
         'เริ่มจากการเดินระยะสั้นๆ แล้วค่อยๆ เพิ่ม ให้เท้าคุ้นกับการเคลื่อนไหวอย่างอิสระ บอกเราทาง LINE ว่าต้องการใช้ทำอะไร เราจะแนะนำรุ่นให้',
       ],
     ],

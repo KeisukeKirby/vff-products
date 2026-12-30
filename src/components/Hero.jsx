@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import SETS from '../data/hero.json';
 import { useLang } from '../lib/i18n';
-import { scrollToId } from '../lib/nav';
 
 // Two photos side by side, like the VIVOBAREFOOT page. The pairs come from
 // tools/build_hero.py: [file, focal point (CSS object-position), model shown,
@@ -26,21 +25,12 @@ export default function Hero() {
       </div>
       <div className="hero__scrim" aria-hidden="true" />
       <div className="hero__inner container">
-        <img className="hero__logo vf-hero__logo" src="/brand/vff-logo-white.png" alt="Vibram FiveFingers" width="300" />
         <p className="hero__badge">
           <span className="hero__badgeDot" aria-hidden="true" />
           {t.heroBadge}
         </p>
         <h1 className="hero__title">{t.heroTitle}</h1>
         <p className="hero__store">{t.heroLead}</p>
-        <div className="hero__cta">
-          <a className="btn btn--light" href="#lineup" onClick={(e) => scrollToId(e, 'lineup')}>
-            {t.heroCta}
-          </a>
-          <a className="btn btn--ghost" href="#how" onClick={(e) => scrollToId(e, 'how')}>
-            {t.heroCta2}
-          </a>
-        </div>
       </div>
       {asked !== null && (
         <div className="vf-heropick">
