@@ -180,7 +180,7 @@ const STR = {
         'Start with short walks and build up gradually as your feet get used to moving freely. Tell us on LINE what you want to use them for and we will point you to a model.',
       ],
     ],
-    footAbout: 'Barefootinc is the official distributor of Vibram FiveFingers in Thailand.',
+    footAbout: 'Barefootinc is the official distributor of Vibram\u00a0FiveFingers in Thailand.',
     footAdd: 'Add us on LINE',
   },
   th: {
@@ -350,7 +350,7 @@ const STR = {
         'เริ่มจากการเดินระยะสั้นๆ แล้วค่อยๆ เพิ่ม ให้เท้าคุ้นกับการเคลื่อนไหวอย่างอิสระ บอกเราทาง LINE ว่าต้องการใช้ทำอะไร เราจะแนะนำรุ่นให้',
       ],
     ],
-    footAbout: 'Barefootinc เป็นตัวแทนจำหน่าย Vibram FiveFingers อย่างเป็นทางการในประเทศไทย',
+    footAbout: 'Barefootinc เป็นตัวแทนจำหน่าย Vibram\u00a0FiveFingers อย่างเป็นทางการในประเทศไทย',
     footAdd: 'เพิ่มเพื่อนทาง LINE',
   },
 };
