@@ -175,7 +175,7 @@ _D = lambda i: f"file:drive3/d{i}.jpg"  # shared Drive, VFF_2024 shoot; numbers 
 WORN = {
     "vrun_blacklimeblack": [(_W, 26), (_W, 36)],
     "vrun_blackblue": [(_W, 44)],
-    "vrun_figivoryagreen": [(_S, 55), (_S, 58), (_S, 60), (_X, "s216")],
+    "vrun_figivoryagreen": [(_S, 55), (_X, "s211"), (_S, 58), (_S, 60), (_X, "s216"), (_X, "s217")],  # Marketing rows 210/213/215 are the same photos as S55/S58/S60
     "vrun_totalblack": [(_S, 43), (_S, 32)],
     "vrun_totalivory": [(_S, 23), (_S, 24), (_S, 25)],
     "trailope_deeplake": [(_W, 35), (_W, 34)],  # Marketing row 333 is the same photo as W35
