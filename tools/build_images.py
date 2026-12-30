@@ -131,9 +131,9 @@ def manifest():
         "vtrain20_blackblack": dict(side="file:drive/vtrain_c.jpg", quality="official",
                                     gallery=["file:drive/vtrain_%s.jpg" % n for n in ("e", "b", "a", "f")],
                                     notes="Pack shots supplied by Barefoot Inc (Drive folder 'V-TRAIN 2.0_20M7701_Black_Black')."),
-        "vtrek_blackblack": dict(side=BFJP["012"][1], quality="official", gallery=[BFJP["012"][i] for i in (2, 4, 3, 11, 5)],
+        "vtrek_blackblack": dict(side=BFJP["012"][1], quality="official", gallery=[BFJP["012"][i] for i in (2, 4, 5, 11, 3)],
                                  notes="Lateral pack shot taken from barefootinc.jp (500px, slightly upscaled)."),
-        "vtrek_militarydarkgray": dict(side=BFJP["014"][1], quality="official", gallery=[BFJP["014"][i] for i in (0, 8, 5, 3, 7)],
+        "vtrek_militarydarkgray": dict(side=BFJP["014"][1], quality="official", gallery=[BFJP["014"][i] for i in (5, 8, 0, 3, 7)],
                                        notes="Lateral pack shot taken from barefootinc.jp item 18M7402 (500px, slightly upscaled)."),
         "vibx_charcoalblack": nolateral("legacy:up_vibxcharcoalblack.webp", "legacy:up_vibxcharcoalblack.webp", UP_NOTE),
         "vibx_ivoryhoney": nolateral(po(18), po(18), PO_NOTE + " Matches the legacy 'SS Ivory/Honey' picture."),
@@ -158,7 +158,7 @@ ORDER = {
     "vrun_dustypink": "PTDSB", "vrun_figivoryagreen": "SDBTP", "vrun_totalblack": "SBDWP", "vrun_totalivory": "SDBTP",
     "vsoul_babyblue": "SDBTP", "vsoul_black": "TBSD--P", "vsoul_fuchsia": "PDBS", "vsoul_limegreen": "PTDB",
     "vsoul_nude": "PTMS", "vsoul_purple": "SDBTP", "vsoul_silver": "TBSD",
-    "vtrain20_blackblack": "PMTS", "vtrek_blackblack": "MSTPD", "vtrek_militarydarkgray": "TPDPM",
+    "vtrain20_blackblack": "PMTS", "vtrek_blackblack": "MSTPT", "vtrek_militarydarkgray": "TPTPM"  # both tops: pair from above first, like the other models,
 }
 
 # Worn photos per colourway — only colours we carry, matched by eye against the pack shots.
